@@ -7,8 +7,11 @@
   var esc = function (s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); };
   var $ = function (sel) { return document.querySelector(sel); };
 
-  var ALL = [].concat(P.experience, P.projects, P.earlier);
-  var GROUPS = ['Research & Internships', 'Competitions', 'Student Teams & Leadership', 'Earlier Work', 'Personal Projects'];
+  var GROUPS = ['Research & Internships', 'Competitions', 'Student Teams & Leadership', 'Personal Projects', 'Earlier Work'];
+  var ALL = [].concat(P.experience, P.projects, P.earlier).map(function (x, i) { return [x, i]; }).sort(function (a, b) {
+    var ga = GROUPS.indexOf(a[0].group), gb = GROUPS.indexOf(b[0].group);
+    return ((ga < 0 ? 99 : ga) - (gb < 0 ? 99 : gb)) || (a[1] - b[1]);
+  }).map(function (x) { return x[0]; });
   var link = function (it) { return u('projects/' + it.id + '/'); };
   var firstImage = function (it) {
     var m = (it.media || []).filter(function (x) { return x.type !== 'video'; })[0];
@@ -106,7 +109,7 @@
     var logos = (p.logos || []).map(function (l) { return '<img src="' + u(l.src) + '" alt="' + esc(l.name) + '" title="' + esc(l.name) + '">'; }).join('');
     var leadIds = ['wear', 'vip', 'solar', 'energyhack', 'sclo'];
     var lead = P.projects.filter(function (x) { return leadIds.indexOf(x.id) >= 0; });
-    var comps = P.projects.filter(function (x) { return x.group === 'Competitions'; });
+    var comps = [].concat(P.projects, P.earlier).filter(function (x) { return x.group === 'Competitions'; });
     var now = [].concat(P.experience, P.projects).filter(function (x) { return /Present/.test(x.date || ''); });
     var html = header() + '<main>' +
       '<section class="hero"><div class="wrap">' +

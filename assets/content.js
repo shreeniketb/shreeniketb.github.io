@@ -521,7 +521,7 @@ window.PORTFOLIO = {
   /* ---------------- EARLIER WORK (high school) ---------------- */
   earlier: [
     {
-      id: 'desert', group: 'Earlier Work', logo: 'assets/img/logos/nyas.png',
+      id: 'desert', group: 'Competitions', logo: 'assets/img/logos/nyas.png',
       title: 'DesertXtreme: A Self-Sustaining Desert Settlement', role: 'Team Lead', org: 'NYAS Junior Academy, Living in Extremes Challenge', date: 'Spring 2025',
       cat: 'Systems Design, Energy, Research', badge: 'Top 10 Distinction of 170 teams',
       context: 'The New York Academy of Sciences Junior Academy challenge asked teams to design for life in extreme environments. We chose the desert: a settlement that has to supply its own energy, water and food.',
@@ -607,7 +607,7 @@ window.PORTFOLIO = {
       docs: [{ src: 'assets/docs/GrowUP_IB_Design_Technology_IA.pdf', label: 'Full design folio (PDF, 56 pages)' }]
     },
     {
-      id: 'vision', logo: 'assets/img/logos/nyas.png', group: 'Earlier Work', title: 'VisionXcelerate: AR Smart Glasses for Dementia', org: 'NYAS Junior Academy', date: '2024',
+      id: 'vision', logo: 'assets/img/logos/nyas.png', group: 'Competitions', title: 'VisionXcelerate: AR Smart Glasses for Dementia', org: 'NYAS Junior Academy', date: '2024',
       cat: 'Wearables, Product Design', badge: 'Winner, 1st of 170 teams',
       context: 'Dementia patients lose independence as memory declines, and most assistive tech reacts after something goes wrong.',
       roleText: 'One of a 6-person team. I led CAD design, research, and the embedded IoT hardware and software stack, and designed the AR interface concept for real-time memory cues. We built and tested a working prototype.',
@@ -625,7 +625,7 @@ window.PORTFOLIO = {
       embeds: [{ src: 'https://www.canva.com/design/DAGIHt7yziY/DQNTzZuLio3QWJeyqoAuEQ/view?embed', cap: 'VisionXcelerate symposium pitch presentation' }]
     },
     {
-      id: 'gripper', group: 'Earlier Work', title: 'Pneumatic Soft Robotic Gripper for Fruit Harvesting', role: 'Independent project (solo)', org: 'Self-directed project', date: '2024',
+      id: 'gripper', group: 'Personal Projects', title: 'Pneumatic Soft Robotic Gripper for Fruit Harvesting', role: 'Independent project (solo)', org: 'Self-directed project', date: '2024',
       cat: 'Soft Robotics, Force Sensing, Biomimicry', badge: '100% pick success, zero damage',
       context: 'Rigid grippers bruise soft produce; small farms need compliant, low-cost alternatives, a problem I saw in rural Indian agriculture.',
       why: 'Picking delicate fruit is still mostly done by hand because rigid grippers crush it. A soft gripper that senses contact and force can handle a banana and a pineapple with the same hardware.',
@@ -655,7 +655,7 @@ window.PORTFOLIO = {
       docs: [{ src: 'assets/docs/Soft_Gripper_Research_Poster.pdf', label: 'Research poster (PDF)' }]
     },
     {
-      id: 'frc', logo: 'assets/img/logos/northwood.png', group: 'Earlier Work', title: 'FRC Robot: Mechanical Lead & Autonomous Gyro-Drive', org: 'Northwood School FRC Team', date: '2024',
+      id: 'frc', logo: 'assets/img/logos/northwood.png', group: 'Competitions', title: 'FRC Robot: Mechanical Lead & Autonomous Gyro-Drive', org: 'Northwood School FRC Team', date: '2024',
       cat: 'Robotics, Controls', badge: '3rd, South Florida Regional',
       context: 'FRC robots drift in the 15-second autonomous period; the team had no experienced programmer.',
       roleText: 'Mechanical Lead on the team; also taught myself Java and wrote the gyro-drive autonomous routine that self-corrects heading.',
