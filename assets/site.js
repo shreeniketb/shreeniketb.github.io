@@ -223,6 +223,9 @@
         it.bullets.map(function (b) { return '<li><p>' + esc(b) + '</p></li>'; }).join('') + '</ol>' +
         ((it.tools && it.tools.length) ? '<div class="ptools"><h3>Tools and methods</h3><div>' + it.tools.map(function (t) { return '<span>' + esc(t) + '</span>'; }).join('') + '</div></div>' : '') +
         '</div></section>' : '') +
+      ((it.embeds && it.embeds.length) ? '<section class="band"><div class="wrap"><div class="sec-head"><h2>Watch and explore</h2></div><div class="pembeds' + (it.embeds.length === 1 ? ' one' : '') + '">' + it.embeds.map(function (e) {
+        return '<figure><div class="eframe"><iframe loading="lazy" src="' + e.src + '" title="' + esc(e.cap) + '" allowfullscreen allow="fullscreen"></iframe></div><figcaption>' + esc(e.cap) + ' <a href="' + e.src.replace('?embed', '') + '" target="_blank" rel="noopener">Open in Canva ↗</a></figcaption></figure>';
+      }).join('') + '</div></div></section>' : '') +
       (gallery.length ? '<section class="band"><div class="wrap"><div class="sec-head"><h2>Gallery</h2><p class="muted" style="margin:0">Click a photo to enlarge it.</p></div><div class="pgallery">' + gallery.map(function (m, k) {
         return '<figure class="' + (k === 0 && gallery.length > 2 ? 'wide' : '') + '">' + mediaEl(m, 'zoom') + (m.cap ? '<figcaption>' + esc(m.cap) + '</figcaption>' : '') + '</figure>';
       }).join('') + '</div></div></section>' : '') +

@@ -269,7 +269,11 @@ window.PORTFOLIO = {
         { src: 'assets/img/airshield/team-call.jpg', cap: 'Team Sparkline on a design call' },
         { src: 'assets/img/airshield/shortlist.jpg', cap: 'AAKRUTI 2026 regional results: Team Sparkline shortlisted' }
       ],
-      docs: [{ src: 'https://canva.link/btv3w1bh3l82iwu', label: 'AAKRUTI journey video (Canva)' }, { src: 'https://canva.link/6k1azrmygc9x8nl', label: 'Pitch video (Canva)' }, { src: 'assets/docs/AirShield_FDC_Submission_Sparkline.pptx', label: 'Explore the full competition deck (PowerPoint)' }]
+      embeds: [
+        { src: 'https://www.canva.com/design/DAHVajC_dsA/dhg1O5kHhMlxPJ0QLqYVuQ/watch?embed', cap: 'AirShield pitch video' },
+        { src: 'https://www.canva.com/design/DAHVqHDCRus/9o2Bg9RqLoN8L37JidMCqQ/watch?embed', cap: 'Our AAKRUTI journey' }
+      ],
+      docs: [{ src: 'assets/docs/AirShield_FDC_Submission_Sparkline.pptx', label: 'Explore the full competition deck (PowerPoint)' }]
     },
     {
       id: 'wear', cover: 'assets/img/wear/meeting-1.jpg', logo: 'assets/img/logos/weargt.png',
@@ -522,11 +526,11 @@ window.PORTFOLIO = {
       cat: 'Systems Design, Energy, Research', badge: 'Top 10 Distinction of 170 teams',
       context: 'The New York Academy of Sciences Junior Academy challenge asked teams to design for life in extreme environments. We chose the desert: a settlement that has to supply its own energy, water and food.',
       why: 'Desert regions are growing in population while water and energy are scarce, so a settlement that runs on its own microgrid and recycles its water is a test case for building anywhere resources are tight.',
-      roleText: 'Led a five-country team. I synthesised input from 5 industry mentors into one technical proposal built around a smart microgrid backbone, covering housing, water harvesting, energy infrastructure, regenerative agriculture, the economic model and community plan.',
+      roleText: 'Led a six-person team from five countries. I synthesised input from 5 industry mentors into one technical proposal built around a smart microgrid backbone, covering housing, water harvesting, energy infrastructure, regenerative agriculture, the economic model and community plan.',
       result: 'Top 10 Distinction of 170 teams in the Spring 2025 Living in Extremes Challenge.',
       metrics: [
         { n: 'Top 10', l: 'of 170 teams' },
-        { n: '5', l: 'countries on the team' },
+        { n: '6', l: 'members from 5 countries' },
         { n: '5', l: 'industry mentors' }
       ],
       bullets: [
@@ -539,6 +543,7 @@ window.PORTFOLIO = {
         { src: 'assets/img/desert/slide-14.jpg', cap: 'Interactive 2D model' },
         { src: 'assets/img/desert/slide-15.jpg', cap: '3D speculative models' }
       ],
+      embeds: [{ src: 'https://www.canva.com/design/DAGklDYymvQ/fUkMKjNJHttJ2NfCqG1CUg/view?embed', cap: 'DesertXtreme presentation' }],
       docs: [{ src: 'assets/docs/DesertXtreme_NYAS_Living_in_Extremes.pdf', label: 'Full presentation (PDF)' }]
     },
     {
@@ -557,12 +562,17 @@ window.PORTFOLIO = {
       id: 'room', group: 'Personal Projects',
       title: '3D Room Model', role: 'Personal project', org: 'Self-directed', date: '2023',
       cat: '3D Modelling',
-      context: 'A personal project modelling a furnished room in 3D.',
-      roleText: 'Modelled the room, its furniture and fittings, and produced a walkthrough animation.',
-      result: 'A complete 3D room model with a walkthrough video.',
+      context: 'A self-directed project to build my CAD skills: an exact replica of my own room in SketchUp, measured and modelled to accurate dimensions, with its real aesthetics and materials.',
+      why: 'Modelling a space I knew well meant every measurement, proportion and finish could be checked against the real thing, which made it a demanding way to learn precise CAD.',
+      roleText: 'Measured the room and modelled everything myself: the shell, furniture, fittings, materials and textures, then produced a walkthrough animation.',
+      result: 'An exact, true-to-scale 3D replica of my room with accurate materials, plus a walkthrough video.',
       metrics: [],
-      bullets: [],
-      tools: ['SketchUp', '3D modelling', 'Animation'],
+      bullets: [
+        'Measured the room and modelled it in SketchUp at accurate dimensions, including furniture and fittings.',
+        'Matched the real aesthetics with materials and textures applied to every surface.',
+        'Rendered a walkthrough animation of the finished model.'
+      ],
+      tools: ['SketchUp', '3D modelling', 'Materials and texturing', 'Animation'],
       media: [{ type: 'video', src: 'assets/video/room-model.mp4', poster: 'assets/img/room-model-poster.jpg', cap: 'Walkthrough of the room model' }]
     },
     {
@@ -612,7 +622,7 @@ window.PORTFOLIO = {
         { src: 'assets/img/visionx/slide-18.jpg', cap: '3D CAD model' },
         { src: 'assets/img/visionx/slide-21.jpg', cap: 'Results from testing our first prototype' }
       ],
-      docs: [{ src: 'https://canva.link/bp5zmfyk3zfuiai', label: 'Symposium presentation deck (Canva)' }]
+      embeds: [{ src: 'https://www.canva.com/design/DAGIHt7yziY/DQNTzZuLio3QWJeyqoAuEQ/view?embed', cap: 'VisionXcelerate symposium pitch presentation' }]
     },
     {
       id: 'gripper', group: 'Earlier Work', title: 'Pneumatic Soft Robotic Gripper for Fruit Harvesting', role: 'Independent project (solo)', org: 'Self-directed project', date: '2024',
