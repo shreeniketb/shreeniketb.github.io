@@ -23,7 +23,9 @@ window.PORTFOLIO = {
     github: 'github.com/shreeniketb',
     site: 'shreeniketb.github.io',
     photo: 'assets/img/profile.jpg',
-    aboutPhoto: { src: 'assets/img/techtower.jpg', cap: 'Tech Tower, Georgia Tech' },
+    aboutPhoto: { src: 'assets/img/valedictorian.jpg', cap: 'Giving the valedictorian address, Stamford American School, Class of 2026' },
+    statsBg: 'assets/img/techtower.jpg',
+    contactBg: 'assets/img/techtower-aerial.jpg',
     banner: 'assets/img/banner-valedictorian.jpg',
     resume: 'assets/docs/Shreeniket_Bhat_Resume.pdf',
     resumes: [                           // shown in the Resume menu

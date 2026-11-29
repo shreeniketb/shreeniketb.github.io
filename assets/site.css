@@ -359,3 +359,8 @@ footer{padding:28px 0 40px;color:var(--ink-2);font-size:.9rem}
 .about-photo figcaption{padding:8px 12px;font-size:.88rem;color:var(--ink-2);background:var(--band)}
 .honor h3 a,.certs b a{color:inherit;text-decoration:none}
 .honor h3 a:hover,.certs b a:hover{color:var(--accent-ink)}
+
+.statband{position:relative;background:linear-gradient(90deg,rgba(9,24,52,.9),rgba(9,24,52,.7) 50%,rgba(9,24,52,.35)),var(--bg,none) center 30%/cover no-repeat,var(--navy)}
+[data-theme=dark] .statband{background:linear-gradient(90deg,rgba(6,14,30,.92),rgba(6,14,30,.74) 50%,rgba(6,14,30,.42)),var(--bg,none) center 30%/cover no-repeat,#0e1b31}
+.statband .stats{min-height:150px;align-items:center}
+.contact{position:relative;overflow:hidden;background:linear-gradient(100deg,rgba(9,24,52,.94) 0%,rgba(9,24,52,.82) 45%,rgba(9,24,52,.55) 100%),var(--cbg,none) center 40%/cover no-repeat,var(--navy)}

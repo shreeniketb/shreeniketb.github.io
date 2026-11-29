@@ -53,7 +53,7 @@
   }
   function contact() {
     var p = P.person;
-    return '<div class="contact" id="contact"><div><h2>Let’s talk</h2>' +
+    return '<div class="contact" id="contact"' + (p.contactBg ? ' style="--cbg:url(\'' + new URL(u(p.contactBg), location.href).href + '\')"' : '') + '><div><h2>Let’s talk</h2>' +
       '<p>I’m looking for Summer 2027 internships and co-ops in manufacturing, robotics, automation and supply chain. I’d love to hear from you.</p></div>' +
       '<ul>' +
       '<li><small>Email</small><a href="mailto:' + p.email + '">' + p.email + '</a></li>' +
@@ -126,7 +126,7 @@
       '<dl class="facts">' + p.facts.map(function (f) { return '<div><dt>' + esc(f[0]) + '</dt><dd>' + esc(f[1]) + '</dd></div>'; }).join('') + '</dl></div>' +
       (logos ? '<div class="logos">' + logos + '</div>' : '') +
       '</div></section>' +
-      '<section class="statband"><div class="wrap stats">' + p.stats.map(function (s) { return '<div class="stat"><b>' + s.n + '</b><span>' + s.l + '</span></div>'; }).join('') + '</div></section>' +
+      '<section class="statband"' + (p.statsBg ? ' style="--bg:url(\'' + new URL(u(p.statsBg), location.href).href + '\')"' : '') + '><div class="wrap stats">' + p.stats.map(function (s) { return '<div class="stat"><b>' + s.n + '</b><span>' + s.l + '</span></div>'; }).join('') + '</div></section>' +
 
       band('about', true, '<div class="sec-head"><h2>About</h2></div><div class="two"><div>' +
         (p.aboutPhoto ? '<figure class="about-photo"><img src="' + u(p.aboutPhoto.src) + '" alt=""><figcaption>' + esc(p.aboutPhoto.cap) + '</figcaption></figure>' : '') +
