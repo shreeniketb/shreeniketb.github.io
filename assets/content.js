@@ -23,6 +23,7 @@ window.PORTFOLIO = {
     github: 'github.com/shreeniketb',
     site: 'shreeniketb.github.io',
     photo: 'assets/img/profile.jpg',
+    aboutPhoto: { src: 'assets/img/valedictorian.jpg', cap: 'Giving the valedictorian address, Stamford American School, Class of 2026' },
     banner: 'assets/img/banner-techtower.jpg',
     resume: 'assets/docs/Shreeniket_Bhat_Resume.pdf',
     resumes: [                           // shown in the Resume menu
@@ -33,8 +34,8 @@ window.PORTFOLIO = {
       { label: 'Data, AI & analytics', src: 'assets/docs/Shreeniket_Bhat_Resume_Data_Analytics.pdf' }
     ],
     logos: [],                           // top logo strip disabled; logos show in the Experience timeline
-    strengths: ['Say yes to everything', 'Efficient LLM user', 'Interdisciplinary approach', 'Leadership conviction'],
-    weaknesses: ['Say yes to too much', 'Reflecting', 'Good food'],
+    strengths: [],                       // section hidden while empty
+    weaknesses: [],
     intro: 'I’m an Industrial & Systems Engineering student at Georgia Tech who likes making machines, processes and people work better together. I do paid research at Georgia Tech’s Advanced Manufacturing Pilot Facility, co-lead robotics and energy teams, and use data to make supply-chain decisions.',
     about: [
       'I was born in India, grew up in Hong Kong, and now study <strong>Industrial & Systems Engineering at Georgia Tech</strong> (#1 IE program, U.S. News). Most of my work sits where hardware meets operations: robotic cells, inspection, fixtures and safety on one side; forecasting, sourcing and process improvement on the other.',
@@ -58,7 +59,7 @@ window.PORTFOLIO = {
   /* ---------------- EXPERIENCE ---------------- */
   experience: [
     {
-      id: 'ampf', logo: 'assets/img/logos/ampf.png',
+      id: 'ampf', cover: 'assets/img/ampf/cell.jpg', logo: 'assets/img/logos/ampf.png',
       group: 'Research & Internships',
       title: 'Robotic Inspection, Handling & Safeguarding for Metal AM',
       role: 'Research Assistant (Paid)',
@@ -85,10 +86,19 @@ window.PORTFOLIO = {
         'Completed AMPF safety training; contribute up to 20 hrs/week in Dr. Stebner’s BeamTeam alongside a full course load.'
       ],
       tools: ['Tormach ZA6', 'Keyence LJ-S8000', 'Siemens NX', 'IEC 61496 / ISO 13855', 'Arduino', 'Pneumatics', 'Otto AMRs'],
-      media: []
+      media: [
+        { src: 'assets/img/ampf/cell.jpg', cap: 'The Tormach robot cell covered by the light-curtain purchasing report' },
+        { src: 'assets/img/ampf/inserts.jpg', cap: 'Metal additive-manufactured sample inserts' },
+        { type: 'video', src: 'assets/video/ampf-vacuum-2.mp4', poster: 'assets/img/ampf-vacuum-2-poster.jpg', cap: 'Vacuum gripper prototype: Arduino, DC pump and solenoid valve' },
+        { type: 'video', src: 'assets/video/ampf-vacuum-1.mp4', poster: 'assets/img/ampf-vacuum-1-poster.jpg', cap: 'Vacuum gripper prototype lifting a part' },
+        { src: 'assets/img/ampf/work-1.jpg', cap: 'Fitting the vacuum gripper to the robot' },
+        { src: 'assets/img/ampf/work-2.jpg', cap: 'Vacuum line routed to the robot end effector' },
+        { src: 'assets/img/ampf/work-3.jpg', cap: 'Insert fixture tray' }
+      ],
+      docs: [{ src: 'assets/docs/AMPF_Lab_Safety_101.pdf', label: 'Certificate: Lab Safety 101' }, { src: 'assets/docs/AMPF_Laser_Safety_Awareness.pdf', label: 'Certificate: Laser Safety Awareness Training' }, { src: 'assets/docs/AMPF_Right_to_Know.pdf', label: 'Certificate: Right to Know' }]
     },
     {
-      id: 'siemens', logo: 'assets/img/logos/siemens.png',
+      id: 'siemens', cover: 'assets/img/siemens-cell-poster.jpg', logo: 'assets/img/logos/siemens.png',
       group: 'Research & Internships',
       title: 'Full Digital-Manufacturing Chain: CAD to Live Robots',
       role: 'Smart Manufacturing Engineering Intern',
@@ -114,7 +124,9 @@ window.PORTFOLIO = {
         'Built a Zeiss COMET scan-to-CAD pipeline (GOM Inspect, Colin3D, NX) to capture, remodel, & 3D-print client geometries.'
       ],
       tools: ['Siemens NX', 'Simcenter 3D (FEA)', 'Tecnomatix Process Simulate', 'SinuTrain / G-code', 'ABB RAPID', 'KUKA cobot', 'Zeiss COMET', 'GOM Inspect'],
-      media: []
+      media: [
+        { type: 'video', src: 'assets/video/siemens-cell.mp4', poster: 'assets/img/siemens-cell-poster.jpg', cap: 'Robotic workcell at the Siemens Centre of Excellence' }
+      ]
     },
     {
       id: 'harvard', logo: 'assets/img/logos/harvard.png',
@@ -141,7 +153,11 @@ window.PORTFOLIO = {
         'Pitched work to industry mentors; awarded a US$2k scholarship.'
       ],
       tools: ['Python', 'Pandas', 'Figma', 'Prompt engineering', 'Data validation', 'Dashboard design'],
-      media: []
+      media: [
+        { src: 'assets/img/harvard/workflow.jpg', cap: 'Workflow map: from data upload to AI-generated reports' },
+        { src: 'assets/img/harvard/certificate.jpg', cap: 'Harvard Undergraduate Ventures-TECH certificate of completion' }
+      ],
+      docs: [{ src: 'assets/docs/Harvard_HUVTSP_Certificate.pdf', label: 'Certificate of completion (PDF)' }]
     },
     {
       id: 'tradelink', logo: 'assets/img/logos/tradelink.png',
@@ -243,11 +259,14 @@ window.PORTFOLIO = {
         { src: 'assets/img/airshield/deck-07.jpg', cap: 'Final product design (competition deck)' },
         { src: 'assets/img/airshield/deck-09.jpg', cap: 'Design validation (competition deck)' },
         { type: 'video', src: 'assets/video/airshield-flowsim-video.mp4', poster: 'assets/img/airshield/flowsim-video-poster.jpg', cap: 'Flow simulation (video)' },
-        { type: 'video', src: 'assets/video/airshield-flow-trajectories-video.mp4', poster: 'assets/img/airshield/flow-trajectories-video-poster.jpg', cap: 'Flow trajectories (video)' }
+        { type: 'video', src: 'assets/video/airshield-flow-trajectories-video.mp4', poster: 'assets/img/airshield/flow-trajectories-video-poster.jpg', cap: 'Flow trajectories (video)' },
+        { type: 'video', src: 'assets/video/airshield-von-mises.mp4', poster: 'assets/img/airshield-von-mises-poster.jpg', cap: 'Static structural study: von Mises stress (video)' },
+        { src: 'assets/img/airshield/team-call.jpg', cap: 'Team Sparkline on a design call' },
+        { src: 'assets/img/airshield/shortlist.jpg', cap: 'AAKRUTI 2026 regional results: Team Sparkline shortlisted' }
       ]
     },
     {
-      id: 'wear', logo: 'assets/img/logos/weargt.png',
+      id: 'wear', cover: 'assets/img/wear/meeting-1.jpg', logo: 'assets/img/logos/weargt.png',
       group: 'Student Teams & Leadership',
       title: 'Leading Mechanical for a Wearable-Robotics Club: Prosthetics to Exoskeleton',
       role: 'Mechanical Subteam Lead & Founding Member',
@@ -273,7 +292,14 @@ window.PORTFOLIO = {
         'Leading the mechanical team through the ACE research phase, assigning research tasks across the subteams ahead of the spring design and build.'
       ],
       tools: ['Onshape', 'EMG sensors', 'Servos', 'BOM consolidation', 'Interviewing & team building'],
-      media: []
+      media: [
+        { src: 'assets/img/wear/hand-blue.jpg', cap: 'Printed prosthetic hand next to a human hand for scale' },
+        { src: 'assets/img/wear/meeting-1.jpg', cap: 'Weekly mechanical team meeting' },
+        { src: 'assets/img/wear/hand-orange.jpg', cap: 'Printed prosthetic hand' },
+        { src: 'assets/img/wear/parts.jpg', cap: 'Printed finger parts for the onboarding build' },
+        { src: 'assets/img/wear/meeting-2.jpg', cap: 'Mechanical subteam working session' },
+        { src: 'assets/img/wear/meeting-3.jpg', cap: 'Onboarding groups at work' }
+      ]
     },
     {
       id: 'vip', logo: 'assets/img/logos/vip.png',
@@ -300,10 +326,18 @@ window.PORTFOLIO = {
         'Led a pilot of Wispr Flow AI note-taking for build logs & action items, reducing manual note-taking.'
       ],
       tools: ['AR4 robot', 'NVIDIA Isaac Sim', 'Rhino / Grasshopper (learning)', 'URDF / inverse kinematics', 'SOPs', 'Wispr Flow'],
-      media: []
+      media: [
+        { src: 'assets/img/vip/measuring-screw-w-caliper-for-sorting.jpg', cap: 'Measuring fasteners with calipers to sort the kit' },
+        { src: 'assets/img/vip/first-two-days-screw-inventory.jpg', cap: 'The first two days of fastener inventory' },
+        { src: 'assets/img/vip/labelling-sorted-and-inventoried-parts.jpg', cap: 'Labeling sorted, inventoried parts' },
+        { src: 'assets/img/vip/logging-screw-inventory.jpg', cap: 'Logging the inventory against the BOM' },
+        { src: 'assets/img/vip/pneumatic-enclosure.jpg', cap: 'Pneumatic enclosure' },
+        { src: 'assets/img/vip/securing-pneumatic-parts-into-enclosure.jpg', cap: 'Securing pneumatic parts into the enclosure' },
+        { src: 'assets/img/vip/attaching-fan-enclosure-to-base.jpg', cap: 'Attaching the fan enclosure to the base' }
+      ]
     },
     {
-      id: 'solar', logo: 'assets/img/logos/energygt.png',
+      id: 'solar', cover: 'assets/img/solar/wiring-test.jpg', logo: 'assets/img/logos/energygt.png',
       group: 'Student Teams & Leadership',
       title: 'Collapsible Solar Array: From Demo to Product',
       role: 'Solar Array Co-Lead (Electrical) and Data Lead',
@@ -327,7 +361,11 @@ window.PORTFOLIO = {
         'Sole data lead: setting up processing of array sensor signals into output & efficiency KPIs on a Power BI dashboard for the team & users.'
       ],
       tools: ['Power BI', 'Microcontrollers', 'BOM & procurement', 'Team leadership'],
-      media: []
+      media: [
+        { src: 'assets/img/solar/wiring-test.jpg', cap: 'Electrical wiring and outdoor testing of the array' },
+        { src: 'assets/img/solar/mech-build.jpg', cap: 'Mechanical structure build' },
+        { type: 'video', src: 'assets/video/solar-panel.mp4', poster: 'assets/img/solar-panel-poster.jpg', cap: 'Panel test on site' }
+      ]
     },
     {
       id: 'energyhack', logo: 'assets/img/logos/energygt.png',
@@ -372,7 +410,7 @@ window.PORTFOLIO = {
       media: []
     },
     {
-      id: 'hackgt', logo: 'assets/img/logos/hackgt.png',
+      id: 'hackgt', cover: 'assets/img/hackgt/team.jpg', logo: 'assets/img/logos/hackgt.png',
       group: 'Competitions',
       title: 'ScamShield-AI: Real-Time Scam-Call Protection',
       role: 'Product Lead',
@@ -392,7 +430,11 @@ window.PORTFOLIO = {
         'Pitched live across 4 prize tracks; earned technical feedback from NSA, Meta, & SpaceX AI engineers.'
       ],
       tools: ['Next.js / React / TypeScript', 'Node.js', 'REST APIs', 'MongoDB', 'Vercel', 'Cursor', 'Claude Code'],
-      media: []
+      media: [
+        { src: 'assets/img/hackgt/team.jpg', cap: 'The team at HackGT 13' },
+        { type: 'video', src: 'assets/video/hackgt-demo.mp4', poster: 'assets/img/hackgt-demo-poster.jpg', cap: 'ScamShield-AI demo: Community Watch dashboard' },
+        { type: 'video', src: 'assets/video/hackgt-caller-check.mp4', poster: 'assets/img/hackgt-caller-check-poster.jpg', cap: 'Live caller check: \u201cIs this Vanessa?\u201d' }
+      ]
     },
     {
       id: 'forage', logo: 'assets/img/logos/siemens.png',
@@ -464,6 +506,37 @@ window.PORTFOLIO = {
   /* ---------------- EARLIER WORK (high school) ---------------- */
   earlier: [
     {
+      id: 'growup', group: 'Earlier Work', logo: 'assets/img/logos/stamford.png', cover: false,
+      title: 'GrowUP: Modular Vertical Garden for Small City Homes', org: 'IB Design Technology Internal Assessment, Stamford American School', date: 'May 2026',
+      cat: 'Product Design, CAD, Prototyping',
+      context: 'Hong Kong homes are small (the average apartment is about 470 sq ft) and dense, concrete-heavy districts form urban heat islands. Plants help cool them, and many residents want to garden but are held back by space, time and cost.',
+      why: 'Making home gardening fit into a few square feet of balcony or wall turns an interested non-gardener into someone who actually grows plants, which is small-scale cooling and greenery for a crowded city.',
+      roleText: 'Solo design project, end to end: user survey and interview, environmental analysis, concept generation and scoring, 3D-printed concept models, FEA, full engineering drawings, a manufacturing plan, prototype build and testing, and a commercial redesign.',
+      result: 'Built and tested a working prototype (CNC-cut ply ladder, modular planters, adjustable LED grow lights) through a month-long growth trial, then developed a commercial version with injection-moulded planters and a flat-pack exploded assembly.',
+      metrics: [
+        { n: '56', l: 'page design folio' },
+        { n: '1 month', l: 'growth trial in low light' },
+        { n: '\u2713', l: 'prototype built and tested' }
+      ],
+      bullets: [
+        'Defined the problem with a user survey, an interview with a frequent home gardener and on-site light measurements (around 540 lux at noon on a cloudy balcony).',
+        'Generated and scored several concepts against a prototype design specification, testing 3D-printed concept models and running FEA on the planter modules.',
+        'Produced a full set of engineering drawings (general assembly, part drawings, exploded view and bill of materials) and a manufacturing plan with a Gantt chart.',
+        'Built the prototype and evaluated it against the specification with a month-long growth trial and user feedback, then documented improvements.',
+        'Redesigned it for commercial production: injection-moulded planters, CNC-cut pine ply ladder, adjustable LED light modules and flat-pack self-assembly.'
+      ],
+      tools: ['CAD', '3D printing', 'FEA', 'Engineering drawings', 'CNC', 'User research'],
+      media: [
+        { src: 'assets/img/growup/page-43.jpg', cap: 'Final commercial design' },
+        { src: 'assets/img/growup/cover.jpg', cap: 'Design folio cover' },
+        { src: 'assets/img/growup/page-10.jpg', cap: 'Concept modelling: 3D-printed planter modules and FEA' },
+        { src: 'assets/img/growup/page-21.jpg', cap: 'General assembly drawing' },
+        { src: 'assets/img/growup/page-34.jpg', cap: 'Prototype testing and evaluation' },
+        { src: 'assets/img/growup/page-50.jpg', cap: 'Exploded isometric assembly drawing' }
+      ],
+      docs: [{ src: 'assets/docs/GrowUP_IB_Design_Technology_IA.pdf', label: 'Full design folio (PDF, 56 pages)' }]
+    },
+    {
       id: 'vision', logo: 'assets/img/logos/nyas.png', group: 'Earlier Work', title: 'VisionXcelerate: AR Smart Glasses for Dementia', org: 'NYAS Junior Academy', date: '2024',
       cat: 'Wearables, Product Design', badge: 'Winner, 1st of 170 teams',
       context: 'Dementia patients lose independence as memory declines, and most assistive tech reacts after something goes wrong.',
@@ -485,8 +558,10 @@ window.PORTFOLIO = {
         { src: 'assets/img/gripper-proto.png', cap: 'Working prototype with pumps & valves' },
         { src: 'assets/img/gripper-test.jpg', cap: 'Testing the Arduino control circuit' },
         { src: 'assets/img/gripper-slice.jpg', cap: 'Slicing the 3D-printed base' },
-        { src: 'assets/img/gripper-expo.jpg', cap: 'Presenting at the STEM exhibition' }
-      ]
+        { src: 'assets/img/gripper-expo.jpg', cap: 'Presenting at the STEM exhibition' },
+        { src: 'assets/img/gripper/poster.jpg', cap: 'Research poster: pneumatic soft gripper for fruit harvesting' }
+      ],
+      docs: [{ src: 'assets/docs/Soft_Gripper_Research_Poster.pdf', label: 'Research poster (PDF)' }]
     },
     {
       id: 'frc', logo: 'assets/img/logos/northwood.png', group: 'Earlier Work', title: 'FRC Robot: Mechanical Lead & Autonomous Gyro-Drive', org: 'Northwood School FRC Team', date: '2024',
@@ -525,7 +600,12 @@ window.PORTFOLIO = {
       tools: ['CAD', 'Electronics', 'Engineering drawings', 'Manufacturing'],
       media: [
         { src: 'assets/img/studyunit-2.jpg', cap: 'Finished unit with drawers & laptop stand' },
-        { src: 'assets/img/studyunit-1.jpg', cap: 'In use on a home desk' }
+        { src: 'assets/img/studyunit-1.jpg', cap: 'In use on a home desk' },
+        { src: 'assets/img/studyunit/render-1.jpg', cap: 'Rendered final design' },
+        { src: 'assets/img/studyunit/render-2.jpg', cap: 'Rendered final design, open' },
+        { src: 'assets/img/studyunit/idea3-render.jpg', cap: 'Concept render' },
+        { src: 'assets/img/studyunit/idea3-top.jpg', cap: 'Concept render, top view' },
+        { type: 'video', src: 'assets/video/studyunit-bench-to-table.mp4', poster: 'assets/img/studyunit-bench-to-table-poster.jpg', cap: 'Bench-to-table mechanism animation' }
       ],
       pdf: 'pdfs/dtneaslides.pdf'
     },
@@ -546,7 +626,10 @@ window.PORTFOLIO = {
       result: 'Held 40 lbs before failure.',
       metrics: [{ n: '40 lbs', l: 'held before failure' }],
       tools: ['Truss simulation', 'Hand calculations', 'SketchUp'],
-      media: []
+      media: [
+        { src: 'assets/img/truss/report-cover.jpg', cap: 'Engineering report: cost-effective popsicle truss' }
+      ],
+      docs: [{ src: 'assets/docs/Truss_Bridge_Engineering_Report.pdf', label: 'Engineering report (PDF)' }]
     },
     {
       id: 'greenhouse', group: 'Earlier Work', title: 'Modular AC Greenhouse System', org: 'HK Science Fair', date: '2024 – 2025',
@@ -590,7 +673,7 @@ window.PORTFOLIO = {
   /* ---------------- CERTIFICATIONS ---------------- */
   certifications: [
     { t: 'Siemens Smart Manufacturing Certification', s: 'VNIT Nagpur / Siemens / 3D Engineering Automation LLP', st: 'Earned' },
-    { t: 'Lean Six Sigma Yellow Belt', s: 'DMAIC, 7 wastes', st: 'Earned' },
+    { t: 'Lean Six Sigma Yellow Belt', s: 'DMAIC, 7 wastes (Sparen & Gewinn Consulting, August 2026)', st: 'Earned', doc: 'assets/docs/Lean_Six_Sigma_Yellow_Belt.pdf' },
     { t: 'IEEE SSCS Micro-Controller Proficiency Certificate', s: 'IEEE Solid-State Circuits Society', st: 'Earned' },
     { t: 'MathWorks (edX): Drone Simulation', s: 'MATLAB & Simulink', st: 'Earned' },
     { t: 'Semiconductors for Beginners', s: 'National University of Singapore (edX): crystal lattices, bandgaps, semiconductors and solar cells', st: 'Earned' },
@@ -612,7 +695,7 @@ window.PORTFOLIO = {
     { l: 'NYAS, 2024', t: 'Winner, Wearable Tech Challenge', s: '1st of 170 global teams' },
     { l: 'NYAS, 2025', t: 'Top 10, Living in Extremes', s: 'Top 10 of 170 teams' },
     { l: 'NYAS, 2022', t: 'Runner-Up, Green Redesign', s: 'IoT & 5G smart closed-loop farm' },
-    { l: 'HKAGE, 2025', t: 'Top 50 HK Youth STEAM Talent', s: 'Hong Kong Academy for Gifted Education' },
+    { l: 'HKAGE, 2025', t: 'Top 50 HK Youth STEAM Talent', s: 'Hong Kong Academy for Gifted Education', doc: 'assets/docs/HKAGE_Top50_STEAM_Talent.pdf' },
     { l: 'IGCSE, 2023', t: 'Highest in Asia, Design Technology', s: 'King George V School' },
     { l: 'ATF, 2019', t: 'HK National Tennis Squad', s: 'Represented Hong Kong, U14' }
   ]

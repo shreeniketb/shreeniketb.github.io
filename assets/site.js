@@ -139,6 +139,7 @@
         '<h3 class="tl-group">Competitions and programs</h3><ol class="timeline">' + comps.map(tlItem).join('') + '</ol>') +
 
       band('about', false, '<div class="sec-head"><h2>About</h2></div><div class="two"><div>' +
+        (p.aboutPhoto ? '<figure class="about-photo"><img src="' + u(p.aboutPhoto.src) + '" alt=""><figcaption>' + esc(p.aboutPhoto.cap) + '</figcaption></figure>' : '') +
         p.about.map(function (t) { return '<p>' + t + '</p>'; }).join('') +
         (p.strengths && p.strengths.length ? '<div class="sw"><div class="sw-card"><h3>Strengths</h3><ul>' + p.strengths.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ul></div>' +
           '<div class="sw-card"><h3>Weaknesses</h3><ul>' + (p.weaknesses || []).map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ul></div></div>' : '') +
@@ -150,11 +151,11 @@
       band('skills', true, '<div class="sec-head"><h2>Skills and certifications</h2></div><div class="skill-grid">' +
         P.skills.map(function (s) { return '<div class="skill-card"><h3>' + esc(s.h) + '</h3><ul>' + s.items.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>'; }).join('') +
         '</div><h3 class="tl-group">Certifications</h3><ul class="certs">' +
-        P.certifications.map(function (c) { return '<li><b>' + esc(c.t) + '</b>' + (c.st !== 'Earned' ? '<span class="status">' + esc(c.st) + '</span>' : '') + '<small>' + esc(c.s) + '</small></li>'; }).join('') +
+        P.certifications.map(function (c) { return '<li><b>' + (c.doc ? '<a href="' + u(c.doc) + '" target="_blank" rel="noopener">' + esc(c.t) + ' \u2197</a>' : esc(c.t)) + '</b>' + (c.st !== 'Earned' ? '<span class="status">' + esc(c.st) + '</span>' : '') + '<small>' + esc(c.s) + '</small></li>'; }).join('') +
         '</ul>') +
 
       band('honors', false, '<div class="sec-head"><h2>Earlier honors</h2></div><div class="honors">' +
-        P.honors.map(function (h) { return '<div class="honor"><div class="yr">' + esc(h.l) + '</div><h3>' + esc(h.t) + '</h3><p>' + esc(h.s) + '</p></div>'; }).join('') +
+        P.honors.map(function (h) { return '<div class="honor"><div class="yr">' + esc(h.l) + '</div><h3>' + (h.doc ? '<a href="' + u(h.doc) + '" target="_blank" rel="noopener">' + esc(h.t) + ' \u2197</a>' : esc(h.t)) + '</h3><p>' + esc(h.s) + '</p></div>'; }).join('') +
         '</div>' + contact()) +
       '</main>' + footer();
     document.body.innerHTML = html;
@@ -177,7 +178,7 @@
     return '<img loading="lazy" src="' + u(m.src) + '" alt="' + esc(m.cap || '') + '"' + (cls ? ' class="' + cls + '"' : '') + '>';
   }
   var THEME = {
-    ampf: 'robot', siemens: 'robot', vip: 'robot', wear: 'robot', frc: 'robot', gripper: 'robot',
+    growup: 'blueprint', ampf: 'robot', siemens: 'robot', vip: 'robot', wear: 'robot', frc: 'robot', gripper: 'robot',
     aakruti: 'blueprint', studyunit: 'blueprint', adirondack: 'blueprint', truss: 'blueprint', vision: 'blueprint', greenhouse: 'blueprint',
     solar: 'circuit', energyhack: 'circuit', hackgt: 'code', harvard: 'data', tradelink: 'data',
     iise: 'data', tesla: 'data', sclo: 'network', forage: 'data', bcg: 'data', mekong: 'data'
@@ -188,7 +189,7 @@
     if (!it) { document.body.innerHTML = header() + '<main class="wrap"><p style="margin-top:40px">Project not found. <a href="' + u('') + '">Back home</a></p></main>'; return; }
     document.title = it.title + ' | ' + P.person.name;
     var media = it.media || [];
-    var coverSrc = it.cover || firstImage(it);
+    var coverSrc = it.cover === false ? null : (it.cover || firstImage(it));
     var theme = THEME[it.id] || 'data';
     var gallery = media.filter(function (m) { return m.src !== it.cover; });
     var prev = ALL[(idx - 1 + ALL.length) % ALL.length], next = ALL[(idx + 1) % ALL.length];
