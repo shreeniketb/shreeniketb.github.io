@@ -8,7 +8,7 @@
   var $ = function (sel) { return document.querySelector(sel); };
 
   var ALL = [].concat(P.experience, P.projects, P.earlier);
-  var GROUPS = ['Research & Internships', 'Competitions', 'Student Teams & Leadership', 'Earlier Work'];
+  var GROUPS = ['Research & Internships', 'Competitions', 'Student Teams & Leadership', 'Earlier Work', 'Personal Projects'];
   var link = function (it) { return u('projects/' + it.id + '/'); };
   var firstImage = function (it) {
     var m = (it.media || []).filter(function (x) { return x.type !== 'video'; })[0];
@@ -128,17 +128,7 @@
       '</div></section>' +
       '<section class="statband"><div class="wrap stats">' + p.stats.map(function (s) { return '<div class="stat"><b>' + s.n + '</b><span>' + s.l + '</span></div>'; }).join('') + '</div></section>' +
 
-      band('work', false, '<div class="sec-head"><div><h2>Work</h2><p class="muted" style="margin:0">Click any project for the full story, numbers and photos.</p></div>' +
-        '<div class="filters" role="group" aria-label="Filter projects"><button aria-pressed="true" data-f="all">All</button>' +
-        GROUPS.map(function (g) { return '<button aria-pressed="false" data-f="' + esc(g) + '">' + esc(g) + '</button>'; }).join('') + '</div></div>' +
-        '<div class="grid">' + ALL.map(card).join('') + '</div>') +
-
-      band('experience', true, '<div class="sec-head"><h2>Experience</h2></div>' +
-        '<h3 class="tl-group">Research and internships</h3><ol class="timeline">' + P.experience.map(tlItem).join('') + '</ol>' +
-        '<h3 class="tl-group">Leadership</h3><ol class="timeline">' + lead.map(tlItem).join('') + '</ol>' +
-        '<h3 class="tl-group">Competitions and programs</h3><ol class="timeline">' + comps.map(tlItem).join('') + '</ol>') +
-
-      band('about', false, '<div class="sec-head"><h2>About</h2></div><div class="two"><div>' +
+      band('about', true, '<div class="sec-head"><h2>About</h2></div><div class="two"><div>' +
         (p.aboutPhoto ? '<figure class="about-photo"><img src="' + u(p.aboutPhoto.src) + '" alt=""><figcaption>' + esc(p.aboutPhoto.cap) + '</figcaption></figure>' : '') +
         p.about.map(function (t) { return '<p>' + t + '</p>'; }).join('') +
         (p.strengths && p.strengths.length ? '<div class="sw"><div class="sw-card"><h3>Strengths</h3><ul>' + p.strengths.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ul></div>' +
@@ -147,6 +137,16 @@
           return '<div class="item"><img src="' + u(e.logo) + '" alt=""><div><h3>' + esc(e.school) + '</h3><div>' + esc(e.degree) + '</div>' +
             '<div class="muted small">' + esc(e.date) + ', ' + esc(e.place) + '</div><div class="muted small">' + esc(e.notes) + '</div></div></div>';
         }).join('') + '</div></div>') +
+
+      band('work', false, '<div class="sec-head"><div><h2>Work</h2><p class="muted" style="margin:0">Click any project for the full story, numbers and photos.</p></div>' +
+        '<div class="filters" role="group" aria-label="Filter projects"><button aria-pressed="true" data-f="all">All</button>' +
+        GROUPS.map(function (g) { return '<button aria-pressed="false" data-f="' + esc(g) + '">' + esc(g) + '</button>'; }).join('') + '</div></div>' +
+        '<div class="grid">' + ALL.map(card).join('') + '</div>') +
+
+      band('experience', false, '<div class="sec-head"><h2>Experience</h2></div>' +
+        '<h3 class="tl-group">Research and internships</h3><ol class="timeline">' + P.experience.map(tlItem).join('') + '</ol>' +
+        '<h3 class="tl-group">Leadership</h3><ol class="timeline">' + lead.map(tlItem).join('') + '</ol>' +
+        '<h3 class="tl-group">Competitions and programs</h3><ol class="timeline">' + comps.map(tlItem).join('') + '</ol>') +
 
       band('skills', true, '<div class="sec-head"><h2>Skills and certifications</h2></div><div class="skill-grid">' +
         P.skills.map(function (s) { return '<div class="skill-card"><h3>' + esc(s.h) + '</h3><ul>' + s.items.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>'; }).join('') +
@@ -178,7 +178,7 @@
     return '<img loading="lazy" src="' + u(m.src) + '" alt="' + esc(m.cap || '') + '"' + (cls ? ' class="' + cls + '"' : '') + '>';
   }
   var THEME = {
-    growup: 'blueprint', ampf: 'robot', siemens: 'robot', vip: 'robot', wear: 'robot', frc: 'robot', gripper: 'robot',
+    growup: 'blueprint', desert: 'circuit', ieee: 'circuit', room: 'blueprint', ampf: 'robot', siemens: 'robot', vip: 'robot', wear: 'robot', frc: 'robot', gripper: 'robot',
     aakruti: 'blueprint', studyunit: 'blueprint', adirondack: 'blueprint', truss: 'blueprint', vision: 'blueprint', greenhouse: 'blueprint',
     solar: 'circuit', energyhack: 'circuit', hackgt: 'code', harvard: 'data', tradelink: 'data',
     iise: 'data', tesla: 'data', sclo: 'network', forage: 'data', bcg: 'data', mekong: 'data'
@@ -200,7 +200,7 @@
         '<span><small>' + label + '</small>' + esc(x.title) + '</span></a>';
     };
     var storyCard = function (n, h, t, cls) {
-      return t ? '<div class="scard ' + (cls || '') + '"><span class="snum">' + n + '</span><h2>' + h + '</h2><p>' + esc(t) + '</p></div>' : '';
+      return t ? '<div class="scard ' + (cls || '') + '"><h2>' + h + '</h2><p>' + esc(t) + '</p></div>' : '';
     };
     var html = header() +
       '<header class="phero theme-' + theme + (coverSrc ? ' has-cover' : '') + '">' +

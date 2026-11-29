@@ -301,12 +301,12 @@ footer{padding:28px 0 40px;color:var(--ink-2);font-size:.9rem}
 
 .pstory{padding:48px 0 64px}
 .sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.scard{position:relative;background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:26px 24px 22px;box-shadow:0 2px 6px rgba(11,26,51,.05)}
+.scard{position:relative;background:var(--surface);border:1px solid var(--rule);border-top:4px solid var(--accent);border-radius:14px;padding:24px 24px 22px;box-shadow:0 2px 6px rgba(11,26,51,.05)}
 .scard .snum{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--sunk);color:var(--navy);font-weight:700;font-family:var(--serif);margin-bottom:12px}
 [data-theme=dark] .scard .snum{color:#5ad8f2}
 .scard h2{font-size:1.3rem;margin-bottom:8px}
 .scard p{margin:0;color:var(--ink);line-height:1.6}
-.scard.result{background:var(--navy);border-color:var(--navy);color:#fff}
+.scard.result{background:var(--navy);border-color:var(--navy);border-top-color:#5ad8f2;color:#fff}
 .scard.result h2{color:#fff}
 .scard.result p{color:#e3ecf8}
 .scard.result .snum{background:#5ad8f2;color:#062033}

@@ -23,8 +23,8 @@ window.PORTFOLIO = {
     github: 'github.com/shreeniketb',
     site: 'shreeniketb.github.io',
     photo: 'assets/img/profile.jpg',
-    aboutPhoto: { src: 'assets/img/valedictorian.jpg', cap: 'Giving the valedictorian address, Stamford American School, Class of 2026' },
-    banner: 'assets/img/banner-techtower.jpg',
+    aboutPhoto: { src: 'assets/img/techtower.jpg', cap: 'Tech Tower, Georgia Tech' },
+    banner: 'assets/img/banner-valedictorian.jpg',
     resume: 'assets/docs/Shreeniket_Bhat_Resume.pdf',
     resumes: [                           // shown in the Resume menu
       { label: 'Full resume (all experience)', src: 'assets/docs/Shreeniket_Bhat_Resume.pdf' },
@@ -47,7 +47,7 @@ window.PORTFOLIO = {
       ['Based in', 'Atlanta, GA'],
       ['Studying', 'B.S. Industrial & Systems Engineering, concentration in Supply Chain Engineering, minor in Robotics. Expected May 2029'],
       ['Interests', 'Smart manufacturing, Industrial automation, Robotics, Physical AI, Wearable robotics, Supply chain analytics'],
-      ['Languages', 'English, Spanish, Hindi, Mandarin, Konkani']
+      ['Languages', 'English (native), Konkani (native), Spanish (intermediate, B2+), Hindi (intermediate), Mandarin (basic), German (basic)']
     ],
     stats: [
       { n: '1st', l: 'of 35 teams<br>IISE x UCC case' },
@@ -96,7 +96,7 @@ window.PORTFOLIO = {
         { src: 'assets/img/ampf/work-2.jpg', cap: 'Vacuum line routed to the robot end effector' },
         { src: 'assets/img/ampf/work-3.jpg', cap: 'Insert fixture tray' }
       ],
-      docs: [{ src: 'assets/docs/AMPF_Lab_Safety_101.pdf', label: 'Certificate: Lab Safety 101' }, { src: 'assets/docs/AMPF_Laser_Safety_Awareness.pdf', label: 'Certificate: Laser Safety Awareness Training' }, { src: 'assets/docs/AMPF_Right_to_Know.pdf', label: 'Certificate: Right to Know' }]
+      docs: [{ src: 'assets/docs/AMPF_Tormach_Cell_Light_Curtain_Purchasing_Report.docx', label: 'Light curtain purchasing report (Word)' }, { src: 'assets/docs/AMPF_Lab_Safety_101.pdf', label: 'Certificate: Lab Safety 101' }, { src: 'assets/docs/AMPF_Laser_Safety_Awareness.pdf', label: 'Certificate: Laser Safety Awareness Training' }, { src: 'assets/docs/AMPF_Right_to_Know.pdf', label: 'Certificate: Right to Know' }]
     },
     {
       id: 'siemens', cover: 'assets/img/siemens-cell-poster.jpg', logo: 'assets/img/logos/siemens.png',
@@ -126,6 +126,8 @@ window.PORTFOLIO = {
       ],
       tools: ['Siemens NX', 'Simcenter 3D (FEA)', 'Tecnomatix Process Simulate', 'SinuTrain / G-code', 'ABB RAPID', 'KUKA cobot', 'Zeiss COMET', 'GOM Inspect'],
       media: [
+        { type: 'video', src: 'assets/video/siemens-kuka.mp4', poster: 'assets/img/siemens-kuka-poster.jpg', cap: 'Walking through the 7-axis KUKA cobot, joint by joint' },
+        { type: 'video', src: 'assets/video/siemens-sinutrain.mp4', poster: 'assets/img/siemens-sinutrain-poster.jpg', cap: 'Programming a multi-pass CNC part in SinuTrain' },
         { type: 'video', src: 'assets/video/siemens-cell.mp4', poster: 'assets/img/siemens-cell-poster.jpg', cap: 'Robotic workcell at the Siemens Centre of Excellence' }
       ]
     },
@@ -251,20 +253,21 @@ window.PORTFOLIO = {
       tools: ['SolidWorks', 'SolidWorks Flow Simulation', 'Static structural FEA', 'BOM & datasheets', 'Patent drafting'],
       media: [
         { src: 'assets/img/airshield/iso-1.jpg', cap: 'AirShield wall with two filtration modules, solar panels and wind turbines' },
+        { src: 'assets/img/airshield/cross-section.jpg', cap: 'Horizontal airflow cross-section: four-stage filter stack, sealed plenum and 47 W fan' },
+        { src: 'assets/img/airshield/street-vs-community.jpg', cap: 'The goal: street-side PM2.5 of 185 \u00b5g/m\u00b3 brought down to 27 on the community side' },
         { src: 'assets/img/airshield/front.jpg', cap: 'Front view render' },
         { src: 'assets/img/airshield/back.jpg', cap: 'Rear view render' },
         { src: 'assets/img/airshield/iso-3.jpg', cap: 'Filtration module close-up' },
         { src: 'assets/img/airshield/flow-velocity.jpg', cap: 'SolidWorks Flow Simulation: velocity through the filter module' },
         { src: 'assets/img/airshield/flow-trajectories.jpg', cap: 'Flow trajectories through the module openings' },
         { src: 'assets/img/airshield/displacement.jpg', cap: 'Static structural study: wall displacement under wind load' },
-        { src: 'assets/img/airshield/deck-07.jpg', cap: 'Final product design (competition deck)' },
-        { src: 'assets/img/airshield/deck-09.jpg', cap: 'Design validation (competition deck)' },
         { type: 'video', src: 'assets/video/airshield-flowsim-video.mp4', poster: 'assets/img/airshield/flowsim-video-poster.jpg', cap: 'Flow simulation (video)' },
         { type: 'video', src: 'assets/video/airshield-flow-trajectories-video.mp4', poster: 'assets/img/airshield/flow-trajectories-video-poster.jpg', cap: 'Flow trajectories (video)' },
         { type: 'video', src: 'assets/video/airshield-von-mises.mp4', poster: 'assets/img/airshield-von-mises-poster.jpg', cap: 'Static structural study: von Mises stress (video)' },
         { src: 'assets/img/airshield/team-call.jpg', cap: 'Team Sparkline on a design call' },
         { src: 'assets/img/airshield/shortlist.jpg', cap: 'AAKRUTI 2026 regional results: Team Sparkline shortlisted' }
-      ]
+      ],
+      docs: [{ src: 'https://canva.link/btv3w1bh3l82iwu', label: 'AAKRUTI journey video (Canva)' }, { src: 'https://canva.link/6k1azrmygc9x8nl', label: 'Pitch video (Canva)' }, { src: 'assets/docs/AirShield_FDC_Submission_Sparkline.pptx', label: 'Explore the full competition deck (PowerPoint)' }]
     },
     {
       id: 'wear', cover: 'assets/img/wear/meeting-1.jpg', logo: 'assets/img/logos/weargt.png',
@@ -437,7 +440,8 @@ window.PORTFOLIO = {
         { src: 'assets/img/hackgt/team.jpg', cap: 'The team at HackGT 13' },
         { type: 'video', src: 'assets/video/hackgt-demo.mp4', poster: 'assets/img/hackgt-demo-poster.jpg', cap: 'ScamShield-AI demo: Community Watch dashboard' },
         { type: 'video', src: 'assets/video/hackgt-caller-check.mp4', poster: 'assets/img/hackgt-caller-check-poster.jpg', cap: 'Live caller check: \u201cIs this Vanessa?\u201d' }
-      ]
+      ],
+      docs: [{ src: 'https://devpost.com/software/scamshield-ai-1wag3o', label: 'Devpost project page' }]
     },
     {
       id: 'forage', logo: 'assets/img/logos/siemens.png',
@@ -458,7 +462,8 @@ window.PORTFOLIO = {
         'Completed the Siemens Mobility operations-optimization job simulation: used process analysis to pinpoint a wheel-assembly bottleneck & propose a layout fix, presented via PowerPoint.'
       ],
       tools: ['Process analysis', 'Bottleneck analysis', 'Layout design', 'PowerPoint'],
-      media: []
+      media: [],
+      docs: [{ src: 'https://www.theforage.com/completion-certificates/YtWaumzWHmKiqP63y/pH8NRjPQN55KWunfb_YtWaumzWHmKiqP63y_6a17d031e2b90693596321fe_1780061085580_completion_certificate.pdf', label: 'Forage completion certificate' }]
     },
     {
       id: 'bcg', logo: 'assets/img/logos/bcg.png',
@@ -477,7 +482,8 @@ window.PORTFOLIO = {
         'Completed BCG\u2019s Introduction to Strategy Consulting job simulation (Forage): challenged the assumptions behind a luxury clothing client\u2019s current thinking & generated ideas to grow its sales revenue.'
       ],
       tools: ['Brainstorming & ideation', 'Critical thinking', 'Creative problem solving'],
-      media: []
+      media: [],
+      docs: [{ src: 'https://www.theforage.com/completion-certificates/SKZxezskWgmFjRvj9/4Rfzeut8gXmNwfxXv_SKZxezskWgmFjRvj9_6a17d031e2b90693596321fe_1780886395038_completion_certificate.pdf', label: 'Forage completion certificate' }]
     },
     {
       id: 'sclo', logo: 'assets/img/logos/sclo.png',
@@ -508,6 +514,55 @@ window.PORTFOLIO = {
 
   /* ---------------- EARLIER WORK (high school) ---------------- */
   earlier: [
+    {
+      id: 'desert', group: 'Earlier Work', logo: 'assets/img/logos/nyas.png',
+      title: 'DesertXtreme: A Self-Sustaining Desert Settlement', role: 'Team Lead', org: 'NYAS Junior Academy, Living in Extremes Challenge', date: 'Spring 2025',
+      cat: 'Systems Design, Energy, Research', badge: 'Top 10 Distinction of 170 teams',
+      context: 'The New York Academy of Sciences Junior Academy challenge asked teams to design for life in extreme environments. We chose the desert: a settlement that has to supply its own energy, water and food.',
+      why: 'Desert regions are growing in population while water and energy are scarce, so a settlement that runs on its own microgrid and recycles its water is a test case for building anywhere resources are tight.',
+      roleText: 'Led a five-country team. I synthesised input from 5 industry mentors into one technical proposal built around a smart microgrid backbone, covering housing, water harvesting, energy infrastructure, regenerative agriculture, the economic model and community plan.',
+      result: 'Top 10 Distinction of 170 teams in the Spring 2025 Living in Extremes Challenge.',
+      metrics: [
+        { n: 'Top 10', l: 'of 170 teams' },
+        { n: '5', l: 'countries on the team' },
+        { n: '5', l: 'industry mentors' }
+      ],
+      bullets: [
+        'Achieved Top 10 Distinction across 170 teams (Spring 2025 \u2018Living in Extremes\u2019 Challenge) by leading a five-country team to design a self-sustaining desert settlement with a smart microgrid backbone, synthesising input from 5 industry mentors into a coherent technical proposal.'
+      ],
+      tools: ['Smart microgrid design', 'Systems thinking', 'Interactive 2D and 3D models', 'Stakeholder and expert interviews'],
+      media: [
+        { src: 'assets/img/desert/slide-1.jpg', cap: 'DesertXtreme, NYAS Junior Academy, Spring 2025' },
+        { src: 'assets/img/desert/slide-4.jpg', cap: 'Modular smart grid and smart technologies' },
+        { src: 'assets/img/desert/slide-14.jpg', cap: 'Interactive 2D model' },
+        { src: 'assets/img/desert/slide-15.jpg', cap: '3D speculative models' }
+      ],
+      docs: [{ src: 'assets/docs/DesertXtreme_NYAS_Living_in_Extremes.pdf', label: 'Full presentation (PDF)' }]
+    },
+    {
+      id: 'ieee', group: 'Personal Projects',
+      title: 'Arduino Tutorials Challenge: Teaching Microcontrollers on Video', role: 'Co-creator', org: 'IEEE Solid-State Circuits Society (SSCS)', date: 'August 2026',
+      cat: 'Electronics, Teaching',
+      context: 'IEEE SSCS\u2019s Arduino Tutorials Challenge asks participants to build and explain microcontroller circuits on video. Completing it earns the SSCS Micro-Controller Proficiency Certificate.',
+      roleText: 'Built the circuits and co-presented a series of short Arduino tutorials, starting from the basics such as a blinking LED.',
+      result: 'Completed the challenge and earned the IEEE SSCS Micro-Controller Proficiency Certificate, which I now use to mentor teammates on microcontroller fundamentals.',
+      metrics: [],
+      bullets: [],
+      tools: ['Arduino (C++)', 'Breadboarding', 'Video tutorials'],
+      media: [{ type: 'video', src: 'assets/video/ieee-arduino.mp4', poster: 'assets/img/ieee-arduino-poster.jpg', cap: 'Our Arduino tutorials video' }]
+    },
+    {
+      id: 'room', group: 'Personal Projects',
+      title: '3D Room Model', role: 'Personal project', org: 'Self-directed', date: '2023',
+      cat: '3D Modelling',
+      context: 'A personal project modelling a furnished room in 3D.',
+      roleText: 'Modelled the room, its furniture and fittings, and produced a walkthrough animation.',
+      result: 'A complete 3D room model with a walkthrough video.',
+      metrics: [],
+      bullets: [],
+      tools: ['SketchUp', '3D modelling', 'Animation'],
+      media: [{ type: 'video', src: 'assets/video/room-model.mp4', poster: 'assets/img/room-model-poster.jpg', cap: 'Walkthrough of the room model' }]
+    },
     {
       id: 'growup', group: 'Earlier Work', logo: 'assets/img/logos/stamford.png', cover: false,
       title: 'GrowUP: Modular Vertical Garden for Small City Homes', org: 'IB Design Technology Internal Assessment, Stamford American School', date: 'May 2026',
@@ -547,7 +602,15 @@ window.PORTFOLIO = {
       metrics: [{ n: '1st', l: 'of 170 global teams' }, { n: '6', l: 'person team' }, { n: '\u2713', l: 'prototype built and tested' }],
       result: 'Winner, NYAS Wearable Technologies Challenge, 1st of 170 global teams, with a one-year edX professional subscription as the prize.',
       tools: ['CAD', 'Embedded IoT', 'AR concept', 'Research'],
-      media: [{ src: 'assets/img/visionx-glasses.jpg', cap: 'Smart-glasses CAD concept' }]
+      media: [
+        { src: 'assets/img/visionx/slide-1.jpg', cap: 'VisionXcelerate, NYAS Junior Academy, Spring 2024' },
+        { src: 'assets/img/visionx-glasses.jpg', cap: 'Smart-glasses CAD concept' },
+        { src: 'assets/img/visionx/slide-6.jpg', cap: 'Final feature set' },
+        { src: 'assets/img/visionx/slide-16.jpg', cap: 'Prototyping timeline' },
+        { src: 'assets/img/visionx/slide-18.jpg', cap: '3D CAD model' },
+        { src: 'assets/img/visionx/slide-21.jpg', cap: 'Results from testing our first prototype' }
+      ],
+      docs: [{ src: 'https://canva.link/bp5zmfyk3zfuiai', label: 'Symposium presentation deck (Canva)' }]
     },
     {
       id: 'gripper', group: 'Earlier Work', title: 'Pneumatic Soft Robotic Gripper for Fruit Harvesting', role: 'Independent project (solo)', org: 'Self-directed project', date: '2024',
@@ -632,7 +695,7 @@ window.PORTFOLIO = {
       roleText: 'Wrote a research paper modeling the conflict with a two-player payoff matrix and four game variations, including incomplete information.',
       result: 'Completed paper and presentation on cooperation, payoffs and decision-making.',
       tools: ['Game theory', 'Payoff matrices', 'Research writing'],
-      media: [], pdf: 'pdfs/gametheory_slides.pdf'
+      media: [{ src: 'assets/img/mekong/slide-1.jpg', cap: 'Presentation title slide' }], pdf: 'pdfs/gametheory_slides.pdf'
     },
     {
       id: 'truss', logo: 'assets/img/logos/northwood.png', group: 'Earlier Work', title: 'Popsicle Warren Truss Bridge', org: 'Northwood School', date: '2024',
@@ -647,15 +710,7 @@ window.PORTFOLIO = {
       ],
       docs: [{ src: 'assets/docs/Truss_Bridge_Engineering_Report.pdf', label: 'Engineering report (PDF)' }]
     },
-    {
-      id: 'greenhouse', group: 'Earlier Work', title: 'Modular AC Greenhouse System', org: 'HK Science Fair', date: '2024 – 2025',
-      cat: 'Systems Design',
-      context: 'Small-scale controlled-environment growing that reuses air-conditioner byproducts.',
-      roleText: 'Led a team of four: feasibility research, CAD, 3D-printed components and material testing.',
-      result: 'Presented at the HK Science Fair.',
-      tools: ['Fusion 360', '3D printing', 'Material testing'],
-      media: []
-    }
+
   ],
 
   /* ---------------- EDUCATION ---------------- */
@@ -691,8 +746,8 @@ window.PORTFOLIO = {
     { t: 'Siemens Smart Manufacturing Certification', s: 'VNIT Nagpur / Siemens / 3D Engineering Automation LLP', st: 'Earned' },
     { t: 'Lean Six Sigma Yellow Belt', s: 'DMAIC, 7 wastes (Sparen & Gewinn Consulting, August 2026)', st: 'Earned', doc: 'assets/docs/Lean_Six_Sigma_Yellow_Belt.pdf' },
     { t: 'IEEE SSCS Micro-Controller Proficiency Certificate', s: 'IEEE Solid-State Circuits Society', st: 'Earned' },
-    { t: 'MathWorks (edX): Drone Simulation', s: 'MATLAB & Simulink', st: 'Earned' },
-    { t: 'Semiconductors for Beginners', s: 'National University of Singapore (edX): crystal lattices, bandgaps, semiconductors and solar cells', st: 'Earned' },
+    { t: 'ModelSim 1: Introduction to Engineering Design', s: 'MathWorks (edX), MATLAB & Simulink drone simulation', st: 'Earned', doc: 'https://courses.edx.org/certificates/bc5e0731233443808bd3f448f92fc9e1' },
+    { t: 'Semiconductors for Beginners', s: 'National University of Singapore (edX): crystal lattices, bandgaps, semiconductors and solar cells', st: 'Earned', doc: 'https://courses.edx.org/certificates/9c01e49f2d8d4e29915d61f5ca962000' },
     { t: 'SolidWorks CSWA & CSWP', s: 'Dassault Systèmes', st: 'In progress' }
   ],
 
@@ -703,7 +758,7 @@ window.PORTFOLIO = {
     { h: 'CAD / CAM / CAE & Fabrication', items: ['Siemens NX, Simcenter 3D (FEA)', 'Tecnomatix', 'SolidWorks (Flow Simulation)', 'Fusion 360, Onshape', 'RobotStudio', 'CNC, EDM machining', 'ABB arc welding', 'Laser cutting, 3D printing'] },
     { h: 'Robotics & Electronics', items: ['ABB RAPID', 'KUKA / Fanuc cobots', 'Otto AMRs', 'NVIDIA Isaac Sim', 'Rhino / Grasshopper (learning)', 'Arduino (C++)', 'Soldering & wiring', 'Pneumatics', 'Soft robotics (silicone casting)', 'Force & tactile sensing (FSR, capacitive)', 'Surface EMG & servo/tendon actuation'] },
     { h: 'Programming & AI', items: ['Python, Java, C++', 'MATLAB / Simulink', 'M & G-code', 'Next.js / React / TypeScript', 'Node.js, REST APIs, MongoDB', 'Vercel', 'Cursor, Claude Code', 'Wispr Flow'] },
-    { h: 'Languages', items: ['English', 'Spanish', 'Hindi', 'Mandarin', 'Konkani'] }
+    { h: 'Languages', items: ['English (native)', 'Konkani (native)', 'Spanish (intermediate, B2+)', 'Hindi (intermediate)', 'Mandarin (basic)', 'German (basic)'] }
   ],
 
   /* ---------------- EARLIER HONORS (from previous site) ---------------- */
@@ -713,6 +768,6 @@ window.PORTFOLIO = {
     { l: 'NYAS, 2022', t: 'Runner-Up, Green Redesign', s: 'IoT & 5G smart closed-loop farm' },
     { l: 'HKAGE, 2025', t: 'Top 50 HK Youth STEAM Talent', s: 'Hong Kong Academy for Gifted Education', doc: 'assets/docs/HKAGE_Top50_STEAM_Talent.pdf' },
     { l: 'IGCSE, 2023', t: 'Highest in Asia, Design Technology', s: 'King George V School' },
-    { l: 'ATF, 2019', t: 'HK National Tennis Squad', s: 'Represented Hong Kong, U14' }
+    { l: 'ATF, U14', t: 'Ranked 89th in Asia, tennis', s: 'Asian Tennis Federation U14 rankings; Hong Kong national squad' }
   ]
 };
