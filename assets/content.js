@@ -101,7 +101,7 @@ window.PORTFOLIO = {
       docs: [{ src: 'assets/docs/AMPF_Tormach_Cell_Light_Curtain_Purchasing_Report.docx', label: 'Light curtain purchasing report (Word)' }, { src: 'assets/docs/AMPF_Lab_Safety_101.pdf', label: 'Certificate: Lab Safety 101' }, { src: 'assets/docs/AMPF_Laser_Safety_Awareness.pdf', label: 'Certificate: Laser Safety Awareness Training' }, { src: 'assets/docs/AMPF_Right_to_Know.pdf', label: 'Certificate: Right to Know' }]
     },
     {
-      id: 'siemens', cover: 'assets/img/siemens-cell-poster.jpg', logo: 'assets/img/logos/siemens.png',
+      id: 'siemens', cover: 'assets/img/siemens-cell-poster.jpg', thumb: 'assets/img/siemens-cell-thumb.jpg', logo: 'assets/img/logos/siemens.png',
       group: 'Research & Internships',
       title: 'Full Digital-Manufacturing Chain: CAD to Live Robots',
       role: 'Smart Manufacturing Engineering Intern',
@@ -128,9 +128,9 @@ window.PORTFOLIO = {
       ],
       tools: ['Siemens NX', 'Simcenter 3D (FEA)', 'Tecnomatix Process Simulate', 'SinuTrain / G-code', 'ABB RAPID', 'KUKA cobot', 'Zeiss COMET', 'GOM Inspect'],
       media: [
+        { type: 'video', src: 'assets/video/siemens-cell.mp4', poster: 'assets/img/siemens-cell-poster.jpg', cap: 'ABB arc-welding robot cell at the Siemens Centre of Excellence' },
         { type: 'video', src: 'assets/video/siemens-kuka.mp4', poster: 'assets/img/siemens-kuka-poster.jpg', cap: 'Walking through the 7-axis KUKA cobot, joint by joint' },
-        { type: 'video', src: 'assets/video/siemens-sinutrain.mp4', poster: 'assets/img/siemens-sinutrain-poster.jpg', cap: 'Programming a multi-pass CNC part in SinuTrain' },
-        { type: 'video', src: 'assets/video/siemens-cell.mp4', poster: 'assets/img/siemens-cell-poster.jpg', cap: 'Robotic workcell at the Siemens Centre of Excellence' }
+        { type: 'video', src: 'assets/video/siemens-sinutrain.mp4', poster: 'assets/img/siemens-sinutrain-poster.jpg', cap: 'Programming a multi-pass CNC part in SinuTrain' }
       ]
     },
     {

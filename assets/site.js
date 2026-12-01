@@ -71,7 +71,7 @@
 
   /* ---------- cards ---------- */
   function card(it) {
-    var img = firstImage(it);
+    var img = it.thumb || firstImage(it);
     var thumb;
     if (img) thumb = '<div class="thumb"><img loading="lazy" src="' + u(img) + '" alt="' + esc(it.title) + '"></div>';
     else {
