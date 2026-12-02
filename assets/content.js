@@ -73,12 +73,6 @@ window.PORTFOLIO = {
       why: 'Scanning each sample against its CAD right on the robot catches geometry problems before the sample goes to slower, more expensive X-ray CT, and proper safeguarding lets robots and people share the cell safely.',
       roleText: 'I own three workstreams in Dr. Stebner’s BeamTeam: robotic 3D inspection, vacuum handling, and machine safeguarding, working up to 20 hours a week alongside a full course load.',
       result: 'Scoped the Tormach ZA6 inspection station, shortlisted sensors for a vendor demo, drafted the light-curtain purchasing report, and built a vacuum-gripper prototype that lifted parts in a demo.',
-      metrics: [
-        { n: '3', l: 'workstreams owned' },
-        { n: '72 mm', l: 'sensor head covers the insert in one scan' },
-        { n: '4', l: 'Type 4 light curtains compared' },
-        { n: '4×', l: 'safety factor on suction cups' }
-      ],
       bullets: [
         'Own 3 workstreams automating AMR-driven production & testing of metal AM samples at an Industry 4.0 pilot facility: robotic inspection, vacuum handling, & machine safeguarding.',
         'Developing a robotic 3D inspection station on a Tormach ZA6 robot to scan metal AM samples against CAD before X-ray CT; scoped full-surface deviation analysis & point-cloud export with a research engineer.',
@@ -111,12 +105,6 @@ window.PORTFOLIO = {
       context: 'A two-month intensive covering design, simulation, CNC, robotics and inspection, certified by VNIT Nagpur, Siemens and 3D Engineering Automation LLP.',
       roleText: 'Delivered CAD/CAM/CAE/PLM workflows for healthtech and automotive use cases, then took simulated robot programs onto physical ABB and KUKA hardware.',
       result: 'Earned the Siemens Smart Manufacturing certification after working every stage of the chain hands-on.',
-      metrics: [
-        { n: '2 mo', l: 'full-chain intensive' },
-        { n: '2', l: 'FEA studies (gas tank, turbine)' },
-        { n: 'ABB + KUKA', l: 'sim paths moved to live robots' },
-        { n: '✓', l: 'Siemens Smart Manufacturing certified' }
-      ],
       bullets: [
         'Completed a 2-month intensive across the full digital-manufacturing chain (design, simulation, CNC, robotics, inspection), earning Siemens Smart Manufacturing certification.',
         'Delivered CAD/CAM/CAE/PLM workflows for healthtech & automotive in Siemens NX, Simcenter 3D, & Tecnomatix.',
@@ -146,7 +134,6 @@ window.PORTFOLIO = {
       roleText: 'Built Python data-cleaning and validation pipelines, mapped workflows, and designed Figma dashboards.',
       result: 'Eliminated all multi-format ingestion errors, identified 3 workflow bottlenecks supporting demand-planning and energy-forecasting models, and built an automated AI weekly analytics report generator. Pitched to industry mentors; awarded a US$2k scholarship.',
       metrics: [
-        { n: '3', l: 'workflow bottlenecks identified' },
         { n: 'All', l: 'multi-format ingestion errors eliminated' },
         { n: 'US$2k', l: 'scholarship, <15% acceptance' }
       ],
@@ -206,10 +193,8 @@ window.PORTFOLIO = {
       roleText: 'Led the team and pitched the plan to 901 Partners’ founder. Built the forecast, the newsvendor purchase model, Monte Carlo checks and a Python replenishment simulator.',
       result: '1st of 35 teams (131 participants), winning a $500 prize (and free Italian ice from Jeremiah\u2019s). Forecast error cut from 37.5% to 19.1%, and ~$45K (27%) expected savings identified per launch.',
       metrics: [
-        { n: '1st/35', l: 'teams, 131 participants' },
         { n: '37.5→19.1%', l: 'store-level forecast error' },
-        { n: '~$45K', l: 'expected savings per launch (27%)' },
-        { n: '1,000', l: 'Monte Carlo scenarios' }
+        { n: '~$45K', l: 'expected savings per launch (27%)' }
       ],
       bullets: [
         'Led team to 1st of 35 (131 participants) with a demand forecast, purchase, & allocation plan for Jeremiah’s Italian Ice’s 170-store limited-time launch; pitched to 901 Partners’ founder.',
@@ -241,9 +226,7 @@ window.PORTFOLIO = {
       result: 'Reached the regional finals (Top 8) and pitched to industry judges. Provisional patent application in preparation. Design validated against India’s IS:875 Zone V wind-load standard at ~3.1x factor of safety, with est. 99.89% PM2.5 removal.',
       metrics: [
         { n: '99.89%', l: 'est. PM2.5 removal at 0.20 m/s' },
-        { n: '~3.1×', l: 'factor of safety, IS:875 Zone V' },
-        { n: '3', l: 'independent claims, patent application in preparation' },
-        { n: 'Top 8', l: 'regional finalist, pitched to industry judges' }
+        { n: '~3.1×', l: 'factor of safety, IS:875 Zone V' }
       ],
       bullets: [
         'Lead a 4-member global team through the full product cycle for the AirShield solar-powered air-filtration wall: concept scoring, SolidWorks CAD, material selection, simulation, & B2G business case.',
@@ -289,9 +272,7 @@ window.PORTFOLIO = {
       result: '7 mentor-led groups building 6 prosthetic designs from one consolidated 38-item, ~$403 order, under clear safety and design rules; four mechanical subteams staffed with screened leads and moving into ACE research.',
       metrics: [
         { n: '45', l: 'members led' },
-        { n: '7', l: 'mentor-led groups, 6 prosthetic designs' },
-        { n: '15+', l: 'members upskilled in CAD & 3D printing' },
-        { n: '4', l: 'mechanical subteams for ACE 2027' }
+        { n: '15+', l: 'members upskilled in CAD & 3D printing' }
       ],
       bullets: [
         'Direct an EMG-controlled prosthetic hand build (in progress): a surface EMG sensor & skin electrodes feed Arduino threshold control driving 2 servos that actuate 5 tendon-driven fingers, with a roadmap to multi-gesture intent classification.',
@@ -325,9 +306,7 @@ window.PORTFOLIO = {
       roleText: 'Co-lead a 6-person team, continuing as co-lead in spring 2027. Mapping failure modes ahead of vision integration, learning Rhino and Grasshopper for a parametric arm simulation, and setting up team documentation and inventory.',
       result: 'All six joints of the AR4 arm are assembled. Kit reconciled against the BOM (7 missing part categories flagged), hardware labeled, and SOPs giving the team traceable progress.',
       metrics: [
-        { n: '6/6', l: 'AR4 joints assembled' },
-        { n: '6', l: 'person team co-led' },
-        { n: '7', l: 'missing part categories flagged' }
+        { n: '6/6', l: 'AR4 joints assembled' }
       ],
       bullets: [
         'Co-lead a 6-person team building a six-axis AR4 robotic arm (motors, controller, simulation) to automate sheet-metal processes; mapping failure modes ahead of Isaac Sim computer-vision integration.',
@@ -360,11 +339,6 @@ window.PORTFOLIO = {
       why: 'A demo proves an array works; a product people will actually use needs a clear dashboard, an easy setup and parts that scale. The data side turns raw panel readings into output and efficiency numbers that show whether the design is worth deploying.',
       roleText: 'I co-lead the 6-person electrical team and am the sole data lead. I led the commercialization plan, and I drive microcontroller interface, sourcing and budget decisions.',
       result: 'Project scope redefined beyond the demo to include a user-facing dashboard, ergonomic design and a modular architecture. A standardized BOM and a Power BI KPI dashboard are being set up ahead of the February demo.',
-      metrics: [
-        { n: '6', l: 'person electrical team co-led' },
-        { n: '2', l: 'team meetings a week' },
-        { n: 'Sole', l: 'data lead' }
-      ],
       bullets: [
         'Led the commercialization plan for the collapsible solar array, redefining project scope beyond the demo to include a user-facing dashboard, ergonomic design, & scalable modular architecture.',
         'Co-lead a 6-person electrical team on the collapsible solar array: assigning deliverables, managing deadlines in 2 weekly meetings, & mentoring members on microcontroller fundamentals (IEEE SSCS).',
@@ -409,11 +383,6 @@ window.PORTFOLIO = {
       context: 'An end-to-end sourcing-strategy case for Tesla, weighing supplier risk, cost and lead-time trade-offs.',
       roleText: 'Led a 3-person team (Team 14) and built the Monte Carlo model behind the recommendation.',
       result: 'Ranked sourcing options by risk-adjusted cost and delivered a 3-minute executive video pitch on deadline.',
-      metrics: [
-        { n: '10,000', l: 'Monte Carlo trials' },
-        { n: '3', l: 'person team led' },
-        { n: '3 min', l: 'executive video pitch' }
-      ],
       bullets: [
         'Led a 3-person team (Team 14) through end-to-end sourcing-strategy analysis for Tesla (supplier risk, cost, & lead-time trade-offs), delivering a 3-minute executive video pitch on deadline.',
         'Built a 10,000-trial Monte Carlo model of supply, lead-time, & cost variability to rank sourcing options by risk-adjusted cost.'
@@ -433,9 +402,7 @@ window.PORTFOLIO = {
       roleText: 'Product lead of a 4-person team. Wrote the spec, API contract and build plan, and directed AI coding agents (Cursor, Claude Code) to deliver the app.',
       result: 'Shipped a full-stack Next.js app with 27 REST endpoints in 36 hours; pitched live across 4 prize tracks and got technical feedback from NSA, Meta and SpaceX AI engineers.',
       metrics: [
-        { n: '36 hrs', l: 'spec to shipped app' },
-        { n: '27', l: 'REST endpoints' },
-        { n: '4', l: 'prize tracks pitched' }
+        { n: '36 hrs', l: 'spec to a shipped full-stack app' }
       ],
       bullets: [
         'Shipped ScamShield-AI, real-time scam-call protection, in 36 hours as product lead of a 4-person team: wrote the spec, API contract, & build plan; directed AI coding agents (Cursor, Claude Code) to deliver a full-stack Next.js app (27 REST endpoints).',
@@ -460,10 +427,6 @@ window.PORTFOLIO = {
       context: 'A Siemens Mobility operations-optimization job simulation focused on a wheel-assembly process.',
       roleText: 'Used process analysis to find the bottleneck and propose a layout change.',
       result: 'Pinpointed the wheel-assembly bottleneck and presented a layout fix in PowerPoint.',
-      metrics: [
-        { n: '1', l: 'bottleneck pinpointed' },
-        { n: '✓', l: 'layout fix proposed' }
-      ],
       bullets: [
         'Completed the Siemens Mobility operations-optimization job simulation: used process analysis to pinpoint a wheel-assembly bottleneck & propose a layout fix, presented via PowerPoint.'
       ],
@@ -503,10 +466,6 @@ window.PORTFOLIO = {
       why: 'Every speaker session, case competition and pro bono project starts with a company saying yes to a first call, so outreach is the pipeline that feeds everything else the club offers students.',
       roleText: 'I am one of three outreach officers. I source company contacts, prioritizing Georgia Tech alumni at top supply-chain companies, and I am building a Power Automate and Excel mail-merge pipeline so each officer can send personalized outreach in batches from the club\u2019s shared mailbox.',
       result: 'Outreach pipeline being built for spring 2027, working up a ladder from a first call to speaker sessions, case competitions, pro bono projects and sponsorship.',
-      metrics: [
-        { n: '3', l: 'outreach officers, each with assigned contacts' },
-        { n: '1st', l: 'priority: top supply-chain companies' }
-      ],
       bullets: [
         'Selected as one of three Corporate Outreach Officers for Georgia Tech\u2019s Supply Chain & Logistics Organization after an interview.',
         'Sourcing company contacts through CareerShift, prioritizing Georgia Tech alumni at top supply-chain companies, with LinkedIn as a secondary channel.',
@@ -528,11 +487,6 @@ window.PORTFOLIO = {
       why: 'Desert regions are growing in population while water and energy are scarce, so a settlement that runs on its own microgrid and recycles its water is a test case for building anywhere resources are tight.',
       roleText: 'Led a six-person team from five countries. I synthesised input from 5 industry mentors into one technical proposal built around a smart microgrid backbone, covering housing, water harvesting, energy infrastructure, regenerative agriculture, the economic model and community plan.',
       result: 'Top 10 Distinction of 170 teams in the Spring 2025 Living in Extremes Challenge.',
-      metrics: [
-        { n: 'Top 10', l: 'of 170 teams' },
-        { n: '6', l: 'members from 5 countries' },
-        { n: '5', l: 'industry mentors' }
-      ],
       bullets: [
         'Achieved Top 10 Distinction across 170 teams (Spring 2025 \u2018Living in Extremes\u2019 Challenge) by leading a five-country team to design a self-sustaining desert settlement with a smart microgrid backbone, synthesising input from 5 industry mentors into a coherent technical proposal.'
       ],
@@ -583,11 +537,6 @@ window.PORTFOLIO = {
       why: 'Making home gardening fit into a few square feet of balcony or wall turns an interested non-gardener into someone who actually grows plants, which is small-scale cooling and greenery for a crowded city.',
       roleText: 'Solo design project, end to end: user survey and interview, environmental analysis, concept generation and scoring, 3D-printed concept models, FEA, full engineering drawings, a manufacturing plan, prototype build and testing, and a commercial redesign.',
       result: 'Built and tested a working prototype (CNC-cut ply ladder, modular planters, adjustable LED grow lights) through a month-long growth trial, then developed a commercial version with injection-moulded planters and a flat-pack exploded assembly.',
-      metrics: [
-        { n: '56', l: 'page design folio' },
-        { n: '1 month', l: 'growth trial in low light' },
-        { n: '\u2713', l: 'prototype built and tested' }
-      ],
       bullets: [
         'Defined the problem with a user survey, an interview with a frequent home gardener and on-site light measurements (around 540 lux at noon on a cloudy balcony).',
         'Generated and scored several concepts against a prototype design specification, testing 3D-printed concept models and running FEA on the planter modules.',
@@ -611,17 +560,6 @@ window.PORTFOLIO = {
       cat: 'Wearables, Product Design', badge: 'Winner, 1st of 170 teams',
       context: 'Dementia patients lose independence as memory declines, and most assistive tech reacts after something goes wrong.',
       roleText: 'One of a 6-person team. I led CAD design, research, and the embedded IoT hardware and software stack, and designed the AR interface concept for real-time memory cues. We built and tested a working prototype.',
-      metrics: [{ n: '1st', l: 'of 170 global teams' }, { n: '6', l: 'person team' }, { n: '\u2713', l: 'prototype built and tested' }],
-      result: 'Winner, NYAS Wearable Technologies Challenge, 1st of 170 global teams, with a one-year edX professional subscription as the prize.',
-      tools: ['CAD', 'Embedded IoT', 'AR concept', 'Research'],
-      media: [
-        { src: 'assets/img/visionx/slide-1.jpg', cap: 'VisionXcelerate, NYAS Junior Academy, Spring 2024' },
-        { src: 'assets/img/visionx-glasses.jpg', cap: 'Smart-glasses CAD concept' },
-        { src: 'assets/img/visionx/slide-6.jpg', cap: 'Final feature set' },
-        { src: 'assets/img/visionx/slide-16.jpg', cap: 'Prototyping timeline' },
-        { src: 'assets/img/visionx/slide-18.jpg', cap: '3D CAD model' },
-        { src: 'assets/img/visionx/slide-21.jpg', cap: 'Results from testing our first prototype' }
-      ],
       embeds: [{ src: 'https://www.canva.com/design/DAGIHt7yziY/DQNTzZuLio3QWJeyqoAuEQ/view?embed', cap: 'VisionXcelerate symposium pitch presentation' }]
     },
     {
@@ -631,12 +569,6 @@ window.PORTFOLIO = {
       why: 'Picking delicate fruit is still mostly done by hand because rigid grippers crush it. A soft gripper that senses contact and force can handle a banana and a pineapple with the same hardware.',
       roleText: 'Self-led, end-to-end: Fusion 360 CAD, custom 3D-printed molds (Bambu Studio), 2-part Ecoflex silicone casting of every finger, Arduino-controlled pneumatics, force and touch sensing, and testing.',
       result: '100% pick success with zero damage across apples, bananas, oranges and pineapples. Demoed live to about 100\u2013200 people at a town hall exhibition.',
-      metrics: [
-        { n: '100%', l: 'pick success' },
-        { n: '0', l: 'fruit damaged' },
-        { n: '5', l: 'soft pneumatic fingers' },
-        { n: '4', l: 'fruit types: apple, banana, orange, pineapple' }
-      ],
       bullets: [
         'Designed & built a 5-finger pneumatic soft robotic gripper for gentle fruit harvesting, from Fusion 360 CAD to custom 3D-printed molds (Bambu Studio) & 2-part Ecoflex silicone casting of every actuator, all self-made.',
         'Closed a force-feedback loop on an Arduino Uno: Tekscan FlexiForce (FSR) readings stop solenoid-valve inflation at a set force limit, while a capacitive touch sensor confirms contact before grip.',

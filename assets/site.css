@@ -372,3 +372,5 @@ footer{padding:28px 0 40px;color:var(--ink-2);font-size:.9rem}
 .pembeds figcaption{padding:10px 14px;font-size:.9rem}
 .pembeds figcaption a{margin-left:8px;white-space:nowrap}
 @media (max-width:760px){.pembeds{grid-template-columns:1fr}}
+
+.pmetrics.n1{max-width:380px}.pmetrics.n2{max-width:720px}
