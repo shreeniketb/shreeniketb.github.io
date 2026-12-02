@@ -267,14 +267,13 @@ window.PORTFOLIO = {
       cat: 'Wearable Robotics, Team Leadership',
       context: 'WEAR@GT is a new Georgia Tech wearable-robotics club. New members onboard by building open-source prosthetic hands and arms in mentor-led groups; in spring 2027 the club builds a lower-body exoskeleton for a competition modeled on the University of Michigan\u2019s ACE challenge.',
       why: 'A new club\u2019s first build sets its habits. Shared purchasing, safety rules and a \u201cmodify it, don\u2019t just copy it\u201d standard turn 45 new members into engineers ready to take on a real exoskeleton competition.',
-      roleText: 'As a founding member, I lead the 45-member mechanical subteam. This fall I ran the onboarding prosthetics build and direct its EMG-controlled prosthetic hand, where surface EMG electrodes drive servo-actuated fingers; now I manage four mechanical subteams through the research and build phases of the spring 2027 ACE exoskeleton competition, after interviewing and selecting their leads.',
+      roleText: 'As a founding member, I lead the 45-member mechanical subteam. This fall I ran the onboarding prosthetics build; now I manage four mechanical subteams through the research and build phases of the spring 2027 ACE exoskeleton competition, after interviewing and selecting their leads.',
       result: '7 mentor-led groups building 6 prosthetic designs from one consolidated 38-item, ~$403 order, under clear safety and design rules; four mechanical subteams staffed with screened leads and moving into ACE research.',
       metrics: [
         { n: '45', l: 'members led' },
         { n: '15+', l: 'members upskilled in CAD & 3D printing' }
       ],
       bullets: [
-        'Direct an EMG-controlled prosthetic hand build (in progress): a surface EMG sensor & skin electrodes feed Arduino threshold control driving 2 servos that actuate 5 tendon-driven fingers, with a roadmap to multi-gesture intent classification.',
         'Lead a 45-member mechanical subteam through a 1-month onboarding build: 7 mentor-led groups building 6 open-source prosthetic hand & arm designs, with staged deliverables from design brief to final presentation.',
         'Consolidated 7 groups\u2019 BOMs into one 38-item, ~$403 club order: merged duplicates into shared bulk buys, added overlooked parts (e.g., EMG electrode cables, servo battery), & capped group budgets at $90 (1 documented exception).',
         'Set electrical safety rules for the EMG build (battery-only power while electrodes are on skin; separate servo supply with common ground) & required every team to modify at least one design part in CAD, not just copy it.',
@@ -283,7 +282,7 @@ window.PORTFOLIO = {
         'Leading research & planning for the ACE exoskeleton, assigning winter-break R&D across the subteams (assisted joint, actuation, & weight budget vs. competition handicaps) ahead of the spring design and build.',
         'Scoping intent recognition for exoskeleton control with the Electrical, Software, & Human Factors teams, so the device reads the wearer\u2019s motion intent from body signals rather than manual switching.'
       ],
-      tools: ['Surface EMG & electrodes', 'Arduino threshold control', 'Servo & tendon actuation', 'Onshape', 'BOM consolidation', 'Interviewing & team building'],
+      tools: ['Onshape', 'Servo & tendon actuation', 'BOM consolidation', 'Interviewing & team building'],
       media: [
         { src: 'assets/img/wear/hand-blue.jpg', cap: 'Printed prosthetic hand next to a human hand for scale' },
         { src: 'assets/img/wear/meeting-1.jpg', cap: 'Weekly mechanical team meeting' },
@@ -696,7 +695,7 @@ window.PORTFOLIO = {
     { h: 'Supply Chain & Analytics', items: ['Demand planning', 'Forecasting & backtesting', 'Inventory optimization (newsvendor)', 'Sourcing strategy', 'Monte Carlo simulation', 'ERP / WMS, RFID, GS1', 'Excel (PivotTables), Power BI', 'Python (Pandas), SQL (in progress)', 'KPI dashboards, Figma, D3/Recharts'] },
     { h: 'Process Excellence', items: ['Lean Six Sigma (DMAIC)', 'Continuous improvement', 'Bottleneck analysis', 'SOPs & standard work', 'Process simulation', 'Metrology (Zeiss COMET)'] },
     { h: 'CAD / CAM / CAE & Fabrication', items: ['Siemens NX, Simcenter 3D (FEA)', 'Tecnomatix', 'SolidWorks (Flow Simulation)', 'Fusion 360, Onshape', 'RobotStudio', 'CNC, EDM machining', 'ABB arc welding', 'Laser cutting, 3D printing'] },
-    { h: 'Robotics & Electronics', items: ['ABB RAPID', 'KUKA / Fanuc cobots', 'Otto AMRs', 'NVIDIA Isaac Sim', 'Rhino / Grasshopper (learning)', 'Arduino (C++)', 'Soldering & wiring', 'Pneumatics', 'Soft robotics (silicone casting)', 'Force & tactile sensing (FSR, capacitive)', 'Surface EMG & servo/tendon actuation'] },
+    { h: 'Robotics & Electronics', items: ['ABB RAPID', 'KUKA / Fanuc cobots', 'Otto AMRs', 'NVIDIA Isaac Sim', 'Rhino / Grasshopper (learning)', 'Arduino (C++)', 'Soldering & wiring', 'Pneumatics', 'Soft robotics (silicone casting)', 'Force & tactile sensing (FSR, capacitive)', 'Servo & tendon actuation'] },
     { h: 'Programming & AI', items: ['Python, Java, C++', 'MATLAB / Simulink', 'M & G-code', 'Next.js / React / TypeScript', 'Node.js, REST APIs, MongoDB', 'Vercel', 'Cursor, Claude Code', 'Wispr Flow'] },
     { h: 'Languages', items: ['English (native)', 'Konkani (native)', 'Spanish (intermediate, B2+)', 'Hindi (intermediate)', 'Mandarin (basic)', 'German (basic)'] }
   ],
