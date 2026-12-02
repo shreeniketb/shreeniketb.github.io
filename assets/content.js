@@ -33,8 +33,7 @@ window.PORTFOLIO = {
       { label: 'Supply chain & operations', src: 'assets/docs/Shreeniket_Bhat_Resume_SupplyChain.pdf' },
       { label: 'Manufacturing & process', src: 'assets/docs/Shreeniket_Bhat_Resume_Manufacturing.pdf' },
       { label: 'Mechanical design & robotics', src: 'assets/docs/Shreeniket_Bhat_Resume_Design_Robotics.pdf' },
-      { label: 'Data, AI & analytics', src: 'assets/docs/Shreeniket_Bhat_Resume_Data_Analytics.pdf' },
-      { label: 'Robotics & mechatronics', src: 'assets/docs/Shreeniket_Bhat_Resume_Robotics_Mechatronics.pdf' }
+      { label: 'Data, AI & analytics', src: 'assets/docs/Shreeniket_Bhat_Resume_Data_Analytics.pdf' }
     ],
     logos: [],                           // top logo strip disabled; logos show in the Experience timeline
     strengths: [],                       // section hidden while empty
