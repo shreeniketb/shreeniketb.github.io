@@ -290,7 +290,7 @@ window.PORTFOLIO = {
       metrics: [
         { n: '45', l: 'members led' },
         { n: '7', l: 'mentor-led groups, 6 prosthetic designs' },
-        { n: '~$403', l: 'one consolidated 38-item order' },
+        { n: '15+', l: 'members upskilled in CAD & 3D printing' },
         { n: '4', l: 'mechanical subteams for ACE 2027' }
       ],
       bullets: [

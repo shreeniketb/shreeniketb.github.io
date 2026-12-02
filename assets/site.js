@@ -218,7 +218,7 @@
       '</div></header>' +
       '<main>' +
       ((it.metrics && it.metrics.length) ? '<div class="wrap"><div class="pmetrics n' + Math.min(it.metrics.length, 4) + '">' + it.metrics.map(function (m) { return '<div><b>' + esc(m.n) + '</b><span>' + esc(m.l) + '</span></div>'; }).join('') + '</div></div>' : '<div class="pmetrics-gap"></div>') +
-      (it.why ? '<div class="wrap"><blockquote class="pwhy"><span class="qmark">“</span><p>' + esc(it.why) + '</p><cite>Why it matters</cite></blockquote></div>' : '') +
+      (it.why ? '<div class="wrap"><div class="pwhy"><h3>Why my work mattered</h3><p>' + esc(it.why) + '</p></div></div>' : '') +
       '<section class="pstory"><div class="wrap sgrid">' +
       storyCard('01', 'Context', it.context) + storyCard('02', 'My role', it.roleText) + storyCard('03', 'Result', it.result, 'result') +
       '</div></section>' +

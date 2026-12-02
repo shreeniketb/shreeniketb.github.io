@@ -293,9 +293,9 @@ footer{padding:28px 0 40px;color:var(--ink-2);font-size:.9rem}
 .pmetrics span{display:block;margin-top:6px;color:var(--ink-2);font-size:.95rem;line-height:1.35}
 .pmetrics-gap{height:40px}
 
-.pwhy{position:relative;margin:48px 0 0;padding:28px 34px 26px 84px;background:linear-gradient(135deg,#e6f7fc,#eef3fb);border-radius:14px;border:1px solid #cdeaf4}
+.pwhy{position:relative;margin:48px 0 0;padding:26px 34px 28px;border-left:5px solid var(--accent) !important;background:linear-gradient(135deg,#e6f7fc,#eef3fb);border-radius:14px;border:1px solid #cdeaf4}
 [data-theme=dark] .pwhy{background:linear-gradient(135deg,#0f2640,#111d33);border-color:var(--rule)}
-.pwhy .qmark{position:absolute;left:24px;top:-6px;font-family:var(--serif);font-size:6rem;line-height:1;color:var(--accent)}
+.pwhy h3{margin:0 0 10px;font-family:var(--sans);font-weight:700;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-ink)}
 .pwhy p{margin:0;font-family:var(--serif);font-size:1.3rem;line-height:1.5;color:var(--ink)}
 .pwhy cite{display:block;margin-top:12px;font-style:normal;font-weight:700;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-ink)}
 
@@ -350,8 +350,7 @@ footer{padding:28px 0 40px;color:var(--ink-2);font-size:.9rem}
   .phero h1{font-size:2.1rem}
   .pgallery,.pager2{grid-template-columns:1fr}
   .pgallery figure.wide{grid-column:auto;grid-row:auto}
-  .pwhy{padding:24px 20px 20px 56px}
-  .pwhy .qmark{left:12px;font-size:4.5rem}
+  .pwhy{padding:22px 20px 22px}
 }
 
 .about-photo{margin:0 0 20px;border-radius:12px;overflow:hidden;border:1px solid var(--rule)}
