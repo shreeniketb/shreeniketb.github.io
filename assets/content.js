@@ -460,11 +460,12 @@ window.PORTFOLIO = {
       result: 'Completed the simulation and earned BCG\u2019s Forage certificate.',
       metrics: [],
       bullets: [
-        'Completed BCG\u2019s Introduction to Strategy Consulting job simulation (Forage): challenged the assumptions behind a luxury clothing client\u2019s current thinking & generated ideas to grow its sales revenue.'
+        'Completed BCG\u2019s Introduction to Strategy Consulting job simulation (Forage): challenged the assumptions behind a luxury clothing client\u2019s current thinking & generated ideas to grow its sales revenue.',
+        'Built my own paradigm-shift case in the workbook: how low-cost 3D printing challenges mass-manufacturing assumptions and opens the door to custom designs.'
       ],
       tools: ['Brainstorming & ideation', 'Critical thinking', 'Creative problem solving'],
       media: [],
-      docs: [{ src: 'https://www.theforage.com/completion-certificates/SKZxezskWgmFjRvj9/4Rfzeut8gXmNwfxXv_SKZxezskWgmFjRvj9_6a17d031e2b90693596321fe_1780886395038_completion_certificate.pdf', label: 'Forage completion certificate' }]
+      docs: [{ src: 'assets/docs/BCG_Paradigm_Busting_Workbook.pptx', label: 'My paradigm-busting workbook (PowerPoint)' }, { src: 'https://www.theforage.com/completion-certificates/SKZxezskWgmFjRvj9/4Rfzeut8gXmNwfxXv_SKZxezskWgmFjRvj9_6a17d031e2b90693596321fe_1780886395038_completion_certificate.pdf', label: 'Forage completion certificate' }]
     },
     {
       id: 'sclo', logo: 'assets/img/logos/sclo.png',
@@ -525,18 +526,45 @@ window.PORTFOLIO = {
       media: [{ type: 'video', src: 'assets/video/ieee-arduino.mp4', poster: 'assets/img/ieee-arduino-poster.jpg', cap: 'Our Arduino tutorials video' }]
     },
     {
+      id: 'print3d', cover: 'assets/img/print3d/lightbox-cover.jpg', group: 'Personal Projects',
+      title: '3D Printing Builds: Display Box, Illusion Piece & Keychain', role: 'Designer & maker', org: 'Personal projects on a Bambu Lab A1', date: 'June 2026',
+      cat: '3D Printing, Product Design',
+      context: 'A set of personal 3D-printing projects designed and printed on a Bambu Lab A1 in PLA: a backlit Mercedes F1 display box, a Mercedes illusion piece, and a lip-balm keychain.',
+      why: 'Small builds are a fast way to learn a manufacturing process end to end, from modelling to slicing to finishing, and selling pieces to friends and family proved people wanted them.',
+      roleText: 'Designed the Mercedes display box from scratch in Bambu Studio, designed and printed the illusion piece and the keychain, and tested multi-colour printing techniques along the way.',
+      result: 'Sold the Mercedes illusion piece and the keychain to friends and family; the display box is printed, with its LED strip and electronics as the next step.',
+      metrics: [],
+      bullets: [
+        'Designed a backlit Mercedes F1 display box from scratch in Bambu Studio, with interchangeable coloured backgrounds.',
+        'Designed a desk or wall illusion piece that reads as the word Mercedes from the top and as the Mercedes F1 car from the front.',
+        'Learned how purge objects cut unnecessary waste during AMS colour changes, and tested it by printing a screw-shut lip-balm holder keychain as the purge object for another build.',
+        'Sold the illusion piece and the keychain to friends and family.'
+      ],
+      tools: ['Bambu Studio', 'Bambu Lab A1 + AMS', 'PLA', 'Multi-colour printing', 'Purge objects'],
+      media: [
+        { type: 'video', src: 'assets/video/print3d-lightbox.mp4', poster: 'assets/img/print3d-lightbox-poster.jpg', cap: 'Backlit display box: trying background colours' },
+        { type: 'video', src: 'assets/video/print3d-illusion.mp4', poster: 'assets/img/print3d-illusion-poster.jpg', cap: 'Illusion piece in Bambu Studio: text from the top, car from the front' },
+        { src: 'assets/img/print3d/keychain-3.jpg', cap: 'Lip-balm keychain, printed as a purge object' },
+        { src: 'assets/img/print3d/keychain-4.jpg', cap: 'Screw-shut holder with lip balm inside' },
+        { src: 'assets/img/print3d/keychain-2.jpg', cap: 'Opened holder and threaded cap' },
+        { src: 'assets/img/print3d/keychain-1.jpg', cap: 'Keychain in hand' }
+      ]
+    },
+    {
       id: 'lamp', cover: 'assets/img/lamp/9098.jpg', group: 'Personal Projects',
-      title: 'Flat-Pack Decorative Lamp: Laser-Cut Plywood', role: 'Designer & maker', org: 'Personal product design project', date: '2023',
+      title: 'Flat-Pack Dragon Lamp: Laser-Cut Plywood', role: 'Designer & maker', org: 'Personal product design project', date: '2022 – 2023',
       cat: 'Product Design, Laser Cutting',
-      context: 'A personal product-design project: a decorative lamp designed to ship flat and to be easy to assemble and take apart again.',
+      context: 'A personal product-design project, my own idea from start to finish: a decorative dragon lamp designed to ship flat and to be easy to assemble and take apart again.',
       why: 'Flat-pack design makes every part do double duty: it has to look good, lock together firmly and come apart again, so form and function have to be solved together.',
-      roleText: 'Designed the lamp myself, iterating on its form factor and aesthetic appeal; drew the parts in Techsoft 2D Design and exported the cut files; then laser engraved and cut the plywood and assembled the lamp.',
-      result: 'A flat-pack decorative lamp with engraved plywood panels that assembles and disassembles easily.',
+      roleText: 'Came up with the concept and designed the lamp myself, iterating on its form factor and aesthetic appeal through two versions before the final; drew its roughly 25 parts in Techsoft 2D Design, exported the cut files, then laser engraved and cut the plywood and assembled the lamp.',
+      result: 'A flat-pack dragon lamp of about 25 engraved plywood parts that assembles and disassembles easily, lit by a tealight for a warm orange glow.',
       metrics: [],
       bullets: [
         'Designed a flat-pack decorative lamp around easy assembly and disassembly, iterating on form factor and aesthetic appeal.',
         'Drew every part in Techsoft 2D Design and exported the files for the laser cutter.',
-        'Laser engraved and cut the plywood parts, then assembled the lamp to check fit, finish and appearance.'
+        'Laser engraved and cut the plywood parts, then assembled the lamp to check fit, finish and appearance.',
+        'Refined the design through two versions before the final, improving form and aesthetic appeal each time.',
+        'Chose a tealight over wired LEDs: it best suits the authentic Chinese style, gives a warm orange glow and leaves no wiring to distract from the form.'
       ],
       tools: ['Techsoft 2D Design', 'Laser cutting & engraving', 'Plywood', 'Product design'],
       media: [

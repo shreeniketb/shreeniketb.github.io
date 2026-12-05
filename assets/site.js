@@ -181,7 +181,7 @@
     return '<img loading="lazy" src="' + u(m.src) + '" alt="' + esc(m.cap || '') + '"' + (cls ? ' class="' + cls + '"' : '') + '>';
   }
   var THEME = {
-    growup: 'blueprint', desert: 'circuit', ieee: 'circuit', room: 'blueprint', lamp: 'blueprint', ampf: 'robot', siemens: 'robot', vip: 'robot', wear: 'robot', frc: 'robot', gripper: 'robot',
+    growup: 'blueprint', desert: 'circuit', ieee: 'circuit', room: 'blueprint', lamp: 'blueprint', print3d: 'blueprint', ampf: 'robot', siemens: 'robot', vip: 'robot', wear: 'robot', frc: 'robot', gripper: 'robot',
     aakruti: 'blueprint', studyunit: 'blueprint', adirondack: 'blueprint', truss: 'blueprint', vision: 'blueprint', greenhouse: 'blueprint',
     solar: 'circuit', energyhack: 'circuit', hackgt: 'code', harvard: 'data', tradelink: 'data',
     iise: 'data', tesla: 'data', sclo: 'network', forage: 'data', bcg: 'data', mekong: 'data'
