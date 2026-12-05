@@ -544,31 +544,37 @@ window.PORTFOLIO = {
       media: [
         { type: 'video', src: 'assets/video/print3d-lightbox.mp4', poster: 'assets/img/print3d-lightbox-poster.jpg', cap: 'Backlit display box: trying background colours' },
         { type: 'video', src: 'assets/video/print3d-illusion.mp4', poster: 'assets/img/print3d-illusion-poster.jpg', cap: 'Illusion piece in Bambu Studio: text from the top, car from the front' },
+        { type: 'video', src: 'assets/video/print3d-illusion-final.mp4', poster: 'assets/img/print3d-illusion-final-poster.jpg', cap: 'Finished illusion piece: the car from the front, Mercedes from the top' },
+        { type: 'video', src: 'assets/video/print3d-illusion-fail.mp4', poster: 'assets/img/print3d-illusion-fail-poster.jpg', cap: 'A failed print of the illusion piece, cleared from the build plate' },
         { src: 'assets/img/print3d/keychain-3.jpg', cap: 'Lip-balm keychain, printed as a purge object' },
+        { type: 'video', src: 'assets/video/print3d-keychain-open.mp4', poster: 'assets/img/print3d-keychain-open-poster.jpg', cap: 'Unscrewing the lip-balm holder' },
+        { type: 'video', src: 'assets/video/print3d-keychain-bag.mp4', poster: 'assets/img/print3d-keychain-bag-poster.jpg', cap: 'Keychain clipped to a bag' },
         { src: 'assets/img/print3d/keychain-4.jpg', cap: 'Screw-shut holder with lip balm inside' },
         { src: 'assets/img/print3d/keychain-2.jpg', cap: 'Opened holder and threaded cap' },
         { src: 'assets/img/print3d/keychain-1.jpg', cap: 'Keychain in hand' }
       ]
     },
     {
-      id: 'lamp', cover: 'assets/img/lamp/9098.jpg', group: 'Personal Projects',
-      title: 'Flat-Pack Dragon Lamp: Laser-Cut Plywood', role: 'Designer & maker', org: 'Personal product design project', date: '2022 – 2023',
+      id: 'lamp', cover: 'assets/img/lamp/9098.jpg', group: 'Earlier Work',
+      title: 'Flat-Pack Dragon Lamp: Laser-Cut Plywood', role: 'Designer & maker', org: 'Year 10 Design Technology project, “The Photon Factor”', date: '2022 – 2023',
       cat: 'Product Design, Laser Cutting',
-      context: 'A personal product-design project, my own idea from start to finish: a decorative dragon lamp designed to ship flat and to be easy to assemble and take apart again.',
+      context: 'The brief: design a slot-together desk lamp influenced by artefacts seen across Hong Kong. The dragon concept and every design decision were my own: a decorative flat-pack lamp that is easy to assemble and take apart again.',
       why: 'Flat-pack design makes every part do double duty: it has to look good, lock together firmly and come apart again, so form and function have to be solved together.',
-      roleText: 'Came up with the concept and designed the lamp myself, iterating on its form factor and aesthetic appeal through two versions before the final; drew its roughly 25 parts in Techsoft 2D Design, exported the cut files, then laser engraved and cut the plywood and assembled the lamp.',
+      roleText: 'Ran the full design process myself: research, mood board and existing-product analysis, a design specification, four initial concepts, card models, then 3D CAD in SketchUp and 2D Design. I iterated through two versions before the final, drew its roughly 25 slot-together parts in Techsoft 2D Design, then laser engraved and cut the plywood and assembled the lamp.',
       result: 'A flat-pack dragon lamp of about 25 engraved plywood parts that assembles and disassembles easily, lit by a tealight for a warm orange glow.',
       metrics: [],
       bullets: [
-        'Designed a flat-pack decorative lamp around easy assembly and disassembly, iterating on form factor and aesthetic appeal.',
+        'Researched Hong Kong and Chinese design influences, analysed existing flat-pack lamps and wrote a design specification before sketching four concepts.',
+        'Designed a flat-pack dragon lamp around easy assembly and disassembly, iterating on form factor and aesthetic appeal with card models and 3D CAD in SketchUp.',
         'Drew every part in Techsoft 2D Design and exported the files for the laser cutter.',
         'Laser engraved and cut the plywood parts, then assembled the lamp to check fit, finish and appearance.',
         'Refined the design through two versions before the final, improving form and aesthetic appeal each time.',
         'Chose a tealight over wired LEDs: it best suits the authentic Chinese style, gives a warm orange glow and leaves no wiring to distract from the form.'
       ],
-      tools: ['Techsoft 2D Design', 'Laser cutting & engraving', 'Plywood', 'Product design'],
+      tools: ['Techsoft 2D Design', 'SketchUp', 'Laser cutting & engraving', 'Card modelling', 'Plywood', 'Product design'],
       media: [
         { src: 'assets/img/lamp/9098.jpg', cap: 'Finished lamp among plants' },
+        { type: 'video', src: 'assets/video/lamp-cad.mp4', poster: 'assets/img/lamp-cad-poster.jpg', cap: '3D CAD animation of the dragon lamp' },
         { src: 'assets/img/lamp/9020.jpg', cap: 'Dragon-form lamp lit, side view' },
         { src: 'assets/img/lamp/8999.jpg', cap: 'Lamp lit, showing the engraved ring' },
         { src: 'assets/img/lamp/8596.jpg', cap: 'Lamp lit on its stand' },
@@ -578,8 +584,13 @@ window.PORTFOLIO = {
         { src: 'assets/img/lamp/8588.jpg', cap: 'Flat-pack ring parts straight off the laser cutter' },
         { src: 'assets/img/lamp/8584.jpg', cap: 'Testing the interlocking form' },
         { src: 'assets/img/lamp/8581.jpg', cap: 'Laser-engraved panel detail' },
-        { src: 'assets/img/lamp/8582.jpg', cap: 'Engraved pattern detail' }
-      ]
+        { src: 'assets/img/lamp/8582.jpg', cap: 'Engraved pattern detail' },
+        { src: 'assets/img/lamp/deck-8.jpg', cap: 'Design folio: initial dragon and Hong Kong lantern ideas' },
+        { src: 'assets/img/lamp/deck-15.jpg', cap: 'Design folio: 2D CAD parts and slot layout' },
+        { src: 'assets/img/lamp/deck-19.jpg', cap: 'Design folio: first and final 3D models in SketchUp' },
+        { src: 'assets/img/lamp/deck-21.jpg', cap: 'Design folio: final plywood model and evaluation' }
+      ],
+      docs: [{ src: 'assets/docs/Dragon_Lamp_Design_Folio.pdf', label: 'Full design folio (PDF)' }]
     },
     {
       id: 'room', group: 'Personal Projects',
