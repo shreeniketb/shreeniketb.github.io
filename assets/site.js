@@ -206,7 +206,7 @@
       return t ? '<div class="scard ' + (cls || '') + '"><h2>' + h + '</h2><p>' + esc(t) + '</p></div>' : '';
     };
     var html = header() +
-      '<header class="phero theme-' + theme + (coverSrc ? ' has-cover' : '') + '">' +
+      '<header class="phero theme-' + theme + (coverSrc ? ' has-cover' : '') + ((it.metrics && it.metrics.length) ? '' : ' no-metrics') + '">' +
       (coverSrc ? '<div class="phero-img" style="background-image:url(\'' + u(coverSrc) + '\')"></div>' : '') +
       '<div class="phero-shade"></div>' +
       '<div class="wrap phero-in"><a class="crumb" href="' + u('') + '#work">← All work</a>' +

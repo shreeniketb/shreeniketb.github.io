@@ -38,7 +38,7 @@ window.PORTFOLIO = {
     logos: [],                           // top logo strip disabled; logos show in the Experience timeline
     strengths: [],                       // section hidden while empty
     weaknesses: [],
-    intro: 'I’m an Industrial & Systems Engineering student at Georgia Tech who likes making machines, processes and people work better together. I do paid research at Georgia Tech’s Advanced Manufacturing Pilot Facility, co-lead robotics and energy teams, and use data to make supply-chain decisions.',
+    intro: 'I’m an Industrial & Systems Engineering student at Georgia Tech who likes making machines, processes and people work better together. I do paid research at Georgia Tech’s Advanced Manufacturing Pilot Facility, lead club teams, and use data and simulation to make supply-chain decisions.',
     about: [
       'I was born in India, grew up in Hong Kong, and now study <strong>Industrial & Systems Engineering at Georgia Tech</strong> (#1 IE program, U.S. News). Most of my work sits where hardware meets operations: robotic cells, inspection, fixtures and safety on one side; forecasting, sourcing and process improvement on the other.',
       'Right now I’m a paid research assistant in Dr. Stebner’s BeamTeam at the <strong>Advanced Manufacturing Pilot Facility</strong>, owning workstreams that automate how metal additive-manufactured samples are produced, inspected and handled. Before Georgia Tech I spent two months at the <strong>Siemens Centre of Excellence</strong> working across the full digital-manufacturing chain, from CAD and FEA to CNC, robot simulation and live ABB and KUKA hardware.',
@@ -51,9 +51,9 @@ window.PORTFOLIO = {
       ['Languages', 'English (native), Konkani (native), Spanish (intermediate, B2+), Hindi (intermediate), Mandarin (basic), German (basic)']
     ],
     stats: [
-      { n: '1st', l: 'of 35 teams<br>IISE x UCC case' },
-      { n: '3', l: 'research workstreams<br>GT AMPF' },
-      { n: '45', l: 'member subteam<br>led at WEAR@GT' },
+      { n: '1st', l: 'of 35 teams<br>IISE x UCC case competition' },
+      { n: '3', l: 'robotic workstreams I own for<br>GTMI AMPF’s AMR project' },
+      { n: '45', l: 'member mechanical team<br>I lead at WEAR@GT' },
       { n: '45/45', l: 'IB Diploma<br>Valedictorian' }
     ]
   },

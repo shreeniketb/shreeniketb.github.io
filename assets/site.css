@@ -489,3 +489,51 @@ h1,h2,h3,h4{font-weight:700;letter-spacing:-.005em}
 .pgallery figure{display:flex;flex-direction:column}
 .pgallery figure.wide img,.pgallery figure.wide video{flex:1;min-height:0}
 .card .thumb.type{background:#14294d var(--pat)}
+
+/* =================== v4: natural surfaces, no beige boxes =================== */
+:root{--band:#f4f6f9;--sunk:#eef1f5;--rule:#e2e6ec}
+[data-theme=dark]{--band:#141a23;--sunk:#1a212d;--rule:#2a3342}
+.phero-in{padding:24px var(--gutter) 96px}
+.phero.no-metrics .phero-in{padding-bottom:56px}
+.phero.no-metrics + main .pmetrics-gap{height:8px}
+.pmeta img{border:0}
+
+/* facts: plain list, no box */
+.facts{background:transparent;border:0;border-left:1px solid var(--rule);padding:4px 0 4px 32px}
+[data-theme=dark] .facts{border-left-color:var(--rule)}
+.facts div{padding:10px 0}
+
+/* honors: simple entries separated by rules */
+.honors{gap:0 40px}
+.honor{background:transparent;border:0;border-top:1px solid var(--rule);padding:18px 0 20px}
+.honor .yr{color:var(--ink-2);font-weight:600}
+
+/* skills: open columns */
+.skill-card,.band.alt .skill-card{background:transparent;border:0;border-top:1px solid var(--rule);padding:18px 0 8px}
+.skill-card li::marker{color:var(--ink-2)}
+
+/* why my work mattered: solid navy statement band */
+.pwhy,[data-theme=dark] .pwhy{background:var(--navy);border:0 !important;padding:34px 40px;color:#fff}
+.pwhy h3{color:#8fdcef}
+.pwhy p{color:#fff}
+
+/* story: plain columns, result highlighted */
+.scard{background:transparent;border:0;border-top:1px solid var(--rule);padding:20px 0 0}
+.scard.result{background:transparent;border-top:1px solid var(--rule)}
+.scard.result h2{color:var(--ink)}
+.scard.result p{color:var(--ink);font-weight:600}
+.didlist{gap:0}
+.didlist li{background:transparent;border:0;border-top:1px solid var(--rule);padding:16px 0;grid-template-columns:40px 1fr}
+.didlist li::before{font-size:1.05rem;color:var(--ink-2);font-weight:600}
+.band.alt .didlist li{background:transparent}
+.pdocs a{background:transparent;border:1px solid var(--rule);padding:12px 18px}
+.pdocs a:hover{border-color:var(--accent)}
+.pcard{background:transparent;border-top:1px solid var(--rule);padding:16px 0}
+.ptools span{background:var(--sunk);color:var(--ink);font-weight:600}
+[data-theme=dark] .ptools span{background:var(--sunk)}
+
+/* gallery: masonry columns, no row gaps */
+.pgallery{display:block;columns:3 300px;column-gap:14px}
+.pgallery figure,.pgallery figure.wide{break-inside:avoid;margin:0 0 14px;display:block}
+.pgallery img,.pgallery video,.pgallery figure.wide img,.pgallery figure.wide video,.pgallery figure:not(.wide) img,.pgallery figure:not(.wide) video{width:100%;height:auto;max-height:none;aspect-ratio:auto;object-fit:contain}
+.pgallery figcaption{padding:6px 2px 0}
