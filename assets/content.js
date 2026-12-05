@@ -117,7 +117,7 @@ window.PORTFOLIO = {
       media: [
         { type: 'video', src: 'assets/video/siemens-cell.mp4', poster: 'assets/img/siemens-cell-poster.jpg', cap: 'ABB arc-welding robot cell at the Siemens Centre of Excellence' },
         { type: 'video', src: 'assets/video/siemens-kuka.mp4', poster: 'assets/img/siemens-kuka-poster.jpg', cap: 'Walking through the 7-axis KUKA cobot, joint by joint' },
-        { type: 'video', src: 'assets/video/siemens-sinutrain.mp4', poster: 'assets/img/siemens-sinutrain-poster.jpg', cap: 'Programming a multi-pass CNC part in SinuTrain' },
+        { type: 'video', src: 'assets/video/siemens-sinutrain.mp4', poster: 'assets/img/siemens-sinutrain-poster.jpg', cap: 'Programming a multi-pass canned-cycle CNC program in SinuTrain' },
         { type: 'video', src: 'assets/video/siemens-welding.mp4', poster: 'assets/img/siemens-welding-poster.jpg', cap: 'ABB robot arc welding live' },
         { type: 'video', src: 'assets/video/siemens-rapid-code.mp4', poster: 'assets/img/siemens-rapid-code-poster.jpg', cap: 'Editing RAPID code on the ABB teach pendant' },
         { type: 'video', src: 'assets/video/siemens-abb-run.mp4', poster: 'assets/img/siemens-abb-run-poster.jpg', cap: 'ABB robot running the programmed path' },
@@ -126,7 +126,7 @@ window.PORTFOLIO = {
         { type: 'video', src: 'assets/video/siemens-fea-mesh.mp4', poster: 'assets/img/siemens-fea-mesh-poster.jpg', cap: 'Building a 3D FEA mesh in Simcenter 3D' },
         { type: 'video', src: 'assets/video/siemens-airfoil-mesh.mp4', poster: 'assets/img/siemens-airfoil-mesh-poster.jpg', cap: 'Simplifying a turbine-airfoil mesh for temperature and pressure FEA' },
         { type: 'video', src: 'assets/video/siemens-assembly-station.mp4', poster: 'assets/img/siemens-assembly-station-poster.jpg', cap: 'Cobot assembly station' },
-        { type: 'video', src: 'assets/video/siemens-robot-cell2.mp4', poster: 'assets/img/siemens-robot-cell2-poster.jpg', cap: 'Cobot cell beside a CNC machine' },
+        { type: 'video', src: 'assets/video/siemens-robot-cell2.mp4', poster: 'assets/img/siemens-robot-cell2-poster.jpg', cap: 'Smart-factory flow path: AGV route and ASRS (automated storage and retrieval system)' },
         { type: 'video', src: 'assets/video/siemens-cabinet.mp4', poster: 'assets/img/siemens-cabinet-poster.jpg', cap: 'Inside a workcell control cabinet' }
       ]
     },
@@ -523,6 +523,35 @@ window.PORTFOLIO = {
       bullets: [],
       tools: ['Arduino (C++)', 'Breadboarding', 'Video tutorials'],
       media: [{ type: 'video', src: 'assets/video/ieee-arduino.mp4', poster: 'assets/img/ieee-arduino-poster.jpg', cap: 'Our Arduino tutorials video' }]
+    },
+    {
+      id: 'lamp', cover: 'assets/img/lamp/9098.jpg', group: 'Personal Projects',
+      title: 'Flat-Pack Decorative Lamp: Laser-Cut Plywood', role: 'Designer & maker', org: 'Personal product design project', date: '2023',
+      cat: 'Product Design, Laser Cutting',
+      context: 'A personal product-design project: a decorative lamp designed to ship flat and to be easy to assemble and take apart again.',
+      why: 'Flat-pack design makes every part do double duty: it has to look good, lock together firmly and come apart again, so form and function have to be solved together.',
+      roleText: 'Designed the lamp myself, iterating on its form factor and aesthetic appeal; drew the parts in Techsoft 2D Design and exported the cut files; then laser engraved and cut the plywood and assembled the lamp.',
+      result: 'A flat-pack decorative lamp with engraved plywood panels that assembles and disassembles easily.',
+      metrics: [],
+      bullets: [
+        'Designed a flat-pack decorative lamp around easy assembly and disassembly, iterating on form factor and aesthetic appeal.',
+        'Drew every part in Techsoft 2D Design and exported the files for the laser cutter.',
+        'Laser engraved and cut the plywood parts, then assembled the lamp to check fit, finish and appearance.'
+      ],
+      tools: ['Techsoft 2D Design', 'Laser cutting & engraving', 'Plywood', 'Product design'],
+      media: [
+        { src: 'assets/img/lamp/9098.jpg', cap: 'Finished lamp among plants' },
+        { src: 'assets/img/lamp/9020.jpg', cap: 'Dragon-form lamp lit, side view' },
+        { src: 'assets/img/lamp/8999.jpg', cap: 'Lamp lit, showing the engraved ring' },
+        { src: 'assets/img/lamp/8596.jpg', cap: 'Lamp lit on its stand' },
+        { src: 'assets/img/lamp/8597.jpg', cap: 'Engraved dragon body and tail segments' },
+        { src: 'assets/img/lamp/9009.jpg', cap: 'Base and stand detail' },
+        { src: 'assets/img/lamp/9109.jpg', cap: 'Lamp outdoors' },
+        { src: 'assets/img/lamp/8588.jpg', cap: 'Flat-pack ring parts straight off the laser cutter' },
+        { src: 'assets/img/lamp/8584.jpg', cap: 'Testing the interlocking form' },
+        { src: 'assets/img/lamp/8581.jpg', cap: 'Laser-engraved panel detail' },
+        { src: 'assets/img/lamp/8582.jpg', cap: 'Engraved pattern detail' }
+      ]
     },
     {
       id: 'room', group: 'Personal Projects',
