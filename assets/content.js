@@ -538,11 +538,11 @@ window.PORTFOLIO = {
         'Designed a backlit Mercedes F1 display box from scratch in Bambu Studio, with interchangeable coloured backgrounds.',
         'Designed a desk or wall illusion piece that reads as the word Mercedes from the top and as the Mercedes F1 car from the front.',
         'Learned how purge objects cut unnecessary waste during AMS colour changes, and tested it by printing a screw-shut lip-balm holder keychain as the purge object for another build.',
-        'Diagnosed a failed print of the illusion piece: thin sections with small gaps lost bed adhesion, and fast retraction and travel moves dragged the nozzle over the part. Fixed it by adding brims and reorienting the model to avoid filament drag.',
+        'Diagnosed a failed print of the illusion piece: thin sections with small gaps lost bed adhesion, and fast retraction and travel moves dragged the nozzle over the part. Fixed it by adding brims, reorienting the model, turning on z-hop on retraction and setting travel moves to avoid crossing walls, so the nozzle no longer dragged filament across the part.',
         'Finished the illusion piece with a blow torch to remove stringing and dragged filament for a smoother, more professional look.',
         'Sold the illusion piece and the keychain to friends and family.'
       ],
-      tools: ['Bambu Studio', 'Bambu Lab A1 + AMS', 'PLA', 'Multi-colour printing', 'Purge objects', 'Brims & print orientation', 'Heat finishing'],
+      tools: ['Bambu Studio', 'Bambu Lab A1 + AMS', 'PLA', 'Multi-colour printing', 'Purge objects', 'Brims & print orientation', 'Z-hop & travel tuning', 'Heat finishing'],
       media: [
         { type: 'video', src: 'assets/video/print3d-lightbox.mp4', poster: 'assets/img/print3d-lightbox-poster.jpg', cap: 'Backlit display box: trying background colours' },
         { type: 'video', src: 'assets/video/print3d-illusion.mp4', poster: 'assets/img/print3d-illusion-poster.jpg', cap: 'Illusion piece in Bambu Studio: text from the top, car from the front' },
