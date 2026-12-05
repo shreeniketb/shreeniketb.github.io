@@ -117,7 +117,17 @@ window.PORTFOLIO = {
       media: [
         { type: 'video', src: 'assets/video/siemens-cell.mp4', poster: 'assets/img/siemens-cell-poster.jpg', cap: 'ABB arc-welding robot cell at the Siemens Centre of Excellence' },
         { type: 'video', src: 'assets/video/siemens-kuka.mp4', poster: 'assets/img/siemens-kuka-poster.jpg', cap: 'Walking through the 7-axis KUKA cobot, joint by joint' },
-        { type: 'video', src: 'assets/video/siemens-sinutrain.mp4', poster: 'assets/img/siemens-sinutrain-poster.jpg', cap: 'Programming a multi-pass CNC part in SinuTrain' }
+        { type: 'video', src: 'assets/video/siemens-sinutrain.mp4', poster: 'assets/img/siemens-sinutrain-poster.jpg', cap: 'Programming a multi-pass CNC part in SinuTrain' },
+        { type: 'video', src: 'assets/video/siemens-welding.mp4', poster: 'assets/img/siemens-welding-poster.jpg', cap: 'ABB robot arc welding live' },
+        { type: 'video', src: 'assets/video/siemens-rapid-code.mp4', poster: 'assets/img/siemens-rapid-code-poster.jpg', cap: 'Editing RAPID code on the ABB teach pendant' },
+        { type: 'video', src: 'assets/video/siemens-abb-run.mp4', poster: 'assets/img/siemens-abb-run-poster.jpg', cap: 'ABB robot running the programmed path' },
+        { type: 'video', src: 'assets/video/siemens-cell-sim.mp4', poster: 'assets/img/siemens-cell-sim-poster.jpg', cap: 'Robotic cell simulation' },
+        { type: 'video', src: 'assets/video/siemens-human-sim.mp4', poster: 'assets/img/siemens-human-sim-poster.jpg', cap: 'Human simulation in Tecnomatix Process Simulate' },
+        { type: 'video', src: 'assets/video/siemens-fea-mesh.mp4', poster: 'assets/img/siemens-fea-mesh-poster.jpg', cap: 'Building a 3D FEA mesh in Simcenter 3D' },
+        { type: 'video', src: 'assets/video/siemens-airfoil-mesh.mp4', poster: 'assets/img/siemens-airfoil-mesh-poster.jpg', cap: 'Simplifying a turbine-airfoil mesh for temperature and pressure FEA' },
+        { type: 'video', src: 'assets/video/siemens-assembly-station.mp4', poster: 'assets/img/siemens-assembly-station-poster.jpg', cap: 'Cobot assembly station' },
+        { type: 'video', src: 'assets/video/siemens-robot-cell2.mp4', poster: 'assets/img/siemens-robot-cell2-poster.jpg', cap: 'Cobot cell beside a CNC machine' },
+        { type: 'video', src: 'assets/video/siemens-cabinet.mp4', poster: 'assets/img/siemens-cabinet-poster.jpg', cap: 'Inside a workcell control cabinet' }
       ]
     },
     {
@@ -172,7 +182,14 @@ window.PORTFOLIO = {
         'Designed UI/UX mockups for AI-guided warehouse packing workflows.'
       ],
       tools: ['Excel (PivotTables)', 'ERP / WMS', 'RFID', 'GS1', 'Usability testing', 'UI/UX mockups'],
-      media: []
+      cover: false,
+      media: [
+        { src: 'assets/img/tradelink/page-1.jpg', cap: 'Usability review: landing-page visibility and branding fixes' },
+        { src: 'assets/img/tradelink/page-2.jpg', cap: 'Usability review: onboarding message and start button' },
+        { src: 'assets/img/tradelink/page-3.jpg', cap: 'Usability review: text-format and wrap errors in the packing flow' },
+        { src: 'assets/img/tradelink/page-4.jpg', cap: 'Usability review: colour scheme and contrast' }
+      ],
+      docs: [{ src: 'assets/docs/TradeLink_mLinkOne_Usability_Testing.pdf', label: 'mLinkOne usability testing and feedback (PDF)' }],
     }
   ],
 
@@ -288,7 +305,7 @@ window.PORTFOLIO = {
         { src: 'assets/img/wear/meeting-1.jpg', cap: 'Weekly mechanical team meeting' },
         { src: 'assets/img/wear/hand-orange.jpg', cap: 'Printed prosthetic hand' },
         { src: 'assets/img/wear/parts.jpg', cap: 'Printed finger parts for the onboarding build' },
-        { src: 'assets/img/wear/meeting-2.jpg', cap: 'Mechanical subteam working session' },
+        { src: 'assets/img/wear/meeting-2.jpg', cap: 'Onshape CAD workshop I organized for the mechanical subteam' },
         { src: 'assets/img/wear/meeting-3.jpg', cap: 'Onboarding groups at work' }
       ]
     },
@@ -493,7 +510,7 @@ window.PORTFOLIO = {
         { src: 'assets/img/desert/slide-15.jpg', cap: '3D speculative models' }
       ],
       embeds: [{ src: 'https://www.canva.com/design/DAGklDYymvQ/fUkMKjNJHttJ2NfCqG1CUg/view?embed', cap: 'DesertXtreme presentation' }],
-      docs: [{ src: 'assets/docs/DesertXtreme_NYAS_Living_in_Extremes.pdf', label: 'Full presentation (PDF)' }]
+      docs: [{ src: 'assets/docs/DesertXtreme_Executive_Summary.pdf', label: 'Executive summary (PDF)' }, { src: 'assets/docs/DesertXtreme_NYAS_Living_in_Extremes.pdf', label: 'Full presentation (PDF)' }]
     },
     {
       id: 'ieee', group: 'Personal Projects',
@@ -551,11 +568,18 @@ window.PORTFOLIO = {
       docs: [{ src: 'assets/docs/GrowUP_IB_Design_Technology_IA.pdf', label: 'Full design folio (PDF, 56 pages)' }]
     },
     {
-      id: 'vision', logo: 'assets/img/logos/nyas.png', group: 'Competitions', title: 'VisionXcelerate: AR Smart Glasses for Dementia', org: 'NYAS Junior Academy', date: '2024',
+      id: 'vision', cover: 'assets/img/vision/render-glasses.jpg', logo: 'assets/img/logos/nyas.png', group: 'Competitions', title: 'VisionXcelerate: AR Smart Glasses for Dementia', org: 'NYAS Junior Academy', date: '2024',
       cat: 'Wearables, Product Design', badge: 'Winner, 1st of 170 teams',
       context: 'Dementia patients lose independence as memory declines, and most assistive tech reacts after something goes wrong.',
       roleText: 'One of a 6-person team. I led CAD design, research, and the embedded IoT hardware and software stack, and designed the AR interface concept for real-time memory cues. We built and tested a working prototype.',
-      embeds: [{ src: 'https://www.canva.com/design/DAGIHt7yziY/DQNTzZuLio3QWJeyqoAuEQ/view?embed', cap: 'VisionXcelerate symposium pitch presentation' }]
+      embeds: [{ src: 'https://www.canva.com/design/DAGIHt7yziY/DQNTzZuLio3QWJeyqoAuEQ/view?embed', cap: 'VisionXcelerate symposium pitch presentation' }],
+      media: [
+        { src: 'assets/img/vision/render-glasses.jpg', cap: 'Smart-glasses CAD render' },
+        { src: 'assets/img/vision/render-front.jpg', cap: 'Glasses with cord, front render' },
+        { src: 'assets/img/vision/cad-laptop.jpg', cap: 'Modelling the frame in CAD' },
+        { src: 'assets/img/vision/prototype.jpg', cap: 'Embedded IoT prototype on the bench' }
+      ],
+      docs: [{ src: 'assets/docs/VisionXcelerate_Presentation.pdf', label: 'Symposium presentation (PDF)' }, { src: 'assets/docs/VisionXcelerate_NYAS_Winner_Certificate.pdf', label: 'NYAS winner certificate (PDF)' }]
     },
     {
       id: 'gripper', group: 'Personal Projects', title: 'Pneumatic Soft Robotic Gripper for Fruit Harvesting', role: 'Independent project (solo)', org: 'Self-directed project', date: '2024',
@@ -577,6 +601,9 @@ window.PORTFOLIO = {
         { src: 'assets/img/gripper-test.jpg', cap: 'Testing the Arduino control circuit' },
         { src: 'assets/img/gripper-slice.jpg', cap: 'Slicing the 3D-printed base' },
         { src: 'assets/img/gripper-expo.jpg', cap: 'Presenting at the town hall exhibition' },
+        { type: 'video', src: 'assets/video/gripper-apple-test.mp4', poster: 'assets/img/gripper-apple-test-poster.jpg', cap: 'Picking up an apple in a live test' },
+        { src: 'assets/img/gripper/finger-cad.jpg', cap: 'Single soft-finger CAD with internal air chambers' },
+        { src: 'assets/img/gripper/finger-flex.jpg', cap: 'Cast silicone finger flexing under pressure' },
         { src: 'assets/img/gripper/poster.jpg', cap: 'Research poster: pneumatic soft gripper for fruit harvesting' }
       ],
       docs: [{ src: 'assets/docs/Soft_Gripper_Research_Poster.pdf', label: 'Research poster (PDF)' }]
@@ -591,7 +618,9 @@ window.PORTFOLIO = {
       media: [
         { type: 'video', src: 'assets/video/frc-1.mp4', poster: 'assets/img/frc-1-poster.jpg', cap: 'Robot in action, clip 1' },
         { type: 'video', src: 'assets/video/frc-2.mp4', poster: 'assets/img/frc-2-poster.jpg', cap: 'Robot in action, clip 2' },
-        { type: 'video', src: 'assets/video/frc-3.mp4', poster: 'assets/img/frc-3-poster.jpg', cap: 'Robot in action, clip 3' }
+        { type: 'video', src: 'assets/video/frc-3.mp4', poster: 'assets/img/frc-3-poster.jpg', cap: 'Robot in action, clip 3' },
+        { type: 'video', src: 'assets/video/frc-4.mp4', poster: 'assets/img/frc-4-poster.jpg', cap: 'Robot climbing the ramp' },
+        { type: 'video', src: 'assets/video/frc-programming.mp4', poster: 'assets/img/frc-programming-poster.jpg', cap: 'Learning to program and debug the drive code' }
       ]
     },
     {
@@ -624,6 +653,18 @@ window.PORTFOLIO = {
         { type: 'video', src: 'assets/video/studyunit-idea3.mp4', poster: 'assets/img/studyunit-idea3-poster.jpg', cap: 'Concept 3: compact unit, developed into the final design' },
         { src: 'assets/img/studyunit/idea3-render.jpg', cap: 'Concept 3 render' },
         { src: 'assets/img/studyunit/idea3-top.jpg', cap: 'Concept 3, top view' },
+        { src: 'assets/img/studyunit/sketch-a.jpg', cap: 'Orthographic sketches, first concept direction' },
+        { src: 'assets/img/studyunit/sketch-b.jpg', cap: 'Orthographic sketches, second concept direction' },
+        { src: 'assets/img/studyunit/side-drawers.jpg', cap: 'Early model with side drawers and laptop stand' },
+        { src: 'assets/img/studyunit/ladder-model.jpg', cap: 'Concept 2 model: ladder-style organiser' },
+        { src: 'assets/img/studyunit/ladder-trays.jpg', cap: 'Concept 2 with pull-out trays' },
+        { src: 'assets/img/studyunit/development.jpg', cap: 'Developing the compact unit: lid, fans and display' },
+        { src: 'assets/img/studyunit/lid-detail.jpg', cap: 'Lid hinge and storage detail' },
+        { src: 'assets/img/studyunit/stand-linkage.jpg', cap: 'Laptop-stand linkage mechanism' },
+        { src: 'assets/img/studyunit/exploded.jpg', cap: 'Exploded assembly' },
+        { src: 'assets/img/studyunit/top-fans.jpg', cap: 'Top view with ventilation fans' },
+        { src: 'assets/img/studyunit/final-keyboard.jpg', cap: 'Final model with keyboard' },
+        { src: 'assets/img/studyunit/final-laptop.jpg', cap: 'Final model with laptop on the stand' },
         { src: 'assets/img/studyunit-2.jpg', cap: 'Card scale model with drawers & laptop stand' },
         { src: 'assets/img/studyunit-1.jpg', cap: 'Scale model tested on a home desk' }
       ],
@@ -647,6 +688,7 @@ window.PORTFOLIO = {
       metrics: [{ n: '40 lbs', l: 'held before failure' }],
       tools: ['Truss simulation', 'Hand calculations', 'SketchUp'],
       media: [
+        { src: 'assets/img/truss/cad.jpg', cap: 'Truss bridge CAD model across two abutments' },
         { src: 'assets/img/truss/report-cover.jpg', cap: 'Engineering report: cost-effective popsicle truss' }
       ],
       docs: [{ src: 'assets/docs/Truss_Bridge_Engineering_Report.pdf', label: 'Engineering report (PDF)' }]

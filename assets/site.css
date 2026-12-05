@@ -501,3 +501,10 @@ h1,h2,h3,h4{font-weight:700;letter-spacing:-.005em}
 .pgallery figure,.pgallery figure.wide{break-inside:avoid;margin:0 0 14px;display:block}
 .pgallery img,.pgallery video,.pgallery figure.wide img,.pgallery figure.wide video,.pgallery figure:not(.wide) img,.pgallery figure:not(.wide) video{width:100%;height:auto;max-height:none;aspect-ratio:auto;object-fit:contain}
 .pgallery figcaption{padding:6px 2px 0}
+
+/* full Tech Tower banner behind the stats */
+.statband{min-height:calc(100vw * 425 / 1400);display:flex;align-items:flex-end;background:linear-gradient(0deg,rgba(9,24,52,.92) 0%,rgba(9,24,52,.6) 32%,rgba(9,24,52,0) 62%),var(--bg,none) center/cover no-repeat,var(--navy)}
+[data-theme=dark] .statband{background:linear-gradient(0deg,rgba(6,14,30,.94) 0%,rgba(6,14,30,.65) 32%,rgba(6,14,30,.1) 62%),var(--bg,none) center/cover no-repeat,#0e1b31}
+.statband .wrap{width:100%}
+.statband .stats{min-height:0}
+.stat{border-right-color:rgba(255,255,255,.22)}
