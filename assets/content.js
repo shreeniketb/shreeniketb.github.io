@@ -538,14 +538,16 @@ window.PORTFOLIO = {
         'Designed a backlit Mercedes F1 display box from scratch in Bambu Studio, with interchangeable coloured backgrounds.',
         'Designed a desk or wall illusion piece that reads as the word Mercedes from the top and as the Mercedes F1 car from the front.',
         'Learned how purge objects cut unnecessary waste during AMS colour changes, and tested it by printing a screw-shut lip-balm holder keychain as the purge object for another build.',
+        'Diagnosed a failed print of the illusion piece: thin sections with small gaps lost bed adhesion, and fast retraction and travel moves dragged the nozzle over the part. Fixed it by adding brims and reorienting the model to avoid filament drag.',
+        'Finished the illusion piece with a blow torch to remove stringing and dragged filament for a smoother, more professional look.',
         'Sold the illusion piece and the keychain to friends and family.'
       ],
-      tools: ['Bambu Studio', 'Bambu Lab A1 + AMS', 'PLA', 'Multi-colour printing', 'Purge objects'],
+      tools: ['Bambu Studio', 'Bambu Lab A1 + AMS', 'PLA', 'Multi-colour printing', 'Purge objects', 'Brims & print orientation', 'Heat finishing'],
       media: [
         { type: 'video', src: 'assets/video/print3d-lightbox.mp4', poster: 'assets/img/print3d-lightbox-poster.jpg', cap: 'Backlit display box: trying background colours' },
         { type: 'video', src: 'assets/video/print3d-illusion.mp4', poster: 'assets/img/print3d-illusion-poster.jpg', cap: 'Illusion piece in Bambu Studio: text from the top, car from the front' },
         { type: 'video', src: 'assets/video/print3d-illusion-final.mp4', poster: 'assets/img/print3d-illusion-final-poster.jpg', cap: 'Finished illusion piece: the car from the front, Mercedes from the top' },
-        { type: 'video', src: 'assets/video/print3d-illusion-fail.mp4', poster: 'assets/img/print3d-illusion-fail-poster.jpg', cap: 'A failed print of the illusion piece, cleared from the build plate' },
+        { type: 'video', src: 'assets/video/print3d-illusion-fail.mp4', poster: 'assets/img/print3d-illusion-fail-poster.jpg', cap: 'Failed first print: thin, closely spaced sections lost bed adhesion and the nozzle dragged over them' },
         { src: 'assets/img/print3d/keychain-3.jpg', cap: 'Lip-balm keychain, printed as a purge object' },
         { type: 'video', src: 'assets/video/print3d-keychain-open.mp4', poster: 'assets/img/print3d-keychain-open-poster.jpg', cap: 'Unscrewing the lip-balm holder' },
         { type: 'video', src: 'assets/video/print3d-keychain-bag.mp4', poster: 'assets/img/print3d-keychain-bag-poster.jpg', cap: 'Keychain clipped to a bag' },
