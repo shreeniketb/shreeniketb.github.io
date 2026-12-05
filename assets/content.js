@@ -89,7 +89,8 @@ window.PORTFOLIO = {
         { type: 'video', src: 'assets/video/ampf-vacuum-1.mp4', poster: 'assets/img/ampf-vacuum-1-poster.jpg', cap: 'Vacuum gripper prototype lifting a part' },
         { src: 'assets/img/ampf/work-1.jpg', cap: 'Fitting the vacuum gripper to the robot' },
         { src: 'assets/img/ampf/work-2.jpg', cap: 'Vacuum line routed to the robot end effector' },
-        { src: 'assets/img/ampf/work-3.jpg', cap: 'Insert fixture tray' }
+        { src: 'assets/img/ampf/work-3.jpg', cap: 'Insert fixture tray' },
+        { type: 'video', src: 'assets/video/ampf-amr.mp4', poster: 'assets/img/ampf-amr-poster.jpg', cap: 'The autonomous mobile robot (AMR) the cell is built around' }
       ],
       docs: [{ src: 'assets/docs/AMPF_Tormach_Cell_Light_Curtain_Purchasing_Report.docx', label: 'Light curtain purchasing report (Word)' }, { src: 'assets/docs/AMPF_Lab_Safety_101.pdf', label: 'Certificate: Lab Safety 101' }, { src: 'assets/docs/AMPF_Laser_Safety_Awareness.pdf', label: 'Certificate: Laser Safety Awareness Training' }, { src: 'assets/docs/AMPF_Right_to_Know.pdf', label: 'Certificate: Right to Know' }]
     },
@@ -119,12 +120,16 @@ window.PORTFOLIO = {
         { type: 'video', src: 'assets/video/siemens-kuka.mp4', poster: 'assets/img/siemens-kuka-poster.jpg', cap: 'Walking through the 7-axis KUKA cobot, joint by joint' },
         { type: 'video', src: 'assets/video/siemens-sinutrain.mp4', poster: 'assets/img/siemens-sinutrain-poster.jpg', cap: 'Programming a multi-pass canned-cycle CNC program in SinuTrain' },
         { type: 'video', src: 'assets/video/siemens-welding.mp4', poster: 'assets/img/siemens-welding-poster.jpg', cap: 'ABB robot arc welding live' },
+        { type: 'video', src: 'assets/video/siemens-jogging.mp4', poster: 'assets/img/siemens-jogging-poster.jpg', cap: 'First attempt at jogging the robot along different coordinate axes' },
         { type: 'video', src: 'assets/video/siemens-rapid-code.mp4', poster: 'assets/img/siemens-rapid-code-poster.jpg', cap: 'Editing RAPID code on the ABB teach pendant' },
         { type: 'video', src: 'assets/video/siemens-abb-run.mp4', poster: 'assets/img/siemens-abb-run-poster.jpg', cap: 'ABB robot running the programmed path' },
         { type: 'video', src: 'assets/video/siemens-cell-sim.mp4', poster: 'assets/img/siemens-cell-sim-poster.jpg', cap: 'Robotic cell simulation' },
         { type: 'video', src: 'assets/video/siemens-human-sim.mp4', poster: 'assets/img/siemens-human-sim-poster.jpg', cap: 'Human simulation in Tecnomatix Process Simulate' },
         { type: 'video', src: 'assets/video/siemens-fea-mesh.mp4', poster: 'assets/img/siemens-fea-mesh-poster.jpg', cap: 'Building a 3D FEA mesh in Simcenter 3D' },
+        { type: 'video', src: 'assets/video/siemens-fea-modes.mp4', poster: 'assets/img/siemens-fea-modes-poster.jpg', cap: 'FEA: natural frequency mode shapes' },
+        { type: 'video', src: 'assets/video/siemens-fea-graph.mp4', poster: 'assets/img/siemens-fea-graph-poster.jpg', cap: 'FEA simulation results and graphing' },
         { type: 'video', src: 'assets/video/siemens-airfoil-mesh.mp4', poster: 'assets/img/siemens-airfoil-mesh-poster.jpg', cap: 'Simplifying a turbine-airfoil mesh for temperature and pressure FEA' },
+        { type: 'video', src: 'assets/video/siemens-cnc-controller.mp4', poster: 'assets/img/siemens-cnc-controller-poster.jpg', cap: 'Setting up a part on the Siemens CNC controller' },
         { type: 'video', src: 'assets/video/siemens-assembly-station.mp4', poster: 'assets/img/siemens-assembly-station-poster.jpg', cap: 'Cobot assembly station' },
         { type: 'video', src: 'assets/video/siemens-robot-cell2.mp4', poster: 'assets/img/siemens-robot-cell2-poster.jpg', cap: 'Smart-factory flow path: AGV route and ASRS (automated storage and retrieval system)' },
         { type: 'video', src: 'assets/video/siemens-cabinet.mp4', poster: 'assets/img/siemens-cabinet-poster.jpg', cap: 'Inside a workcell control cabinet' }
@@ -275,7 +280,7 @@ window.PORTFOLIO = {
       docs: [{ src: 'assets/docs/AirShield_FDC_Submission_Sparkline.pptx', label: 'Explore the full competition deck (PowerPoint)' }]
     },
     {
-      id: 'wear', thumb: 'assets/img/wear/hand-blue.jpg', cover: 'assets/img/wear/meeting-1.jpg', logo: 'assets/img/logos/weargt.png',
+      id: 'wear', thumb: 'assets/img/wear/hand-blue.jpg', cover: 'assets/img/wear/showcase-2.jpg', logo: 'assets/img/logos/weargt.png',
       group: 'Student Teams & Leadership',
       title: 'Leading Mechanical for a Wearable-Robotics Club: Prosthetics to Exoskeleton',
       role: 'Mechanical Subteam Lead & Founding Member',
@@ -284,8 +289,8 @@ window.PORTFOLIO = {
       cat: 'Wearable Robotics, Team Leadership',
       context: 'WEAR@GT is a new Georgia Tech wearable-robotics club. New members onboard by building open-source prosthetic hands and arms in mentor-led groups; in spring 2027 the club builds a lower-body exoskeleton for a competition modeled on the University of Michigan\u2019s ACE challenge.',
       why: 'A new club\u2019s first build sets its habits. Shared purchasing, safety rules and a \u201cmodify it, don\u2019t just copy it\u201d standard turn 45 new members into engineers ready to take on a real exoskeleton competition.',
-      roleText: 'As a founding member, I lead the 45-member mechanical subteam. This fall I ran the onboarding prosthetics build; now I manage four mechanical subteams through the research and build phases of the spring 2027 ACE exoskeleton competition, after interviewing and selecting their leads.',
-      result: '7 mentor-led groups building 6 prosthetic designs from one consolidated 38-item, ~$403 order, under clear safety and design rules; four mechanical subteams staffed with screened leads and moving into ACE research.',
+      roleText: 'As a founding member, I lead the 45-member mechanical team. This fall I ran the onboarding prosthetics build. Now I recruit and manage four mechanical subteams, lead mechanical R&D for the spring 2027 ACE exoskeleton competition, own the overall mechanical design choices and coordinate integration with the Electrical, Software and Human Factors teams.',
+      result: '7 mentor-led groups presented 6 prosthetic designs at the onboarding showcase; four mechanical subteams are staffed with interviewed leads and working through 32 allocated R&D tasks for the ACE build.',
       metrics: [
         { n: '45', l: 'members led' },
         { n: '15+', l: 'members upskilled in CAD & 3D printing' }
@@ -295,12 +300,15 @@ window.PORTFOLIO = {
         'Consolidated 7 groups\u2019 BOMs into one 38-item, ~$403 club order: merged duplicates into shared bulk buys, added overlooked parts (e.g., servo batteries), & capped group budgets at $90 (1 documented exception).',
         'Set electrical safety rules for the EMG build (battery-only power while electrodes are on skin; separate servo supply with common ground) & required every team to modify at least one design part in CAD, not just copy it.',
         'Run weekly team meetings (agendas, slides, published minutes), organized an Onshape CAD workshop, & analyzed the UMich ACE 2027 lower-body exoskeleton rulebook (scoring, weight handicaps, deadlines) to brief the team for the spring 2027 effort.',
-        'Manage 4 mechanical subteams for the ACE exoskeleton (Structures & Joints, Actuation & Transmission, Attachment & Fit, Materials & Manufacturing); interviewed and screened subteam leads for leadership & technical qualities.',
-        'Leading research & planning for the ACE exoskeleton, assigning winter-break R&D across the subteams (assisted joint, actuation, & weight budget vs. competition handicaps) ahead of the spring design and build.',
+        'Recruited the four mechanical sub-leads and deputies through applications and interviews, selecting for leadership, clarity and technical confidence.',
+        'Manage the four mechanical subteams for the ACE exoskeleton (Structures & Joints, Actuation & Transmission, Attachment & Fit, Materials & Manufacturing), owning overall mechanical design choices and cross-team integration with Electrical, Software and Human Factors.',
+        'Lead mechanical R&D for ACE: allocated 32 research tasks across the subteams (assisted joints, actuation, attachment, materials and the weight budget against competition handicaps), with weekly check-ins feeding the January design decisions.',
         'Scoping intent recognition for exoskeleton control with the Electrical, Software, & Human Factors teams, so the device reads the wearer\u2019s motion intent from body signals rather than manual switching.'
       ],
-      tools: ['Onshape', 'Servo & tendon actuation', 'BOM consolidation', 'Interviewing & team building'],
+      tools: ['Onshape', 'Servo & tendon actuation', 'BOM consolidation', 'Interviewing & recruiting', 'R&D planning', 'Cross-team integration'],
       media: [
+        { src: 'assets/img/wear/showcase-2.jpg', cap: 'Onboarding showcase: groups present their prosthetic designs' },
+        { src: 'assets/img/wear/showcase-1.jpg', cap: 'A group presenting its final design at the showcase' },
         { src: 'assets/img/wear/hand-blue.jpg', cap: 'Printed prosthetic hand next to a human hand for scale' },
         { src: 'assets/img/wear/meeting-1.jpg', cap: 'Weekly mechanical team meeting' },
         { src: 'assets/img/wear/hand-orange.jpg', cap: 'Printed prosthetic hand' },
@@ -366,26 +374,32 @@ window.PORTFOLIO = {
       ]
     },
     {
-      id: 'energyhack', logo: 'assets/img/logos/energygt.png',
+      id: 'energyhack', cover: 'assets/img/banners/energyhack.jpg', logo: 'assets/img/logos/energygt.png',
       group: 'Student Teams & Leadership',
-      title: 'EnergyHack@GT 2027: Judges and Sponsors',
-      role: 'Judging & Sponsor Co-Head',
-      org: 'EnergyHack@GT 2027, Energy@GT',
+      title: 'EnergyHack@GT 2027: Judges, Sponsors and an Automated Outreach Pipeline',
+      role: 'Judging and Sponsor Chair',
+      org: 'EnergyHack@GT 2027, Energy Club @ Georgia Tech',
       date: 'November 2026 – Present',
-      cat: 'Event Leadership, Industry Relations',
-      context: 'EnergyHack@GT is Energy@GT\u2019s energy-focused hackathon, running January 22\u201324, 2027.',
-      why: 'A hackathon is only as good as the people who judge it and the companies that back it: credible judges give teams real feedback, and sponsors fund the prizes and bring the problems.',
-      roleText: 'I co-head judging and sponsor outreach with one other organizer, sharing both rather than splitting them: recruiting industry judges and sponsors and working with them through the event.',
-      result: 'Outreach under way for the January 2027 event.',
+      cat: 'Event Leadership, Industry Relations, Automation',
+      context: 'EnergyHack@GT is the Energy Club\u2019s annual hackathon: about 150 students across three tracks (Energy Markets & Policy, Energy Optimization and Energy Hardware), January 22\u201324, 2027 at Georgia Tech.',
+      why: 'A hackathon is only as good as the people who judge it and the companies that back it. Credible judges give teams real feedback, and sponsors fund the prizes and bring the problems worth solving.',
+      roleText: 'I lead judge recruitment and sponsor outreach together with a second chair. I researched and built the judge and sponsor pipeline, wrote the outreach, and built my own Power Automate pipeline so personalized emails go out from my Georgia Tech Outlook in controlled, tracked batches.',
+      result: 'A sourced pipeline of 78 judge candidates and 30+ sponsor prospects per track, and a working outreach pipeline tested end to end before the first live batch.',
       metrics: [],
       bullets: [
-        'Co-head judging & sponsor outreach for the EnergyHack@GT 2027 hackathon (Jan. 22\u201324), working with sponsors & judges.'
+        'Built a judge and sponsor tracker matched to the club\u2019s master sheet: 78 judge candidates and 30+ sponsor prospects per track, each with a public source and no guessed emails.',
+        'Routed every sponsor through the club\u2019s ownership rules (assigned exec, channel sign-off for new companies, warm intros before cold outreach), so no company gets contacted twice.',
+        'Built my own Power Automate pipeline from an Excel tracker: each email assembles a personalized greeting and fit line, only approved rows send, and every row is stamped Sent so nobody is emailed twice.',
+        'Designed it to fail safe: test mode is the default and routes every email to my own inbox, and a live send needs the mode and a typed confirmation word.',
+        'Verify each judge\u2019s current role and email against public sources before any send, and release invitations in small batches to stay within Outlook limits and keep replies manageable.'
       ],
-      tools: ['Sponsor outreach', 'Judging logistics'],
-      media: []
+      tools: ['Power Automate', 'Excel', 'Outlook', 'Sponsor outreach', 'Judge recruitment'],
+      media: [
+        { src: 'assets/img/banners/energyhack.jpg', cap: 'Energy Club @ Georgia Tech leadership team' }
+      ]
     },
     {
-      id: 'tesla', logo: 'assets/img/logos/sclo.png',
+      id: 'tesla', cover: 'assets/img/banners/tesla.jpg', logo: 'assets/img/logos/sclo.png',
       group: 'Competitions',
       title: 'Tesla Sourcing Strategy under Uncertainty',
       role: 'Team Lead',
@@ -429,7 +443,7 @@ window.PORTFOLIO = {
       docs: [{ src: 'https://devpost.com/software/scamshield-ai-1wag3o', label: 'Devpost project page' }]
     },
     {
-      id: 'forage', logo: 'assets/img/logos/siemens.png',
+      id: 'forage', cover: 'assets/img/banners/siemens-mobility.jpg', logo: 'assets/img/logos/siemens.png',
       group: 'Competitions',
       title: 'Wheel-Assembly Bottleneck & Layout Fix',
       role: 'Participant',
@@ -468,7 +482,7 @@ window.PORTFOLIO = {
       docs: [{ src: 'assets/docs/BCG_Paradigm_Busting_Workbook.pptx', label: 'My paradigm-busting workbook (PowerPoint)' }, { src: 'https://www.theforage.com/completion-certificates/SKZxezskWgmFjRvj9/4Rfzeut8gXmNwfxXv_SKZxezskWgmFjRvj9_6a17d031e2b90693596321fe_1780886395038_completion_certificate.pdf', label: 'Forage completion certificate' }]
     },
     {
-      id: 'sclo', logo: 'assets/img/logos/sclo.png',
+      id: 'sclo', cover: 'assets/img/banners/sclo.jpg', logo: 'assets/img/logos/sclo.png',
       group: 'Student Teams & Leadership',
       title: 'Bringing Supply-Chain Employers to Georgia Tech Students',
       role: 'Corporate Outreach Officer',
@@ -477,16 +491,19 @@ window.PORTFOLIO = {
       cat: 'Industry Relations, Leadership',
       context: 'SCLO is Georgia Tech\u2019s supply chain and logistics student organization. Its speaker sessions, Supply Chain Day, case competitions and semester-long pro bono projects all depend on companies agreeing to take part.',
       why: 'Every speaker session, case competition and pro bono project starts with a company saying yes to a first call, so outreach is the pipeline that feeds everything else the club offers students.',
-      roleText: 'I am one of three outreach officers. I source company contacts, prioritizing Georgia Tech alumni at top supply-chain companies, and I am building a Power Automate and Excel mail-merge pipeline so each officer can send personalized outreach in batches from the club\u2019s shared mailbox.',
-      result: 'Outreach pipeline being built for spring 2027, working up a ladder from a first call to speaker sessions, case competitions, pro bono projects and sponsorship.',
+      roleText: 'As Corporate Outreach Officer I source company contacts, prioritizing Georgia Tech alumni and Georgia-based supply-chain professionals, and I built my own Power Automate pipeline that sends personalized, targeted outreach from my Georgia Tech Outlook in tracked batches.',
+      result: 'A working, tested outreach pipeline for spring 2027 that matches each contact to the right ask, from Supply Chain Day invitations to weekly speaker sessions.',
       bullets: [
-        'Selected as one of three Corporate Outreach Officers for Georgia Tech\u2019s Supply Chain & Logistics Organization after an interview.',
-        'Sourcing company contacts through CareerShift, prioritizing Georgia Tech alumni at top supply-chain companies, with LinkedIn as a secondary channel.',
-        'Building a Power Automate and Excel mail-merge pipeline so officers can send personalized outreach in batches from the club\u2019s shared mailbox.',
-        'Working companies up an engagement ladder: a first call, then a speaker or info session (weekly meetings, Supply Chain Day), then case competitions, semester-long pro bono projects and sponsorship.'
+        'Built my own Power Automate pipeline from an Excel tracker that sends personalized outreach from my Georgia Tech Outlook, with a daily send cap, the Supply Chain Day flyer attached where relevant, and each row stamped Sent so nobody is emailed twice.',
+        'Designed it to fail safe: test mode is the default and routes every email to my own inbox, and a live send needs the mode and a typed confirmation word.',
+        'Targeted each contact with the right ask: campus-engagement and talent-acquisition contacts get the Supply Chain Day invitation, and engineering and supply-chain professionals get a weekly speaker-session invitation.',
+        'Source contacts through CareerShift, prioritizing Georgia Tech alumni and Georgia-based professionals, and verify every email and role before sending.',
+        'Work companies up an engagement ladder: a first call, then a speaker or info session, then case competitions, semester-long pro bono projects and sponsorship.'
       ],
-      tools: ['Power Automate', 'Excel mail merge', 'CareerShift', 'LinkedIn', 'Outlook'],
-      media: []
+      tools: ['Power Automate', 'Excel', 'Outlook', 'CareerShift', 'LinkedIn'],
+      media: [
+        { src: 'assets/img/banners/sclo.jpg', cap: 'Georgia Tech Supply Chain Day' }
+      ]
     }
   ],
 
@@ -652,7 +669,7 @@ window.PORTFOLIO = {
       docs: [{ src: 'assets/docs/VisionXcelerate_Presentation.pdf', label: 'Symposium presentation (PDF)' }, { src: 'assets/docs/VisionXcelerate_NYAS_Winner_Certificate.pdf', label: 'NYAS winner certificate (PDF)' }]
     },
     {
-      id: 'gripper', group: 'Personal Projects', title: 'Pneumatic Soft Robotic Gripper for Fruit Harvesting', role: 'Independent project (solo)', org: 'Self-directed project', date: '2024',
+      id: 'gripper', cover: 'assets/img/gripper/assembled.jpg', group: 'Personal Projects', title: 'Pneumatic Soft Robotic Gripper for Fruit Harvesting', role: 'Independent project (solo)', org: 'Self-directed project', date: '2024',
       cat: 'Soft Robotics, Force Sensing, Biomimicry', badge: '100% pick success, zero damage',
       context: 'Rigid grippers bruise soft produce; small farms need compliant, low-cost alternatives, a problem I saw in rural Indian agriculture.',
       why: 'Picking delicate fruit is still mostly done by hand because rigid grippers crush it. A soft gripper that senses contact and force can handle a banana and a pineapple with the same hardware.',
@@ -666,6 +683,8 @@ window.PORTFOLIO = {
       ],
       tools: ['Fusion 360', 'Bambu Studio', 'Ecoflex silicone casting', 'Arduino Uno', 'Tekscan FlexiForce (FSR)', 'Capacitive touch sensor', 'Air pump & solenoid valves', 'Suction cup'],
       media: [
+        { type: 'video', src: 'assets/video/gripper-orange.mp4', poster: 'assets/img/gripper-orange-poster.jpg', cap: 'Grasping an orange' },
+        { src: 'assets/img/gripper/assembled.jpg', cap: 'Assembled five-finger gripper' },
         { src: 'assets/img/gripper-cad.jpg', cap: 'Gripper CAD model' },
         { src: 'assets/img/gripper-proto.png', cap: 'Working prototype with pumps & valves' },
         { src: 'assets/img/gripper-test.jpg', cap: 'Testing the Arduino control circuit' },
@@ -674,18 +693,24 @@ window.PORTFOLIO = {
         { type: 'video', src: 'assets/video/gripper-apple-test.mp4', poster: 'assets/img/gripper-apple-test-poster.jpg', cap: 'Picking up an apple in a live test' },
         { src: 'assets/img/gripper/finger-cad.jpg', cap: 'Single soft-finger CAD with internal air chambers' },
         { src: 'assets/img/gripper/finger-flex.jpg', cap: 'Cast silicone finger flexing under pressure' },
+        { src: 'assets/img/gripper/mould.jpg', cap: '3D-printed moulds for casting the silicone fingers' },
+        { src: 'assets/img/gripper/finger-channels.jpg', cap: 'Cast finger top piece with its air channels' },
+        { type: 'video', src: 'assets/video/gripper-pump-test.mp4', poster: 'assets/img/gripper-pump-test-poster.jpg', cap: 'Testing the pump with an integrated finger' },
+        { type: 'video', src: 'assets/video/gripper-touch-test.mp4', poster: 'assets/img/gripper-touch-test-poster.jpg', cap: 'Testing and debugging the touch-sensor input that triggers actuation' },
+        { type: 'video', src: 'assets/video/gripper-fsr-test.mp4', poster: 'assets/img/gripper-fsr-test-poster.jpg', cap: 'Reading FlexiForce pressure-sensor data' },
         { src: 'assets/img/gripper/poster.jpg', cap: 'Research poster: pneumatic soft gripper for fruit harvesting' }
       ],
       docs: [{ src: 'assets/docs/Soft_Gripper_Research_Poster.pdf', label: 'Research poster (PDF)' }]
     },
     {
-      id: 'frc', thumb: 'assets/img/frc-3-poster.jpg', logo: 'assets/img/logos/northwood.png', group: 'Competitions', title: 'FRC Robot: Mechanical Lead & Autonomous Gyro-Drive', org: 'Northwood School FRC Team', date: '2024',
+      id: 'frc', cover: 'assets/img/frc/robot.jpg', thumb: 'assets/img/frc/robot.jpg', logo: 'assets/img/logos/northwood.png', group: 'Competitions', title: 'FRC Robot: Mechanical Lead & Autonomous Gyro-Drive', org: 'Northwood School FRC Team', date: '2024',
       cat: 'Robotics, Controls', badge: '3rd, South Florida Regional',
       context: 'FRC robots drift in the 15-second autonomous period; the team had no experienced programmer.',
       roleText: 'Mechanical Lead on the team; also taught myself Java and wrote the gyro-drive autonomous routine that self-corrects heading.',
       result: '3rd at South Florida Regional and 4th at NY Tech Valley Regional (2024).',
       tools: ['Java', 'WPILib', 'Gyro control', 'Mechanical build'],
       media: [
+        { src: 'assets/img/frc/robot.jpg', cap: 'Our competition robot in the pits' },
         { type: 'video', src: 'assets/video/frc-1.mp4', poster: 'assets/img/frc-1-poster.jpg', cap: 'Robot in action, clip 1' },
         { type: 'video', src: 'assets/video/frc-2.mp4', poster: 'assets/img/frc-2-poster.jpg', cap: 'Robot in action, clip 2' },
         { type: 'video', src: 'assets/video/frc-3.mp4', poster: 'assets/img/frc-3-poster.jpg', cap: 'Robot in action, clip 3' },
