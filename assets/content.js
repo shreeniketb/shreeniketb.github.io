@@ -258,7 +258,7 @@ window.PORTFOLIO = {
       docs: [{ src: 'assets/docs/AirShield_FDC_Submission_Sparkline.pptx', label: 'Explore the full competition deck (PowerPoint)' }]
     },
     {
-      id: 'wear', cover: 'assets/img/wear/meeting-1.jpg', logo: 'assets/img/logos/weargt.png',
+      id: 'wear', thumb: 'assets/img/wear/hand-blue.jpg', cover: 'assets/img/wear/meeting-1.jpg', logo: 'assets/img/logos/weargt.png',
       group: 'Student Teams & Leadership',
       title: 'Leading Mechanical for a Wearable-Robotics Club: Prosthetics to Exoskeleton',
       role: 'Mechanical Subteam Lead & Founding Member',
@@ -293,7 +293,7 @@ window.PORTFOLIO = {
       ]
     },
     {
-      id: 'vip', logo: 'assets/img/logos/vip.png',
+      id: 'vip', thumb: 'assets/img/vip/attaching-fan-enclosure-to-base.jpg', logo: 'assets/img/logos/vip.png',
       group: 'Student Teams & Leadership',
       title: 'Six-Axis AR4 Arm for Sheet-Metal Automation',
       role: 'Co-Lead',
@@ -525,7 +525,7 @@ window.PORTFOLIO = {
       media: [{ type: 'video', src: 'assets/video/room-model.mp4', poster: 'assets/img/room-model-poster.jpg', cap: 'Walkthrough of the room model' }]
     },
     {
-      id: 'growup', group: 'Earlier Work', logo: 'assets/img/logos/stamford.png', cover: false,
+      id: 'growup', thumb: 'assets/img/growup/page-50.jpg', group: 'Earlier Work', logo: 'assets/img/logos/stamford.png', cover: false,
       title: 'GrowUP: Modular Vertical Garden for Small City Homes', org: 'IB Design Technology Internal Assessment, Stamford American School', date: 'May 2026',
       cat: 'Product Design, CAD, Prototyping',
       context: 'Hong Kong homes are small (the average apartment is about 470 sq ft) and dense, concrete-heavy districts form urban heat islands. Plants help cool them, and many residents want to garden but are held back by space, time and cost.',
@@ -582,7 +582,7 @@ window.PORTFOLIO = {
       docs: [{ src: 'assets/docs/Soft_Gripper_Research_Poster.pdf', label: 'Research poster (PDF)' }]
     },
     {
-      id: 'frc', logo: 'assets/img/logos/northwood.png', group: 'Competitions', title: 'FRC Robot: Mechanical Lead & Autonomous Gyro-Drive', org: 'Northwood School FRC Team', date: '2024',
+      id: 'frc', thumb: 'assets/img/frc-3-poster.jpg', logo: 'assets/img/logos/northwood.png', group: 'Competitions', title: 'FRC Robot: Mechanical Lead & Autonomous Gyro-Drive', org: 'Northwood School FRC Team', date: '2024',
       cat: 'Robotics, Controls', badge: '3rd, South Florida Regional',
       context: 'FRC robots drift in the 15-second autonomous period; the team had no experienced programmer.',
       roleText: 'Mechanical Lead on the team; also taught myself Java and wrote the gyro-drive autonomous routine that self-corrects heading.',
@@ -610,20 +610,22 @@ window.PORTFOLIO = {
       ]
     },
     {
-      id: 'studyunit', logo: 'assets/img/logos/kgv.png', group: 'Earlier Work', title: 'Portable Study Unit: Electronic Product Design', org: 'King George V School (IGCSE DT)', date: '2023',
+      id: 'studyunit', cover: 'assets/img/studyunit/render-1.jpg', logo: 'assets/img/logos/kgv.png', group: 'Earlier Work', title: 'Portable Study Unit: Electronic Product Design', org: 'King George V School (IGCSE DT)', date: '2023',
       cat: 'Product Design, Electronics', badge: 'Highest in Asia, IGCSE DT',
       context: 'Small Hong Kong homes make it hard for students and remote workers to keep an organised, ventilated workspace.',
-      roleText: 'Ran the full design process: client research, CAD, engineering drawings, electronics (LDR, thermistor, cooling fan) and manufacture.',
+      roleText: 'Ran the full design process: client research, three design concepts (a bench-to-table convertible, a ladder-style organiser and a compact unit), CAD, engineering drawings, electronics (LDR, thermistor, cooling fan) and manufacture. The compact concept became the final design.',
       result: 'Built and evaluated a working prototype; highest IGCSE Design Technology mark in Asia.',
       tools: ['CAD', 'Electronics', 'Engineering drawings', 'Manufacturing'],
       media: [
-        { src: 'assets/img/studyunit-2.jpg', cap: 'Finished unit with drawers & laptop stand' },
-        { src: 'assets/img/studyunit-1.jpg', cap: 'In use on a home desk' },
-        { src: 'assets/img/studyunit/render-1.jpg', cap: 'Rendered final design' },
-        { src: 'assets/img/studyunit/render-2.jpg', cap: 'Rendered final design, open' },
-        { src: 'assets/img/studyunit/idea3-render.jpg', cap: 'Concept render' },
-        { src: 'assets/img/studyunit/idea3-top.jpg', cap: 'Concept render, top view' },
-        { type: 'video', src: 'assets/video/studyunit-bench-to-table.mp4', poster: 'assets/img/studyunit-bench-to-table-poster.jpg', cap: 'Bench-to-table mechanism animation' }
+        { src: 'assets/img/studyunit/render-1.jpg', cap: 'Final design, rendered on a bedroom desk' },
+        { src: 'assets/img/studyunit/render-2.jpg', cap: 'Final design with the laptop stand raised' },
+        { type: 'video', src: 'assets/video/studyunit-bench-to-table.mp4', poster: 'assets/img/studyunit-bench-to-table-poster.jpg', cap: 'Concept 1: bench-to-table mechanism' },
+        { type: 'video', src: 'assets/video/studyunit-ladder.mp4', poster: 'assets/img/studyunit-ladder-poster.jpg', cap: 'Concept 2: ladder-style organiser' },
+        { type: 'video', src: 'assets/video/studyunit-idea3.mp4', poster: 'assets/img/studyunit-idea3-poster.jpg', cap: 'Concept 3: compact unit, developed into the final design' },
+        { src: 'assets/img/studyunit/idea3-render.jpg', cap: 'Concept 3 render' },
+        { src: 'assets/img/studyunit/idea3-top.jpg', cap: 'Concept 3, top view' },
+        { src: 'assets/img/studyunit-2.jpg', cap: 'Card scale model with drawers & laptop stand' },
+        { src: 'assets/img/studyunit-1.jpg', cap: 'Scale model tested on a home desk' }
       ],
       pdf: 'pdfs/dtneaslides.pdf'
     },

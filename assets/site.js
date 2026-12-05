@@ -56,14 +56,14 @@
   }
   function contact() {
     var p = P.person;
-    return '<div class="contact" id="contact"' + (p.contactBg ? ' style="--cbg:url(\'' + new URL(u(p.contactBg), location.href).href + '\')"' : '') + '><div><h2>Let’s talk</h2>' +
+    return '<section class="contact" id="contact"' + (p.contactBg ? ' style="--cbg:url(\'' + new URL(u(p.contactBg), location.href).href + '\')"' : '') + '><div class="wrap contact-in"><div><h2>Let’s talk</h2>' +
       '<p>I’m looking for Summer 2027 internships and co-ops in manufacturing, robotics, automation and supply chain. I’d love to hear from you.</p></div>' +
       '<ul>' +
       '<li><small>Email</small><a href="mailto:' + p.email + '">' + p.email + '</a></li>' +
       '<li><small>Phone</small><a href="tel:' + p.phone.replace(/\s/g, '') + '">' + p.phone + '</a></li>' +
       '<li><small>LinkedIn</small><a href="https://' + p.linkedin + '" target="_blank" rel="noopener">' + p.linkedin + '</a></li>' +
       '<li><small>GitHub</small><a href="https://' + p.github + '" target="_blank" rel="noopener">' + p.github + '</a></li>' +
-      '</ul></div>';
+      '</ul></div></section>';
   }
   function footer() {
     return '<footer><div class="wrap">© ' + new Date().getFullYear() + ' ' + esc(P.person.name) + '.</div></footer>';
@@ -71,19 +71,20 @@
 
   /* ---------- cards ---------- */
   function card(it) {
-    var img = it.thumb || firstImage(it);
+    var img = it.thumb || (typeof it.cover === 'string' ? it.cover : '') || firstImage(it);
     var thumb;
     if (img) thumb = '<div class="thumb"><img loading="lazy" src="' + u(img) + '" alt="' + esc(it.title) + '"></div>';
     else {
       var m = (it.metrics || [])[0];
-      thumb = m ? '<div class="thumb type"><b>' + esc(m.n) + '</b><span>' + esc(m.l) + '</span></div>'
-                : '<div class="thumb type"><b class="small">' + esc(it.cat || it.group) + '</b><span>' + esc(it.date || '') + '</span></div>';
+      var tc = 'thumb type theme-' + (THEME[it.id] || 'data');
+      thumb = m ? '<div class="' + tc + '"><b>' + esc(m.n) + '</b><span>' + esc(m.l) + '</span></div>'
+                : '<div class="' + tc + '"><b class="small">' + esc(it.cat || it.group) + '</b><span>' + esc(it.date || '') + '</span></div>';
     }
     var org = it.role ? esc(it.role) + ', ' + esc(it.org) : esc(it.org);
     return '<a class="card" data-group="' + esc(it.group) + '" href="' + link(it) + '">' + thumb +
       '<div class="body"><h3>' + esc(it.title) + '</h3><div class="org">' + org + '</div>' +
       (it.badge ? '<div class="badge">' + esc(it.badge) + '</div>' : '') +
-      '<div class="tag">' + esc(it.group) + (it.date ? ', ' + esc(it.date) : '') + '</div></div></a>';
+      (it.date ? '<div class="tag">' + esc(it.date) + '</div>' : '') + '</div></a>';
   }
 
   /* ---------- home ---------- */
@@ -112,8 +113,7 @@
     var comps = [].concat(P.projects, P.earlier).filter(function (x) { return x.group === 'Competitions'; });
     var now = [].concat(P.experience, P.projects).filter(function (x) { return /Present/.test(x.date || ''); });
     var html = header() + '<main>' +
-      '<section class="hero"><div class="wrap">' +
-      '<div class="banner"><img src="' + u(p.banner) + '" alt="Tech Tower, Georgia Tech"></div>' +
+      '<section class="hero"><div class="banner"><img src="' + u(p.banner) + '" alt="' + esc(p.name) + '"></div><div class="wrap">' +
       '<div class="hero-row"><img class="avatar" src="' + u(p.photo) + '" alt="' + esc(p.name) + '">' +
       '<div class="hero-id"><h1>' + esc(p.name) + '</h1><p class="headline">' + esc(p.headline) + '</p></div></div>' +
       '<div class="hero-body"><div><p class="lede">' + esc(p.intro) + '</p>' +
@@ -159,7 +159,7 @@
 
       band('honors', false, '<div class="sec-head"><h2>Earlier honors</h2></div><div class="honors">' +
         P.honors.map(function (h) { return '<div class="honor"><div class="yr">' + esc(h.l) + '</div><h3>' + (h.doc ? '<a href="' + u(h.doc) + '" target="_blank" rel="noopener">' + esc(h.t) + ' \u2197</a>' : esc(h.t)) + '</h3><p>' + esc(h.s) + '</p></div>'; }).join('') +
-        '</div>' + contact()) +
+        '</div>') + contact() +
       '</main>' + footer();
     document.body.innerHTML = html;
 
@@ -197,7 +197,7 @@
     var gallery = media.filter(function (m) { return m.src !== it.cover; });
     var prev = ALL[(idx - 1 + ALL.length) % ALL.length], next = ALL[(idx + 1) % ALL.length];
     var pcard = function (x, label, right) {
-      var im = firstImage(x);
+      var im = x.thumb || (typeof x.cover === 'string' ? x.cover : '') || firstImage(x);
       return '<a class="pcard' + (right ? ' right' : '') + '" href="' + link(x) + '">' +
         (im ? '<img src="' + u(im) + '" alt="">' : '<span class="pcard-ph theme-' + (THEME[x.id] || 'data') + '"></span>') +
         '<span><small>' + label + '</small>' + esc(x.title) + '</span></a>';
@@ -235,8 +235,8 @@
       (((it.docs && it.docs.length) || it.pdf) ? '<section class="band"><div class="wrap"><div class="sec-head"><h2>Documents</h2></div><div class="pdocs">' +
         (it.docs || []).map(function (d) { return '<a href="' + u(d.src) + '" target="_blank" rel="noopener">' + esc(d.label) + ' ↗</a>'; }).join('') +
         (it.pdf ? '<a href="' + u(it.pdf) + '" target="_blank" rel="noopener">Project PDF ↗</a>' : '') + '</div></div></section>' : '') +
-      '<div class="wrap"><nav class="pager2">' + pcard(prev, '← Previous') + pcard(next, 'Next →', true) + '</nav>' +
-      contact() + '</div></main>' + footer() +
+      '<div class="wrap"><nav class="pager2">' + pcard(prev, '← Previous') + pcard(next, 'Next →', true) + '</nav></div>' +
+      contact() + '</main>' + footer() +
       '<div class="lightbox" aria-hidden="true"><img alt=""></div>';
     document.body.innerHTML = html;
     var lb = $('.lightbox');

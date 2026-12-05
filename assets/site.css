@@ -1,4 +1,10 @@
 /* ---------- Fonts (bundled, no external requests) ---------- */
+@font-face{font-family:'Figtree';src:url(fonts/figtree-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Figtree';src:url(fonts/figtree-latin-500-normal.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'Figtree';src:url(fonts/figtree-latin-600-normal.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:'Figtree';src:url(fonts/figtree-latin-700-normal.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:'Figtree';src:url(fonts/figtree-latin-800-normal.woff2) format('woff2');font-weight:800;font-display:swap}
+@font-face{font-family:'Figtree';src:url(fonts/figtree-latin-400-italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
 @font-face{font-family:'Source Serif 4';src:url(fonts/source-serif-4-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
 @font-face{font-family:'Source Serif 4';src:url(fonts/source-serif-4-latin-400-italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
 @font-face{font-family:'Source Serif 4';src:url(fonts/source-serif-4-latin-600-normal.woff2) format('woff2');font-weight:600;font-display:swap}
@@ -374,3 +380,112 @@ footer{padding:28px 0 40px;color:var(--ink-2);font-size:.9rem}
 @media (max-width:760px){.pembeds{grid-template-columns:1fr}}
 
 .pmetrics.n1{max-width:380px}.pmetrics.n2{max-width:720px}
+
+/* =================== v3: flatter, full-width, Google Sites feel =================== */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --sunk:#f3f1ec; --band:#f6f4ef;
+  --ink:#1c2330; --ink-2:#3b4557; --rule:#e4dfd6;
+  --navy:#14294d; --accent:#0b8fb0; --accent-ink:#08708b;
+  --wrap:1400px; --r:0px; --gutter:clamp(20px,4vw,64px);
+  --shadow:none;
+}
+[data-theme=dark]{ --bg:#10151d; --surface:#151b25; --sunk:#1a212d; --band:#141a23; --ink:#eef1f5; --ink-2:#c3cad6; --rule:#2a3342; --navy:#1d3a6b; --accent:#33c3e3; --accent-ink:#6fd5ec }
+body *{border-radius:0 !important}
+.avatar{border-radius:50% !important}
+.btn,.filters button,.theme-btn,.resume-menu .menu,.resume-menu .menu a,.pbadge{border-radius:4px !important}
+.theme-btn{border-radius:50% !important}
+.wrap{max-width:var(--wrap);padding:0 var(--gutter)}
+body{font-size:17.5px;line-height:1.65}
+h1,h2,h3,h4{font-weight:700;letter-spacing:0}
+
+/* header */
+.top{background:var(--bg);backdrop-filter:none}
+.top .wrap{height:64px}
+
+/* hero: full-bleed banner */
+.hero{padding:0 0 48px}
+.banner{height:clamp(220px,30vw,380px);border-radius:0}
+.banner img{object-position:center 38%}
+.hero-row{margin-top:-90px;padding:0}
+.hero-body{padding:0;grid-template-columns:minmax(0,1.7fr) minmax(300px,1fr);gap:56px}
+.hero h1{font-size:2.75rem}
+.lede{max-width:70ch;color:var(--ink)}
+.facts{border:0;border-top:3px solid var(--navy);background:var(--band);padding:20px 24px}
+[data-theme=dark] .facts{border-top-color:var(--accent)}
+.facts div{border-bottom-color:var(--rule)}
+.now a:hover{background:var(--band)}
+.now img,.now .ph{border-color:var(--rule)}
+
+/* sections */
+.band{padding:80px 0}
+.band.alt{border:0}
+.sec-head{border-bottom:0;padding-bottom:0;margin-bottom:32px}
+.sec-head h2{font-size:2.1rem}
+.sec-head h2::after{width:56px;height:4px}
+
+/* buttons */
+.btn{padding:11px 20px;font-size:.97rem}
+.filters button{border-color:var(--rule);padding:7px 14px}
+
+/* work cards: flat picture panels */
+.grid{grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:40px 28px}
+.card{background:transparent;border:0;box-shadow:none;overflow:visible}
+.card:hover{transform:none;box-shadow:none}
+.card .thumb{aspect-ratio:3/2;border:0}
+.card .thumb img{transition:transform .35s ease,filter .35s ease}
+.card:hover .thumb img{transform:scale(1.04);filter:brightness(1.04)}
+.card .thumb.type{border:0;background:var(--navy)}
+.card .thumb.type::before{background:#5ad8f2}
+.card .thumb.type b{color:#fff}
+.card .thumb.type span{color:#d7e2f1}
+[data-theme=dark] .card .thumb.type b{color:#fff}
+.card .body{padding:14px 2px 0;gap:4px}
+.card h3{font-size:1.2rem;line-height:1.3}
+.card:hover h3{color:var(--accent-ink);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+.card .org{font-size:.95rem}
+.card .badge{font-size:.9rem}
+.card .tag{color:var(--ink-2);font-weight:600;padding-top:4px;margin-top:0}
+
+/* timeline, skills, honors */
+.tl-logo,.now img,.edu img{border-color:var(--rule)}
+.skill-card{border:0;border-top:3px solid var(--accent);background:var(--surface);padding:20px 22px}
+.band.alt .skill-card{background:var(--bg)}
+.honor{border:0;border-left:3px solid var(--accent);background:var(--band);padding:16px 20px}
+.about-photo{border:0}
+
+/* stats and contact: full-bleed bands */
+.statband .stats{min-height:170px}
+.contact{display:block;margin:0;padding:72px 0;border-radius:0}
+.contact-in{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+
+/* project page */
+.phero{min-height:480px}
+.pmetrics{box-shadow:0 10px 30px rgba(20,41,77,.14);border:0}
+.pwhy{border:0;border-left:5px solid var(--accent) !important;background:var(--band)}
+[data-theme=dark] .pwhy{background:var(--band)}
+.scard{border:0;border-top:4px solid var(--accent);background:var(--band);box-shadow:none}
+.scard.result{background:var(--navy)}
+.didlist li{border:0;border-left:4px solid var(--accent);background:var(--bg)}
+.ptools span{border-radius:4px !important}
+.pgallery{gap:12px}
+.pgallery figure{border:0;box-shadow:none;background:transparent}
+.pgallery figcaption{border:0;padding:8px 2px 0}
+.pdocs a{border:0;border-left:4px solid var(--accent);background:var(--band)}
+.pcard{border:0;background:var(--band)}
+.pcard:hover{box-shadow:none;transform:none}
+.pembeds figure{border:0;background:transparent}
+.pager2{margin:56px 0 72px}
+@media (max-width:960px){ .contact-in{grid-template-columns:1fr} .hero-body{grid-template-columns:1fr} }
+@media (max-width:680px){ .hero-row{margin-top:-64px} .grid{gap:32px} }
+
+:root{--serif:'Figtree',-apple-system,'Segoe UI',Roboto,Arial,sans-serif;--sans:'Figtree',-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+h1,h2,h3,h4{font-weight:700;letter-spacing:-.005em}
+.hero h1,.phero h1{font-weight:800;letter-spacing:-.015em}
+.stat b,.pmetrics b,.metric b,.card .thumb.type b{font-weight:800}
+.pwhy p{font-size:1.25rem;font-weight:500}
+.brand{font-weight:800}
+.nav a{font-weight:600}
+.pgallery figure:not(.wide) img,.pgallery figure:not(.wide) video{height:auto}
+.pgallery figure{display:flex;flex-direction:column}
+.pgallery figure.wide img,.pgallery figure.wide video{flex:1;min-height:0}
+.card .thumb.type{background:#14294d var(--pat)}
