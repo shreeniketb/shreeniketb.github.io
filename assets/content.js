@@ -310,7 +310,7 @@ window.PORTFOLIO = {
         { src: 'assets/img/wear/showcase-2.jpg', cap: 'Onboarding showcase: groups present their prosthetic designs' },
         { src: 'assets/img/wear/showcase-1.jpg', cap: 'A group presenting its final design at the showcase' },
         { src: 'assets/img/wear/hand-blue.jpg', cap: 'Printed prosthetic hand next to a human hand for scale' },
-        { src: 'assets/img/wear/meeting-1.jpg', cap: 'Weekly mechanical team meeting' },
+        { src: 'assets/img/wear/meeting-1.jpg', cap: 'Members following along in the Onshape CAD workshop' },
         { src: 'assets/img/wear/hand-orange.jpg', cap: 'Printed prosthetic hand' },
         { src: 'assets/img/wear/parts.jpg', cap: 'Printed finger parts for the onboarding build' },
         { src: 'assets/img/wear/meeting-2.jpg', cap: 'Onshape CAD workshop I organized for the mechanical subteam' },
