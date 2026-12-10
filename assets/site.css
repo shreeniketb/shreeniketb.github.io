@@ -515,3 +515,14 @@ h1,h2,h3,h4{font-weight:700;letter-spacing:-.005em}
 .ppress-card b{display:block;font-size:1.2rem;line-height:1.35}
 .ppress-card span{display:block;margin-top:6px;color:var(--ink-2)}
 .ppress-card:hover b{text-decoration:underline}
+
+/* beyond work */
+.beyond-teaser{display:flex;gap:22px;align-items:center;margin:28px 0;padding:22px 24px;background:var(--surface);border:1px solid var(--rule);border-left:5px solid var(--accent)}
+.beyond-teaser img{width:150px;height:150px;object-fit:cover;flex:none}
+.beyond-teaser h3{margin:0 0 8px}
+.beyond-teaser p{margin:0 0 10px}
+.beyond-teaser a{font-weight:700}
+.beyond-intro{max-width:720px;font-size:1.2rem;line-height:1.55;color:#e8eef7;margin:6px 0 22px}
+.beyond-text{max-width:820px;font-size:1.12rem;line-height:1.65;margin:0 0 26px}
+.beyond-empty{border:2px dashed var(--rule);padding:48px;text-align:center;color:var(--ink-2);font-weight:600}
+@media (max-width:640px){.beyond-teaser{flex-direction:column;align-items:flex-start}}
