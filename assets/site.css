@@ -508,3 +508,10 @@ h1,h2,h3,h4{font-weight:700;letter-spacing:-.005em}
 .statband .wrap{width:100%}
 .statband .stats{min-height:0}
 .stat{border-right-color:rgba(255,255,255,.22)}
+
+.ppress{margin:28px 0 0;display:grid;gap:12px}
+.ppress-card{display:block;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--rule);border-left:5px solid var(--accent);padding:18px 24px}
+.ppress-card small{display:block;font-weight:700;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:6px}
+.ppress-card b{display:block;font-size:1.2rem;line-height:1.35}
+.ppress-card span{display:block;margin-top:6px;color:var(--ink-2)}
+.ppress-card:hover b{text-decoration:underline}

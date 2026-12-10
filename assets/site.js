@@ -219,6 +219,9 @@
       '<main>' +
       ((it.metrics && it.metrics.length) ? '<div class="wrap"><div class="pmetrics n' + Math.min(it.metrics.length, 4) + '">' + it.metrics.map(function (m) { return '<div><b>' + esc(m.n) + '</b><span>' + esc(m.l) + '</span></div>'; }).join('') + '</div></div>' : '<div class="pmetrics-gap"></div>') +
       (it.why ? '<div class="wrap"><div class="pwhy"><h3>Why my work mattered</h3><p>' + esc(it.why) + '</p></div></div>' : '') +
+      ((it.press && it.press.length) ? '<div class="wrap"><div class="ppress">' + it.press.map(function (pr) {
+        return '<a class="ppress-card" href="' + u(pr.src) + '" target="_blank" rel="noopener"><small>Featured in ' + esc(pr.outlet) + (pr.date ? ' · ' + esc(pr.date) : '') + '</small><b>' + esc(pr.title) + ' ↗</b>' + (pr.note ? '<span>' + esc(pr.note) + '</span>' : '') + '</a>';
+      }).join('') + '</div></div>' : '') +
       '<section class="pstory"><div class="wrap sgrid">' +
       storyCard('01', 'Context', it.context) + storyCard('02', 'My role', it.roleText) + storyCard('03', 'Result', it.result, 'result') +
       '</div></section>' +

@@ -667,8 +667,9 @@ window.PORTFOLIO = {
       docs: [{ src: 'assets/docs/GrowUP_IB_Design_Technology_IA.pdf', label: 'Full design folio (PDF, 56 pages)' }]
     },
     {
-      id: 'vision', cover: 'assets/img/vision/render-glasses.jpg', logo: 'assets/img/logos/nyas.png', group: 'Competitions', title: 'VisionXcelerate: AR Smart Glasses for Dementia', org: 'NYAS Junior Academy', date: '2024',
+      id: 'vision', cover: 'assets/img/vision/render-glasses.jpg', logo: 'assets/img/logos/nyas.png', group: 'Competitions', title: 'VisionXcelerate: AR Smart Glasses for Dementia', role: 'CAD & Hardware Lead', org: 'NYAS Junior Academy', date: '2024',
       cat: 'Wearables, Product Design', badge: 'Winner, 1st of 170 teams',
+      press: [{ outlet: 'The New York Academy of Sciences', date: 'July 2024', title: 'Big Time Research from the Junior Academy', src: 'https://www.nyas.org/ideas-insights/blog/the-junior-academy-advancing-aspiring-changemakers/', note: 'NYAS feature on our six-person US and India team and its AI- and AR-enabled smart glasses for dementia care.' }],
       result: 'Won the NYAS Junior Academy challenge, 1st of 170 teams, with a working smart-glasses prototype presented at the symposium.',
       context: 'Dementia patients lose independence as memory declines, and most assistive tech reacts after something goes wrong.',
       roleText: 'One of a 6-person team. I led CAD design, research, and the embedded IoT hardware and software stack, and designed the AR interface concept for real-time memory cues. We built and tested a working prototype.',
@@ -679,7 +680,7 @@ window.PORTFOLIO = {
         { src: 'assets/img/vision/cad-laptop.jpg', cap: 'Modelling the frame in CAD' },
         { src: 'assets/img/vision/prototype.jpg', cap: 'Embedded IoT prototype on the bench' }
       ],
-      docs: [{ src: 'assets/docs/VisionXcelerate_Presentation.pdf', label: 'Symposium presentation (PDF)' }, { src: 'assets/docs/VisionXcelerate_NYAS_Winner_Certificate.pdf', label: 'NYAS winner certificate (PDF)' }]
+      docs: [{ src: 'https://www.nyas.org/ideas-insights/blog/the-junior-academy-advancing-aspiring-changemakers/', label: 'NYAS feature article (July 2024)' }, { src: 'assets/docs/VisionXcelerate_Presentation.pdf', label: 'Symposium presentation (PDF)' }, { src: 'assets/docs/VisionXcelerate_NYAS_Winner_Certificate.pdf', label: 'NYAS winner certificate (PDF)' }]
     },
     {
       id: 'gripper', cover: 'assets/img/gripper/assembled.jpg', group: 'Personal Projects', title: 'Pneumatic Soft Robotic Gripper for Fruit Harvesting', role: 'Independent project (solo)', org: 'Self-directed project', date: '2024',
