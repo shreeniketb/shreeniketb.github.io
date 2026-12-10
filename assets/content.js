@@ -61,14 +61,11 @@ window.PORTFOLIO = {
   /* ---------------- EXPERIENCE ---------------- */
   beyond: {
     title: 'Beyond Work',
-    intro: 'The part of my site that isn\u2019t a technical brief: the camera I take everywhere, the athletes I study, and the handstand push-up I am still chasing.',
-    teaser: 'Outside the projects you\u2019ll find me behind a camera on my travels, watching Federer and Messi highlights, or upside down attempting a handstand push-up.',
     teaserPhoto: null,
     instagram: { handle: '@shreeflash_travels', url: 'https://www.instagram.com/shreeflash_travels/' },
     sections: [
-      { id: 'photography', h: 'Photography', text: 'I run a travel photography account, @shreeflash_travels. Photography makes me slow down and notice the details most people walk past, which is the same habit I use when I watch a process on a factory floor.', link: 'instagram', media: [] },
-      { id: 'sport', h: 'Sport and training', text: 'Federer and Messi are my GOATs: both make the hardest thing look effortless, and both got there through thousands of unglamorous repetitions. I train calisthenics. Muscle-ups are done; the handstand push-up has been almost there for years, and I am still working on it.', media: [] },
-      { id: 'puzzles', h: 'Puzzles', text: 'Sudoku is my reset. The harder the grid, the better: it is pure constraint-solving, which may explain why I ended up in industrial engineering.', media: [] }
+      { id: 'photography', h: 'Photography', link: 'instagram', media: [] },
+      { id: 'sport', h: 'Sport', media: [] }
     ]
   },
   experience: [

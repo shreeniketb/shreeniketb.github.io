@@ -31,6 +31,6 @@ for (const it of all) {
 if (P.beyond) {
   const d = path.join(root, 'beyond'); fs.mkdirSync(d, { recursive: true });
   fs.writeFileSync(path.join(d, 'index.html'),
-    page(`${P.beyond.title} | ${P.person.name}`, P.beyond.intro, '../', null, P.person.photo).replace("window.BASE='../';", "window.BASE='../';window.PAGE='beyond';"));
+    page(`${P.beyond.title} | ${P.person.name}`, 'Photography and sport', '../', null, P.person.photo).replace("window.BASE='../';", "window.BASE='../';window.PAGE='beyond';"));
 }
 console.log('built', all.length, 'project pages + index.html');
