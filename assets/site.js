@@ -46,6 +46,7 @@
       '<a href="' + home + '#experience">Experience</a>' +
       '<a href="' + home + '#about">About</a>' +
       '<a href="' + home + '#skills">Skills</a>' +
+      (P.beyond ? '<a href="' + u('beyond/') + '">' + esc(P.beyond.title) + '</a>' : '') +
       (P.person.resume ? '<a href="' + u(P.person.resume) + '" target="_blank" rel="noopener">Resume</a>' : '') +
       '<a href="' + home + '#contact">Contact</a>' +
       '</nav>' +
@@ -134,6 +135,7 @@
       band('about', true, '<div class="sec-head"><h2>About</h2></div><div class="two"><div>' +
         (p.aboutPhoto ? '<figure class="about-photo"><img src="' + u(p.aboutPhoto.src) + '" alt=""><figcaption>' + esc(p.aboutPhoto.cap) + '</figcaption></figure>' : '') +
         p.about.map(function (t) { return '<p>' + t + '</p>'; }).join('') +
+        (P.beyond ? '<div class="beyond-teaser">' + (P.beyond.teaserPhoto ? '<img src="' + u(P.beyond.teaserPhoto) + '" alt="">' : '') + '<div><h3>A few other things</h3><p>' + esc(P.beyond.teaser) + '</p><a href="' + u('beyond/') + '">More about me beyond work \u2192</a></div></div>' : '') +
         (p.strengths && p.strengths.length ? '<div class="sw"><div class="sw-card"><h3>Strengths</h3><ul>' + p.strengths.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ul></div>' +
           '<div class="sw-card"><h3>Weaknesses</h3><ul>' + (p.weaknesses || []).map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ul></div></div>' : '') +
         '</div><div class="edu"><h3 class="tl-group" style="margin-top:0">Education</h3>' + P.education.map(function (e) {
@@ -249,6 +251,32 @@
     lb.addEventListener('click', function () { lb.classList.remove('open'); });
   }
 
-  if (window.PROJECT_ID) project(window.PROJECT_ID); else home();
+  function beyond() {
+    var B = P.beyond;
+    document.title = B.title + ' | ' + P.person.name;
+    var ig = B.instagram;
+    var html = header() + '<main>' +
+      '<header class="phero theme-blueprint no-metrics"><div class="phero-shade"></div><div class="wrap phero-in"><a class="crumb" href="' + u('') + '">\u2190 Home</a>' +
+      '<h1>' + esc(B.title) + '</h1><p class="beyond-intro">' + esc(B.intro) + '</p>' +
+      (ig ? '<a class="btn" href="' + ig.url + '" target="_blank" rel="noopener">Instagram ' + esc(ig.handle) + ' \u2197</a>' : '') +
+      '</div></header>' +
+      B.sections.map(function (sc, i) {
+        var g = sc.media || [];
+        return '<section class="band' + (i % 2 ? ' alt' : '') + '" id="' + sc.id + '"><div class="wrap"><div class="sec-head"><h2>' + esc(sc.h) + '</h2></div>' +
+          '<p class="beyond-text">' + esc(sc.text) + (sc.link === 'instagram' && ig ? ' <a href="' + ig.url + '" target="_blank" rel="noopener">See more on Instagram \u2197</a>' : '') + '</p>' +
+          (g.length ? '<div class="pgallery">' + g.map(function (m) { return '<figure>' + mediaEl(m, 'zoom') + (m.cap ? '<figcaption>' + esc(m.cap) + '</figcaption>' : '') + '</figure>'; }).join('') + '</div>'
+                    : '<div class="beyond-empty">Photos coming soon</div>') +
+          '</div></section>';
+      }).join('') +
+      contact() + '</main>' + footer() + '<div class="lightbox" aria-hidden="true"><img alt=""></div>';
+    document.body.innerHTML = html;
+    var lb = $('.lightbox');
+    document.querySelectorAll('img.zoom').forEach(function (im) {
+      im.addEventListener('click', function () { lb.querySelector('img').src = im.src; lb.classList.add('open'); });
+    });
+    lb.addEventListener('click', function () { lb.classList.remove('open'); });
+  }
+
+  if (window.PROJECT_ID) project(window.PROJECT_ID); else if (window.PAGE === 'beyond') beyond(); else home();
   initTheme();
 })();
