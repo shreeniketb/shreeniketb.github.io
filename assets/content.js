@@ -384,7 +384,7 @@ window.PORTFOLIO = {
       context: 'EnergyHack@GT is the Energy Club\u2019s annual hackathon: about 150 students across three tracks (Energy Markets & Policy, Energy Optimization and Energy Hardware), January 22\u201324, 2027 at Georgia Tech.',
       why: 'A hackathon is only as good as the people who judge it and the companies that back it. Credible judges give teams real feedback, and sponsors fund the prizes and bring the problems worth solving.',
       roleText: 'I lead judge recruitment and sponsor outreach together with a second chair. I researched and built the judge and sponsor pipeline, wrote the outreach, and built my own Power Automate pipeline so personalized emails go out from my Georgia Tech Outlook in controlled, tracked batches.',
-      result: 'Judge invitations are out: 30 faculty and industry experts invited through my pipeline, and 6 judging panelists already confirmed across the three tracks.',
+      result: 'Sponsored by GE Vernova and Shell. Judge invitations are out to 30 faculty and industry experts, and 6 judging panelists are confirmed across the three tracks, from organizations including the Southern Alliance for Clean Energy, Georgia Tech\u2019s Strategic Energy Institute, Southface Institute and Joulea.',
       metrics: [{ n: '6', l: 'judging panelists confirmed across 3 tracks' }, { n: '30', l: 'faculty and industry judges invited' }],
       bullets: [
         'Built a judge and sponsor tracker matched to the club\u2019s master sheet: 78 judge candidates and 30+ sponsor prospects per track, each with a public source and no guessed emails.',
@@ -393,7 +393,7 @@ window.PORTFOLIO = {
         'Designed it to fail safe: test mode is the default and routes every email to my own inbox, and a live send needs the mode and a typed confirmation word.',
         'Verify each judge\u2019s current role and email against public sources before any send, and release invitations in small batches to stay within Outlook limits and keep replies manageable.',
         'Sent the first 30 judge invitations after a pilot test to my own inbox, reaching Georgia Tech faculty across ISyE, ECE, ME, MSE, ChBE, Scheller and GTRI, plus the City of Atlanta, Greenlink Group, Emrgy, Southface, Baringa, the Southern Alliance for Clean Energy and Joulea.',
-        'Confirmed 6 judging panelists so far, spread across the Energy Markets & Policy, Energy Optimization and Energy Hardware tracks.'
+        'Run onboarding calls with prospective judges to walk them through the event and the time commitment and convince them to join, then confirmed 6 judging panelists across the Energy Markets & Policy, Energy Optimization and Energy Hardware tracks.'
       ],
       tools: ['Power Automate', 'Excel', 'Outlook', 'Sponsor outreach', 'Judge recruitment'],
       media: [
@@ -440,9 +440,17 @@ window.PORTFOLIO = {
       media: [
         { src: 'assets/img/hackgt/team.jpg', cap: 'The team at HackGT 13' },
         { type: 'video', src: 'assets/video/hackgt-demo.mp4', poster: 'assets/img/hackgt-demo-poster.jpg', cap: 'ScamShield-AI demo: Community Watch dashboard' },
-        { type: 'video', src: 'assets/video/hackgt-caller-check.mp4', poster: 'assets/img/hackgt-caller-check-poster.jpg', cap: 'Live caller check: \u201cIs this Vanessa?\u201d' }
+        { type: 'video', src: 'assets/video/hackgt-caller-check.mp4', poster: 'assets/img/hackgt-caller-check-poster.jpg', cap: 'Live caller check: \u201cIs this Vanessa?\u201d' },
+        { src: 'assets/img/hackgt/community-watch.jpg', cap: 'Community Watch dashboard for metro Atlanta: families warned, active campaigns, dollars protected' },
+        { src: 'assets/img/hackgt/campaign-spread.jpg', cap: 'How one report protected 38 families within 2 hours, and scam types ranked' },
+        { src: 'assets/img/hackgt/elder-fraud-map.jpg', cap: 'Elder-fraud losses by state (FBI IC3 data)' },
+        { src: 'assets/img/hackgt/app-home.jpg', cap: 'Family app: protection home screen' },
+        { src: 'assets/img/hackgt/app-incident.jpg', cap: 'Incident story: a grandparent scam stopped mid-call' },
+        { src: 'assets/img/hackgt/app-activity.jpg', cap: 'Activity log of stopped and checked calls' },
+        { src: 'assets/img/hackgt/app-circle.jpg', cap: 'Family circle, safe word and protection rules' },
+        { src: 'assets/img/hackgt/app-scams-near.jpg', cap: 'Scams reported near a protected family member' }
       ],
-      docs: [{ src: 'https://devpost.com/software/scamshield-ai-1wag3o', label: 'Devpost project page' }]
+      docs: [{ src: 'https://scamshield-ai-iota.vercel.app/family/circle', label: 'Try the live app' }, { src: 'https://github.com/shreeniketb/scamshield-ai', label: 'Source code on GitHub' }, { src: 'https://devpost.com/software/scamshield-ai-1wag3o', label: 'Devpost project page' }]
     },
     {
       id: 'forage', cover: 'assets/img/banners/siemens-mobility.jpg', logo: 'assets/img/logos/siemens.png',
@@ -494,13 +502,14 @@ window.PORTFOLIO = {
       context: 'SCLO is Georgia Tech\u2019s supply chain and logistics student organization. Its speaker sessions, Supply Chain Day, case competitions and semester-long pro bono projects all depend on companies agreeing to take part.',
       why: 'Every speaker session, case competition and pro bono project starts with a company saying yes to a first call, so outreach is the pipeline that feeds everything else the club offers students.',
       roleText: 'As Corporate Outreach Officer I source company contacts, prioritizing Georgia Tech alumni and Georgia-based supply-chain professionals, and I built my own Power Automate pipeline that sends personalized, targeted outreach from my Georgia Tech Outlook in tracked batches.',
-      result: 'Live outreach for spring 2027 is underway: tailored invitations have gone out to supply-chain contacts at Amazon, Amazon Robotics, AutoStore, Symbotic and Kuehne+Nagel, each matched to the right ask.',
+      result: 'Supply Chain Day 2027 has 12 companies confirmed: Amazon, CHEP, CMA CGM, CONA Services, Dematic, Ebco, Graphic Packaging International, Harris Brokerage, Isaac Operations, Leonardo DRS, Slip Robotics and United Steel Storage (USSI). My own outreach to Amazon, Amazon Robotics, AutoStore, Symbotic and Kuehne+Nagel is live, and I run onboarding calls with interested speakers.',
       bullets: [
         'Built my own Power Automate pipeline from an Excel tracker that sends personalized outreach from my Georgia Tech Outlook, with a daily send cap, the Supply Chain Day flyer attached where relevant, and each row stamped Sent so nobody is emailed twice.',
         'Designed it to fail safe: test mode is the default and routes every email to my own inbox, and a live send needs the mode and a typed confirmation word.',
         'Targeted each contact with the right ask: campus-engagement and talent-acquisition contacts get the Supply Chain Day invitation, and engineering and supply-chain professionals get a weekly speaker-session invitation.',
         'Source contacts through CareerShift, prioritizing Georgia Tech alumni and Georgia-based professionals, and verify every email and role before sending.',
         'Sent the first live batches after a pilot test, reaching Amazon\u2019s transportation, inbound, logistics-exports and Atlanta operations teams, Amazon Robotics, AutoStore (through a Georgia Tech alum), Symbotic\u2019s talent-acquisition team and Kuehne+Nagel, each with a line tied to that company\u2019s recent news.',
+        'Run onboarding calls with prospective speakers and Supply Chain Day companies, walking them through the formats and the student audience to turn first replies into commitments.',
         'Work companies up an engagement ladder: a first call, then a speaker or info session, then case competitions, semester-long pro bono projects and sponsorship.'
       ],
       tools: ['Power Automate', 'Excel', 'Outlook', 'CareerShift', 'LinkedIn'],
@@ -660,6 +669,7 @@ window.PORTFOLIO = {
     {
       id: 'vision', cover: 'assets/img/vision/render-glasses.jpg', logo: 'assets/img/logos/nyas.png', group: 'Competitions', title: 'VisionXcelerate: AR Smart Glasses for Dementia', org: 'NYAS Junior Academy', date: '2024',
       cat: 'Wearables, Product Design', badge: 'Winner, 1st of 170 teams',
+      result: 'Won the NYAS Junior Academy challenge, 1st of 170 teams, with a working smart-glasses prototype presented at the symposium.',
       context: 'Dementia patients lose independence as memory declines, and most assistive tech reacts after something goes wrong.',
       roleText: 'One of a 6-person team. I led CAD design, research, and the embedded IoT hardware and software stack, and designed the AR interface concept for real-time memory cues. We built and tested a working prototype.',
       embeds: [{ src: 'https://www.canva.com/design/DAGIHt7yziY/DQNTzZuLio3QWJeyqoAuEQ/view?embed', cap: 'VisionXcelerate symposium pitch presentation' }],
