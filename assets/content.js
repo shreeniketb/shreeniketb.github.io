@@ -65,7 +65,7 @@ window.PORTFOLIO = {
     instagram: { handle: '@shreeflash_travels', url: 'https://www.instagram.com/shreeflash_travels/' },
     sections: [
       { id: 'photography', h: 'Photography', link: 'instagram', media: [] },
-      { id: 'sport', h: 'Sport', media: [] }
+      { id: 'sport', h: 'Sport', media: [{ src: 'assets/img/beyond/football-newspaper.jpg', cap: 'In a German newspaper: a \u201cWorld Selection\u201d youth football week in Hauenstein, with matches against Bayer Leverkusen, Eintracht Frankfurt, Karlsruher SC, 1. FC Kaiserslautern and SV Sandhausen youth teams' }] }
     ]
   },
   experience: [
