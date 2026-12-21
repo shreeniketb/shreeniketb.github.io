@@ -309,6 +309,7 @@ window.PORTFOLIO = {
       media: [
         { src: 'assets/img/wear/showcase-2.jpg', cap: 'Onboarding showcase: groups present their prosthetic designs' },
         { src: 'assets/img/wear/showcase-1.jpg', cap: 'A group presenting its final design at the showcase' },
+        { src: 'assets/img/wear/showcase-final.jpg', cap: 'Final project showcase presentation' },
         { src: 'assets/img/wear/hand-blue.jpg', cap: 'Printed prosthetic hand next to a human hand for scale' },
         { src: 'assets/img/wear/meeting-1.jpg', cap: 'Members following along in the Onshape CAD workshop' },
         { src: 'assets/img/wear/hand-orange.jpg', cap: 'Printed prosthetic hand' },
@@ -337,6 +338,7 @@ window.PORTFOLIO = {
         'Led a pilot of Wispr Flow AI note-taking for build logs & action items, reducing manual note-taking.'
       ],
       tools: ['AR4 robot', 'NVIDIA Isaac Sim', 'Rhino / Grasshopper (learning)', 'URDF / inverse kinematics', 'SOPs', 'Wispr Flow'],
+      docs: [{ src: 'assets/docs/AR4_MK4_Construction_Documentation.pdf', label: 'AR4 MK4 construction documentation (team build log)' }],
       media: [
         { src: 'assets/img/vip/measuring-screw-w-caliper-for-sorting.jpg', cap: 'Measuring fasteners with calipers to sort the kit' },
         { src: 'assets/img/vip/first-two-days-screw-inventory.jpg', cap: 'The first two days of fastener inventory' },
@@ -344,7 +346,12 @@ window.PORTFOLIO = {
         { src: 'assets/img/vip/logging-screw-inventory.jpg', cap: 'Logging the inventory against the BOM' },
         { src: 'assets/img/vip/pneumatic-enclosure.jpg', cap: 'Pneumatic enclosure' },
         { src: 'assets/img/vip/securing-pneumatic-parts-into-enclosure.jpg', cap: 'Securing pneumatic parts into the enclosure' },
-        { src: 'assets/img/vip/attaching-fan-enclosure-to-base.jpg', cap: 'Attaching the fan enclosure to the base' }
+        { src: 'assets/img/vip/attaching-fan-enclosure-to-base.jpg', cap: 'Attaching the fan enclosure to the base' },
+        { src: 'assets/img/vip/base-to-j1.jpg', cap: 'Joining the base to J1' },
+        { src: 'assets/img/vip/greasing-bearings.jpg', cap: 'Greasing bearings before assembly' },
+        { src: 'assets/img/vip/heat-shrink-solder.jpg', cap: 'Heat-shrinking a soldered joint' },
+        { src: 'assets/img/vip/heat-shrink-switch.jpg', cap: 'Heat-shrinking the AWG cable connection to the switch' },
+        { src: 'assets/img/vip/sheet-metal.jpg', cap: 'Sheet-metal bending attempt' }
       ]
     },
     {
@@ -369,7 +376,10 @@ window.PORTFOLIO = {
       tools: ['Power BI', 'Microcontrollers', 'BOM & procurement', 'Team leadership'],
       media: [
         { src: 'assets/img/solar/wiring-test.jpg', cap: 'Electrical wiring and outdoor testing of the array' },
-        { src: 'assets/img/solar/mech-build.jpg', cap: 'Mechanical structure build' },
+        { src: 'assets/img/solar/central-frame.jpg', cap: 'Building the central structural frame' },
+        { type: 'video', src: 'assets/video/solar-drilling.mp4', poster: 'assets/img/solar/drilling-poster.jpg', cap: 'Drilling pilot holes and screwing the frame beams together' },
+        { src: 'assets/img/solar/bracket-bend.jpg', cap: 'Bending sheet metal into a 90° bracket' },
+        { src: 'assets/img/solar/mech-build.jpg', cap: 'Sanding the beam edges so the structure is safe to handle' },
         { type: 'video', src: 'assets/video/solar-panel.mp4', poster: 'assets/img/solar-panel-poster.jpg', cap: 'Panel test on site' }
       ]
     },
@@ -577,6 +587,7 @@ window.PORTFOLIO = {
         { type: 'video', src: 'assets/video/print3d-illusion.mp4', poster: 'assets/img/print3d-illusion-poster.jpg', cap: 'Illusion piece in Bambu Studio: text from the top, car from the front' },
         { type: 'video', src: 'assets/video/print3d-illusion-final.mp4', poster: 'assets/img/print3d-illusion-final-poster.jpg', cap: 'Finished illusion piece: the car from the front, Mercedes from the top' },
         { type: 'video', src: 'assets/video/print3d-illusion-fail.mp4', poster: 'assets/img/print3d-illusion-fail-poster.jpg', cap: 'Failed first print: thin, closely spaced sections lost bed adhesion and the nozzle dragged over them' },
+        { type: 'video', src: 'assets/video/print3d-purge.mp4', poster: 'assets/img/print3d/purge-poster.jpg', cap: 'Bambu Studio plate: useful parts set as purge objects for a multi-colour print' },
         { src: 'assets/img/print3d/keychain-3.jpg', cap: 'Lip-balm keychain, printed as a purge object' },
         { type: 'video', src: 'assets/video/print3d-keychain-open.mp4', poster: 'assets/img/print3d-keychain-open-poster.jpg', cap: 'Unscrewing the lip-balm holder' },
         { type: 'video', src: 'assets/video/print3d-keychain-bag.mp4', poster: 'assets/img/print3d-keychain-bag-poster.jpg', cap: 'Keychain clipped to a bag' },
