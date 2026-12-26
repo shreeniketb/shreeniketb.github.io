@@ -232,6 +232,10 @@
       ((it.embeds && it.embeds.length) ? '<section class="band"><div class="wrap"><div class="sec-head"><h2>Watch and explore</h2></div><div class="pembeds' + (it.embeds.length === 1 ? ' one' : '') + '">' + it.embeds.map(function (e) {
         return '<figure><div class="eframe"><iframe loading="lazy" src="' + e.src + '" title="' + esc(e.cap) + '" allowfullscreen allow="fullscreen"></iframe></div><figcaption>' + esc(e.cap) + ' <a href="' + e.src.replace('?embed', '') + '" target="_blank" rel="noopener">Open in Canva ↗</a></figcaption></figure>';
       }).join('') + '</div></div></section>' : '') +
+      (it.diagram ? '<section class="band alt"><div class="wrap"><div class="sec-head"><h2>' + esc(it.diagram.h || 'How it works') + '</h2>' + (it.diagram.sub ? '<p class="muted" style="margin:0">' + esc(it.diagram.sub) + '</p>' : '') + '</div>' +
+        '<figure class="pdiagram"><div class="pdiagram-scroll" data-svg="' + u(it.diagram.svg) + '"></div>' + (it.diagram.cap ? '<figcaption>' + esc(it.diagram.cap) + '</figcaption>' : '') + '</figure>' +
+        (it.diagram.steps ? '<ol class="psteps">' + it.diagram.steps.map(function (st) { return '<li' + (st.hot ? ' class="hot"' : '') + '>' + esc(st.t) + '</li>'; }).join('') + '</ol>' : '') +
+        '</div></section>' : '') +
       (gallery.length ? '<section class="band"><div class="wrap"><div class="sec-head"><h2>Gallery</h2><p class="muted" style="margin:0">Click a photo to enlarge it.</p></div><div class="pgallery">' + gallery.map(function (m, k) {
         return '<figure class="' + (k === 0 && gallery.length > 2 ? 'wide' : '') + '">' + mediaEl(m, 'zoom') + (m.cap ? '<figcaption>' + esc(m.cap) + '</figcaption>' : '') + '</figure>';
       }).join('') + '</div></div></section>' : '') +
@@ -249,6 +253,12 @@
     lb.addEventListener('click', function () { lb.classList.remove('open'); });
   }
 
+  function loadDiagrams() {
+    document.querySelectorAll('.pdiagram-scroll[data-svg]').forEach(function (el) {
+      fetch(el.getAttribute('data-svg')).then(function (r) { return r.text(); }).then(function (t) { el.innerHTML = t; }).catch(function () {});
+    });
+  }
   if (window.PROJECT_ID) project(window.PROJECT_ID); else home();
+  loadDiagrams();
   initTheme();
 })();

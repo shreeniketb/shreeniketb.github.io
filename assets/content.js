@@ -438,10 +438,21 @@ window.PORTFOLIO = {
       cat: 'Product, Full-Stack, AI',
       context: 'A 36-hour hackathon build: real-time protection against scam phone calls.',
       roleText: 'Product lead of a 4-person team. Wrote the spec, API contract and build plan, and directed AI coding agents (Cursor, Claude Code) to deliver the app.',
+      diagram: {
+        svg: 'assets/diagrams/scamshield-architecture.svg',
+        sub: 'Three programs pass one call between them. The teal path is the route a scam alert takes.',
+        cap: 'Numbers match the steps below. On a phone, scroll sideways to see the whole diagram.',
+        steps: [
+          { t: 'The call is detected' }, { t: 'Both sides are recorded' }, { t: 'Transcript and voice-clone check run at once' },
+          { t: 'An LLM scores the scam risk' }, { t: 'The senior is coached on the call', hot: true }, { t: 'The verdict goes to the web API', hot: true },
+          { t: 'The API applies the family\u2019s rules' }, { t: 'Community Watch is updated' },
+          { t: 'The real family member is asked \u201cIs this you?\u201d', hot: true }, { t: '\u201cNot me\u201d travels back: hang up', hot: true }
+        ]
+      },
       result: 'Shipped a full-stack Next.js app with 27 REST endpoints in 36 hours; pitched live across 4 prize tracks and got technical feedback from NSA, Meta and SpaceX AI engineers.',
       metrics: [
         { n: '36 hrs', l: 'spec to a shipped full-stack app' }
-      ],
+      , { n: '84%', l: 'voice-clone detection accuracy on test audio' }],
       bullets: [
         'Shipped ScamShield-AI, real-time scam-call protection, in 36 hours as product lead of a 4-person team: wrote the spec, API contract, & build plan; directed AI coding agents (Cursor, Claude Code) to deliver a full-stack Next.js app (27 REST endpoints).',
         'Pitched live across 4 prize tracks; earned technical feedback from NSA, Meta, & SpaceX AI engineers.'
@@ -460,7 +471,7 @@ window.PORTFOLIO = {
         { src: 'assets/img/hackgt/app-circle.jpg', cap: 'Family circle, safe word and protection rules' },
         { src: 'assets/img/hackgt/app-scams-near.jpg', cap: 'Scams reported near a protected family member' }
       ],
-      docs: [{ src: 'https://scamshield-ai-iota.vercel.app/family/circle', label: 'Try the live app' }, { src: 'https://github.com/shreeniketb/scamshield-ai', label: 'Source code on GitHub' }, { src: 'https://devpost.com/software/scamshield-ai-1wag3o', label: 'Devpost project page' }]
+      docs: [{ src: 'https://scamshield-ai-iota.vercel.app/family/circle', label: 'Try the live app' }, { src: 'https://claude.ai/artifact/HVsKK4XXgfpjAeX6oC82Pb', label: 'Full technical write-up: architecture, stack and design decisions' }, { src: 'https://github.com/shreeniketb/scamshield-ai', label: 'Source code on GitHub' }, { src: 'https://devpost.com/software/scamshield-ai-1wag3o', label: 'Devpost project page' }]
     },
     {
       id: 'forage', cover: 'assets/img/banners/siemens-mobility.jpg', logo: 'assets/img/logos/siemens.png',

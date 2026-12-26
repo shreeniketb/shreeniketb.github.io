@@ -1,0 +1,128 @@
+<svg viewBox="0 0 1200 760" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Architecture flowchart. On the senior's laptop, a desktop app detects a WhatsApp call, records it in 20-second chunks, sends each chunk to AssemblyAI for a transcript and to an AASIST model for a voice-clone check, asks Grok to score the scam risk, shows a warning, and posts the verdict to the web API. In the cloud, a Next.js API on Vercel stores data in MongoDB Atlas, feeds the Community Watch dashboard, and sends an identity check to the family app. The family member's answer is read back by the desktop app, which tells the senior to hang up.">
+<defs>
+<marker id="ssa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--ink2)"/></marker>
+<marker id="sst" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--acc)"/></marker>
+</defs>
+<g class="ss-sans" fill="var(--ink)">
+<g fill="var(--band)" stroke="var(--rule)">
+<rect x="20" y="20" width="400" height="720" rx="14"/>
+<rect x="450" y="20" width="320" height="720" rx="14"/>
+<rect x="800" y="20" width="380" height="720" rx="14"/>
+</g>
+<g class="ss-head" font-weight="700" font-size="17">
+<text x="40" y="50">On the senior's laptop</text>
+<text x="470" y="50">In the cloud</text>
+<text x="820" y="50">On people's screens</text>
+</g>
+<g font-size="13" fill="var(--ink2)">
+<text x="225" y="50">Desktop app · C# / .NET 8</text>
+<text x="590" y="50">Web platform</text>
+<text x="996" y="50">Next.js · React</text>
+</g>
+<g fill="var(--card)" stroke="var(--rule)">
+<rect x="40" y="80" width="360" height="64" rx="10"/>
+<rect x="40" y="176" width="360" height="64" rx="10"/>
+<rect x="40" y="272" width="170" height="84" rx="10"/>
+<rect x="230" y="272" width="170" height="84" rx="10"/>
+<rect x="40" y="388" width="360" height="84" rx="10"/>
+<rect x="40" y="600" width="360" height="64" rx="10"/>
+<rect x="470" y="80" width="280" height="76" rx="10"/>
+<rect x="470" y="192" width="280" height="64" rx="10"/>
+<rect x="470" y="432" width="280" height="76" rx="10"/>
+<rect x="820" y="80" width="340" height="180" rx="10"/>
+</g>
+<g fill="var(--accsoft)" stroke="var(--acc)" stroke-width="1.6">
+<rect x="40" y="504" width="360" height="64" rx="10"/>
+<rect x="470" y="292" width="280" height="76" rx="10"/>
+<rect x="820" y="300" width="340" height="180" rx="10"/>
+</g>
+<g font-size="12" font-weight="700" text-anchor="middle">
+<g fill="var(--navy)">
+<circle cx="62" cy="112" r="11"/><circle cx="62" cy="208" r="11"/><circle cx="62" cy="298" r="11"/><circle cx="252" cy="298" r="11"/><circle cx="62" cy="414" r="11"/><circle cx="62" cy="632" r="11"/><circle cx="492" cy="106" r="11"/><circle cx="842" cy="106" r="11"/>
+</g>
+<g fill="var(--acc)"><circle cx="62" cy="536" r="11"/><circle cx="492" cy="318" r="11"/><circle cx="842" cy="326" r="11"/><circle cx="492" cy="458" r="11"/></g>
+<g fill="var(--badgeink)">
+<text x="62" y="116">1</text><text x="62" y="212">2</text><text x="62" y="302">3</text><text x="252" y="302">3</text><text x="62" y="418">4</text><text x="62" y="540">5</text><text x="62" y="636">6</text><text x="492" y="110">7</text><text x="492" y="322">9</text><text x="842" y="330">9</text><text x="492" y="462">10</text><text x="842" y="110">8</text>
+</g>
+</g>
+<g font-size="15" font-weight="700">
+<text x="82" y="107">WhatsApp call detected</text>
+<text x="82" y="203">Audio captured in 20-second chunks</text>
+<text x="82" y="303">Transcript</text>
+<text x="272" y="303" font-size="14">Voice-clone check</text>
+<text x="82" y="419">Scam risk scored by an LLM</text>
+<text x="82" y="531">Warning shown on the call</text>
+<text x="82" y="627">Verdict sent to the web API</text>
+<text x="512" y="111">REST API on Vercel</text>
+<text x="490" y="229">MongoDB Atlas</text>
+<text x="512" y="323">Identity check created</text>
+<text x="512" y="463">Answer read back</text>
+<text x="862" y="111">Community Watch</text>
+<text x="862" y="331">Family app on a phone</text>
+</g>
+<g font-size="13.5" fill="var(--ink2)">
+<text x="82" y="128">CallWatcher · Windows UI Automation</text>
+<text x="82" y="224">NAudio · microphone + caller audio</text>
+<text x="56" y="324">AssemblyAI</text><text x="56" y="342">speech to text, cloud</text>
+<text x="246" y="324">AASIST · PyTorch</text><text x="246" y="342">runs locally</text>
+<text x="82" y="440">Grok reads the transcript,</text><text x="82" y="458">voice score and family list</text>
+<text x="82" y="552">risk level and one clear next step</text>
+<text x="82" y="648">ScamShieldApi.cs · HTTPS + JSON</text>
+<text x="512" y="132">Next.js route handlers, TypeScript</text><text x="512" y="148">27 endpoints and the alert rules</text>
+<text x="490" y="248">circle, alerts, reports, campaigns</text>
+<text x="512" y="344">caller claims to be family →</text><text x="512" y="360">ask that person "Is this you?"</text>
+<text x="512" y="484">desktop app asks every 2 seconds;</text><text x="512" y="500">"Not me" means hang up</text>
+<text x="862" y="136">Live scam campaigns</text>
+<text x="862" y="158">Atlanta ZIP map · MapLibre</text>
+<text x="862" y="180">Warning-propagation network</text>
+<text x="862" y="202">FBI elder-fraud map · D3</text>
+<text x="862" y="240" font-size="12.5">Shows a ZIP only after 5+ reports</text>
+<text x="862" y="356">Full-screen "Is this you?" prompt</text>
+<text x="862" y="378">Not me  /  Yes, it's me</text>
+<text x="862" y="400">Call history and transcripts</text>
+<text x="862" y="422">Emergency contacts and safe word</text>
+<text x="862" y="460" font-size="12.5">Checks for new prompts every 2 seconds</text>
+</g>
+<g fill="none" stroke="var(--ink2)" stroke-width="1.5">
+<path d="M220 144V172" marker-end="url(#ssa)"/>
+<path d="M220 240V256H125V268" marker-end="url(#ssa)"/>
+<path d="M220 256H315V268" marker-end="url(#ssa)"/>
+<path d="M125 356V372H220V384" marker-end="url(#ssa)"/>
+<path d="M315 356V372H220"/>
+<path d="M220 472V500" marker-end="url(#ssa)"/>
+<path d="M220 568V596" marker-end="url(#ssa)"/>
+<path d="M610 156V188" marker-end="url(#ssa)"/>
+<path d="M610 256V288" marker-end="url(#ssa)"/>
+<path d="M750 224H816" marker-end="url(#ssa)"/>
+</g>
+<g fill="none" stroke="var(--acc)" stroke-width="2">
+<path d="M400 632H428V118H466" marker-end="url(#sst)"/>
+<path d="M750 330H816" marker-end="url(#sst)"/>
+<path d="M820 470H754" stroke-dasharray="6 4" marker-end="url(#sst)"/>
+<path d="M470 470H444V536H422" stroke="var(--band)" stroke-width="7"/>
+<path d="M470 470H444V536H404" stroke-dasharray="6 4" marker-end="url(#sst)"/>
+</g>
+<g font-size="12.5" font-weight="700" fill="var(--acc)">
+<text x="762" y="322">alert</text>
+<text x="758" y="462">"Not me"</text>
+</g>
+<text x="760" y="216" font-size="12.5" fill="var(--ink2)">reports</text>
+<g font-size="13" fill="var(--ink2)">
+<text x="40" y="700">Steps 2 to 6 repeat every 20 seconds until the call ends.</text>
+<text x="40" y="720">A full call report is sent when it does.</text>
+<text x="470" y="560" font-weight="700" fill="var(--ink)">Why polling</text>
+<text x="470" y="580">Phones and the desktop simply ask the</text>
+<text x="470" y="598">API every 2 seconds. No sockets to keep</text>
+<text x="470" y="616">alive on venue Wi-Fi during a live demo.</text>
+<text x="820" y="540" font-weight="700" fill="var(--ink)">Offline backup</text>
+<text x="820" y="560">A mock-data mode runs both screens with</text>
+<text x="820" y="578">no server, so the demo survives a dropped</text>
+<text x="820" y="596">connection.</text>
+</g>
+<g font-size="13" fill="var(--ink2)">
+<line x1="820" y1="650" x2="850" y2="650" stroke="var(--acc)" stroke-width="2"/><text x="858" y="654">Scam alert path</text>
+<line x1="820" y1="676" x2="850" y2="676" stroke="var(--acc)" stroke-width="2" stroke-dasharray="6 4"/><text x="858" y="680">Family answer coming back</text>
+<line x1="820" y1="702" x2="850" y2="702" stroke="var(--ink2)" stroke-width="1.5"/><text x="858" y="706">Data flow</text>
+</g>
+</g>
+</svg>
