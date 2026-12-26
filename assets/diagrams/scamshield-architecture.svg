@@ -26,23 +26,23 @@
 <rect x="230" y="272" width="170" height="84" rx="10"/>
 <rect x="40" y="388" width="360" height="84" rx="10"/>
 <rect x="40" y="600" width="360" height="64" rx="10"/>
-<rect x="470" y="80" width="280" height="76" rx="10"/>
+<rect x="470" y="80" width="280" height="88" rx="10"/>
 <rect x="470" y="192" width="280" height="64" rx="10"/>
-<rect x="470" y="432" width="280" height="76" rx="10"/>
+<rect x="470" y="432" width="280" height="88" rx="10"/>
 <rect x="820" y="80" width="340" height="180" rx="10"/>
 </g>
 <g fill="var(--accsoft)" stroke="var(--acc)" stroke-width="1.6">
 <rect x="40" y="504" width="360" height="64" rx="10"/>
-<rect x="470" y="292" width="280" height="76" rx="10"/>
+<rect x="470" y="292" width="280" height="88" rx="10"/>
 <rect x="820" y="300" width="340" height="180" rx="10"/>
 </g>
 <g font-size="12" font-weight="700" text-anchor="middle">
 <g fill="var(--navy)">
-<circle cx="62" cy="112" r="11"/><circle cx="62" cy="208" r="11"/><circle cx="62" cy="298" r="11"/><circle cx="252" cy="298" r="11"/><circle cx="62" cy="414" r="11"/><circle cx="62" cy="632" r="11"/><circle cx="492" cy="106" r="11"/><circle cx="842" cy="106" r="11"/>
+<circle cx="62" cy="112" r="11"/><circle cx="62" cy="208" r="11"/><circle cx="62" cy="298" r="11"/><circle cx="252" cy="298" r="11"/><circle cx="62" cy="414" r="11"/><circle cx="62" cy="632" r="11"/><circle cx="492" cy="108" r="11"/><circle cx="842" cy="106" r="11"/>
 </g>
-<g fill="var(--acc)"><circle cx="62" cy="536" r="11"/><circle cx="492" cy="318" r="11"/><circle cx="842" cy="326" r="11"/><circle cx="492" cy="458" r="11"/></g>
+<g fill="var(--acc)"><circle cx="62" cy="536" r="11"/><circle cx="492" cy="320" r="11"/><circle cx="842" cy="326" r="11"/><circle cx="492" cy="460" r="11"/></g>
 <g fill="var(--badgeink)">
-<text x="62" y="116">1</text><text x="62" y="212">2</text><text x="62" y="302">3</text><text x="252" y="302">3</text><text x="62" y="418">4</text><text x="62" y="540">5</text><text x="62" y="636">6</text><text x="492" y="110">7</text><text x="492" y="322">9</text><text x="842" y="330">9</text><text x="492" y="462">10</text><text x="842" y="110">8</text>
+<text x="62" y="116">1</text><text x="62" y="212">2</text><text x="62" y="302">3</text><text x="252" y="302">3</text><text x="62" y="418">4</text><text x="62" y="540">5</text><text x="62" y="636">6</text><text x="492" y="112">7</text><text x="492" y="324">9</text><text x="842" y="330">9</text><text x="492" y="464">10</text><text x="842" y="110">8</text>
 </g>
 </g>
 <g font-size="15" font-weight="700">
@@ -53,10 +53,10 @@
 <text x="82" y="419">Scam risk scored by an LLM</text>
 <text x="82" y="531">Warning shown on the call</text>
 <text x="82" y="627">Verdict sent to the web API</text>
-<text x="512" y="111">REST API on Vercel</text>
-<text x="490" y="229">MongoDB Atlas</text>
-<text x="512" y="323">Identity check created</text>
-<text x="512" y="463">Answer read back</text>
+<text x="512" y="113">REST API on Vercel</text>
+<text x="492" y="219">MongoDB Atlas</text>
+<text x="512" y="325">Identity check created</text>
+<text x="512" y="465">Answer read back</text>
 <text x="862" y="111">Community Watch</text>
 <text x="862" y="331">Family app on a phone</text>
 </g>
@@ -68,10 +68,10 @@
 <text x="82" y="440">Grok reads the transcript,</text><text x="82" y="458">voice score and family list</text>
 <text x="82" y="552">risk level and one clear next step</text>
 <text x="82" y="648">ScamShieldApi.cs · HTTPS + JSON</text>
-<text x="512" y="132">Next.js route handlers, TypeScript</text><text x="512" y="148">27 endpoints and the alert rules</text>
-<text x="490" y="248">circle, alerts, reports, campaigns</text>
-<text x="512" y="344">caller claims to be family →</text><text x="512" y="360">ask that person "Is this you?"</text>
-<text x="512" y="484">desktop app asks every 2 seconds;</text><text x="512" y="500">"Not me" means hang up</text>
+<text x="512" y="136">Next.js route handlers, TypeScript</text><text x="512" y="154">27 endpoints and the alert rules</text>
+<text x="492" y="241">circle, alerts, reports, campaigns</text>
+<text x="512" y="348">caller claims to be family →</text><text x="512" y="366">ask that person "Is this you?"</text>
+<text x="512" y="488">desktop app asks every 2 seconds;</text><text x="512" y="506">"Not me" means hang up</text>
 <text x="862" y="136">Live scam campaigns</text>
 <text x="862" y="158">Atlanta ZIP map · MapLibre</text>
 <text x="862" y="180">Warning-propagation network</text>
@@ -91,7 +91,7 @@
 <path d="M315 356V372H220"/>
 <path d="M220 472V500" marker-end="url(#ssa)"/>
 <path d="M220 568V596" marker-end="url(#ssa)"/>
-<path d="M610 156V188" marker-end="url(#ssa)"/>
+<path d="M610 168V188" marker-end="url(#ssa)"/>
 <path d="M610 256V288" marker-end="url(#ssa)"/>
 <path d="M750 224H816" marker-end="url(#ssa)"/>
 </g>

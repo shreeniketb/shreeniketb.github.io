@@ -443,10 +443,10 @@ window.PORTFOLIO = {
         sub: 'Three programs pass one call between them. The teal path is the route a scam alert takes.',
         cap: 'Numbers match the steps below. On a phone, scroll sideways to see the whole diagram.',
         steps: [
-          { t: 'The call is detected' }, { t: 'Both sides are recorded' }, { t: 'Transcript and voice-clone check run at once' },
-          { t: 'An LLM scores the scam risk' }, { t: 'The senior is coached on the call', hot: true }, { t: 'The verdict goes to the web API', hot: true },
+          { t: 'The call is detected' }, { t: 'Both sides are recorded' }, { t: 'Transcript and voice check run together' },
+          { t: 'An LLM scores the scam risk' }, { t: 'The senior is coached live', hot: true }, { t: 'The verdict is sent to the API', hot: true },
           { t: 'The API applies the family\u2019s rules' }, { t: 'Community Watch is updated' },
-          { t: 'The real family member is asked \u201cIs this you?\u201d', hot: true }, { t: '\u201cNot me\u201d travels back: hang up', hot: true }
+          { t: 'The real relative is asked \u201cIs this you?\u201d', hot: true }, { t: '\u201cNot me\u201d tells the senior to hang up', hot: true }
         ]
       },
       result: 'Shipped a full-stack Next.js app with 27 REST endpoints in 36 hours; pitched live across 4 prize tracks and got technical feedback from NSA, Meta and SpaceX AI engineers.',
