@@ -7,7 +7,7 @@
   var esc = function (s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); };
   var $ = function (sel) { return document.querySelector(sel); };
 
-  var GROUPS = ['Research & Internships', 'Competitions', 'Student Teams & Leadership', 'Personal Projects', 'Earlier Work'];
+  var GROUPS = ['Research & Internships', 'Competitions', 'Student Teams & Leadership', 'Personal Projects', 'Job Simulations', 'Earlier Work'];
   var ALL = [].concat(P.experience, P.projects, P.earlier).map(function (x, i) { return [x, i]; }).sort(function (a, b) {
     var ga = GROUPS.indexOf(a[0].group), gb = GROUPS.indexOf(b[0].group);
     return ((ga < 0 ? 99 : ga) - (gb < 0 ? 99 : gb)) || (a[1] - b[1]);

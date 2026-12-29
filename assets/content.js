@@ -47,7 +47,7 @@ window.PORTFOLIO = {
     facts: [
       ['Based in', 'Atlanta, GA'],
       ['Studying', 'B.S. Industrial & Systems Engineering, concentration in Supply Chain Engineering, minor in Robotics. Expected May 2029'],
-      ['Interests', 'Smart manufacturing, Industrial automation, Robotics, Physical AI, Wearable robotics, Supply chain analytics'],
+      ['Interests', 'Smart manufacturing, Supply chain automation and analytics, Industrial automation, Robotics, Physical AI, Wearable robotics, Product design, Lean production, Energy analytics, Circular business models'],
       ['Languages', 'English (native), Konkani (native), Spanish (intermediate, B2+), Hindi (intermediate), Mandarin (basic), German (basic)']
     ],
     stats: [
@@ -322,7 +322,7 @@ window.PORTFOLIO = {
       id: 'vip', thumb: 'assets/img/vip/attaching-fan-enclosure-to-base.jpg', logo: 'assets/img/logos/vip.png',
       group: 'Student Teams & Leadership',
       title: 'Six-Axis AR4 Arm for Sheet-Metal Automation',
-      role: 'Co-Lead',
+      role: 'Co-Lead Undergraduate Researcher',
       org: 'Intelligent Robotics for Assembly & Design VIP, Georgia Tech',
       date: 'August 2026 – Present',
       cat: 'Robotics, Simulation, Team Operations',
@@ -358,7 +358,7 @@ window.PORTFOLIO = {
       id: 'solar', cover: 'assets/img/solar/wiring-test.jpg', logo: 'assets/img/logos/energygt.png',
       group: 'Student Teams & Leadership',
       title: 'Collapsible Solar Array: From Demo to Product',
-      role: 'Solar Array Co-Lead (Electrical) and Data Lead',
+      role: 'Data Lead & EE Co-Lead',
       org: 'Energy@GT, Georgia Tech',
       date: 'September 2026 – Present',
       cat: 'Energy, Electrical, Data',
@@ -475,7 +475,7 @@ window.PORTFOLIO = {
     },
     {
       id: 'forage', cover: 'assets/img/banners/siemens-mobility.jpg', logo: 'assets/img/logos/siemens.png',
-      group: 'Competitions',
+      group: 'Job Simulations',
       title: 'Wheel-Assembly Bottleneck & Layout Fix',
       role: 'Participant',
       org: 'Siemens Mobility: Operations & Industrial Engineering Job Simulation (Forage)',
@@ -493,7 +493,7 @@ window.PORTFOLIO = {
     },
     {
       id: 'bcg', logo: 'assets/img/logos/bcg.png',
-      group: 'Competitions',
+      group: 'Job Simulations',
       title: 'Thinking Like a Strategy Consultant: Revenue Growth Ideas',
       role: 'Participant',
       org: 'BCG: Introduction to Strategy Consulting Job Simulation (Forage)',
