@@ -321,7 +321,7 @@ window.PORTFOLIO = {
     },
     {
       id: 'weargt-course', caseScript: 'assets/case-weargt.js',
-      cover: 'assets/img/weargt-course/duty-hero.jpg', thumb: 'assets/img/weargt-course/duty-thumb.jpg', ogImage: 'assets/img/weargt-course/duty-thumb.jpg',
+      cover: 'assets/img/weargt-course/duty-hero.jpg', thumb: 'assets/img/weargt-course/timing-thumb.jpg', ogImage: 'assets/img/weargt-course/timing-thumb.jpg',
       logo: 'assets/img/logos/weargt.png',
       group: 'Student Teams & Leadership',
       title: 'WEAR@GT Interactive Exoskeleton Design Course',

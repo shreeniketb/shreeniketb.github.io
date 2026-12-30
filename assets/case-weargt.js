@@ -104,8 +104,7 @@
       '<article class="cs-dec rev">' +
         '<div class="cs-dec-text"><span class="cs-num">02</span><h3>Explain the jump between equations</h3>' +
           '<p>When I reached τ = JᵀF, I could see the formula but not why the transpose appeared. So every derivation gets a drawing, a definition for each symbol and a sentence before each step. Proofs fold away so an experienced teammate can go straight to the calculation.</p>' +
-          '<p>My own follow-up questions became revision briefs: draw the rail direction before projecting the mismatch onto it; start energy from force times distance; show how one joint moves the ankle before mapping forces to torques.</p>' +
-          '<p class="cs-more">' + ext(L.jacobian, 'Virtual work and the Jacobian') + ' &nbsp; ' + ext(L.inertia, 'Reflected rotor inertia') + '</p>' +
+                    '<p class="cs-more">' + ext(L.jacobian, 'Virtual work and the Jacobian') + ' &nbsp; ' + ext(L.inertia, 'Reflected rotor inertia') + '</p>' +
         '</div>' +
         shot(img('assistant.webp'), 'Ask WEAR@GT panel answering “What is RMS torque?” at Beginner depth, with notation, a formula, a folded derivation and a worked example', 488, 960, [
           [3, 4.5, '“Local knowledge base · No AI”: answers come only from course pages.'],
@@ -189,11 +188,11 @@
     '<g class="ss-head" font-weight="700" font-size="16" fill="var(--ink)"><text x="32" y="40">Build time</text><text x="32" y="260">Run time · in the visitor’s browser</text></g>' +
     '<g fill="var(--card)" stroke="var(--rule)">' +
       '<rect x="32" y="62" width="220" height="112" rx="10"/><rect x="300" y="62" width="200" height="112" rx="10"/><rect x="548" y="62" width="240" height="112" rx="10"/>' +
-      '<rect x="32" y="282" width="220" height="112" rx="10"/><rect x="300" y="282" width="200" height="112" rx="10"/><rect x="548" y="282" width="240" height="112" rx="10"/><rect x="866" y="330" width="200" height="64" rx="10"/></g>' +
-    '<g fill="var(--accsoft)" stroke="var(--acc)" stroke-width="1.6"><rect x="836" y="62" width="230" height="112" rx="10"/><rect x="836" y="282" width="230" height="36" rx="10"/></g>' +
+      '<rect x="32" y="282" width="220" height="112" rx="10"/><rect x="300" y="282" width="200" height="112" rx="10"/><rect x="548" y="282" width="240" height="112" rx="10"/><rect x="836" y="340" width="230" height="56" rx="10"/></g>' +
+    '<g fill="var(--accsoft)" stroke="var(--acc)" stroke-width="1.6"><rect x="836" y="62" width="230" height="112" rx="10"/><rect x="836" y="282" width="230" height="44" rx="10"/></g>' +
     '<g font-size="15" font-weight="700" fill="var(--ink)">' +
       '<text x="50" y="92">Authored lessons</text><text x="318" y="92">Vite build</text><text x="566" y="92">Chromium render pass</text><text x="854" y="92">Static site + index</text>' +
-      '<text x="50" y="312">Search or select text</text><text x="318" y="312">Local ranking</text><text x="566" y="312">Section deep link</text><text x="854" y="305">Interactive lab</text><text x="884" y="358">Notes and progress</text></g>' +
+      '<text x="50" y="312">Search or select text</text><text x="318" y="312">Local ranking</text><text x="566" y="312">Section deep link</text><text x="854" y="309">Interactive lab</text><text x="854" y="363">Notes and progress</text></g>' +
     '<g font-size="13" fill="var(--ink2)">' +
       '<text x="50" y="116">Markdown, TypeScript models</text><text x="50" y="136">SVG schematics, KaTeX</text><text x="50" y="156">equations, exercises</text>' +
       '<text x="318" y="116">React + TypeScript</text><text x="318" y="136">bundled to static</text><text x="318" y="156">pages and assets</text>' +
@@ -202,12 +201,12 @@
       '<text x="50" y="336">Ctrl/Cmd+K anywhere, or</text><text x="50" y="356">highlight a passage and</text><text x="50" y="376">Ask WEAR@GT</text>' +
       '<text x="318" y="336">Weighted lookup with</text><text x="318" y="356">aliases, Greek symbols</text><text x="318" y="376">and typo handling</text>' +
       '<text x="566" y="336">Hash route opens the exact</text><text x="566" y="356">heading; folded content</text><text x="566" y="376">unfolds and highlights</text>' +
-      '<text x="884" y="378">localStorage · in-memory fallback</text></g>' +
+      '<text x="854" y="384">localStorage · in-memory fallback</text></g>' +
     '<g fill="none" stroke="var(--ink2)" stroke-width="1.6">' +
       '<path d="M252 118H296" marker-end="url(#wa)"/><path d="M500 118H544" marker-end="url(#wa)"/><path d="M788 118H832" marker-end="url(#wa)"/>' +
-      '<path d="M966 318V326" marker-end="url(#wa)"/></g>' +
+      '<path d="M951 326V336" marker-end="url(#wa)"/></g>' +
     '<g fill="none" stroke="var(--acc)" stroke-width="2.2">' +
-      '<path d="M252 338H296" marker-end="url(#wt)"/><path d="M500 338H544" marker-end="url(#wt)"/><path d="M788 300H832" marker-end="url(#wt)"/>' +
+      '<path d="M252 338H296" marker-end="url(#wt)"/><path d="M500 338H544" marker-end="url(#wt)"/><path d="M788 304H832" marker-end="url(#wt)"/>' +
       '<path d="M951 174V200H400V278" stroke-dasharray="6 5" marker-end="url(#wt)"/></g>' +
     '<text x="560" y="218" font-size="12.5" font-weight="700" fill="var(--acc)">index loaded once, ranked locally</text>' +
     '</svg>';
