@@ -6,7 +6,7 @@ global.window = {}; require('../assets/content.js');
 const P = window.PORTFOLIO, root = path.join(__dirname, '..');
 const all = [...P.experience, ...P.projects, ...P.earlier];
 const esc = s => String(s || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
-const page = (title, desc, base, id, img) => `<!DOCTYPE html>
+const page = (title, desc, base, id, img, extra) => `<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}">
@@ -16,7 +16,7 @@ ${img ? `<meta property="og:image" content="https://${P.person.site}/${esc(img)}
 <link rel="stylesheet" href="${base}assets/site.css"></head>
 <body><noscript><p style="padding:24px">${esc(desc)}</p></noscript>
 <script>window.BASE='${base}';${id ? `window.PROJECT_ID='${id}';` : ''}</script>
-<script src="${base}assets/content.js"></script><script src="${base}assets/site.js"></script>
+<script src="${base}assets/content.js"></script>${extra ? `<script src="${base}${extra}"></script>` : ''}<script src="${base}assets/site.js"></script>
 </body></html>
 `;
 const first = it => ((it.media || []).find(m => m.type !== 'video') || (it.media || []).find(m => m.poster) || {});
@@ -26,6 +26,6 @@ for (const it of all) {
   const d = path.join(root, 'projects', it.id); fs.mkdirSync(d, { recursive: true });
   const f = first(it);
   fs.writeFileSync(path.join(d, 'index.html'),
-    page(`${it.title} | ${P.person.name}`, it.context || it.result || '', '../../', it.id, f.src || f.poster));
+    page(`${it.title} | ${P.person.name}`, it.context || it.result || '', '../../', it.id, it.ogImage || f.src || f.poster, it.caseScript));
 }
 console.log('built', all.length, 'project pages + index.html');

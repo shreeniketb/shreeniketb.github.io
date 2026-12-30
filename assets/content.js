@@ -306,6 +306,7 @@ window.PORTFOLIO = {
         'Scoping intent recognition for exoskeleton control with the Electrical, Software, & Human Factors teams, so the device reads the wearer\u2019s motion intent from body signals rather than manual switching.'
       ],
       tools: ['Onshape', 'Servo & tendon actuation', 'BOM consolidation', 'Interviewing & recruiting', 'R&D planning', 'Cross-team integration'],
+      docs: [{ src: 'projects/weargt-course/', label: 'Case study: the interactive exoskeleton course I built for the team' }, { src: 'https://shreeniketb.github.io/weargt/', label: 'Open the WEAR@GT course' }],
       media: [
         { src: 'assets/img/wear/showcase-2.jpg', cap: 'Onboarding showcase: groups present their prosthetic designs' },
         { src: 'assets/img/wear/showcase-1.jpg', cap: 'A group presenting its final design at the showcase' },
@@ -316,6 +317,35 @@ window.PORTFOLIO = {
         { src: 'assets/img/wear/parts.jpg', cap: 'Printed finger parts for the onboarding build' },
         { src: 'assets/img/wear/meeting-2.jpg', cap: 'Onshape CAD workshop I organized for the mechanical subteam' },
         { src: 'assets/img/wear/meeting-3.jpg', cap: 'Onboarding groups at work' }
+      ]
+    },
+    {
+      id: 'weargt-course', caseScript: 'assets/case-weargt.js',
+      cover: 'assets/img/weargt-course/duty-hero.jpg', thumb: 'assets/img/weargt-course/duty-thumb.jpg', ogImage: 'assets/img/weargt-course/duty-thumb.jpg',
+      logo: 'assets/img/logos/weargt.png',
+      group: 'Student Teams & Leadership',
+      title: 'WEAR@GT Interactive Exoskeleton Design Course',
+      role: 'Mechanical Lead \u00b7 Curriculum and product design',
+      org: 'WEAR@GT, Georgia Tech Wearable Robotics',
+      date: '2026',
+      cat: 'Engineering Education, Web Platform',
+      context: 'I turned the questions I was asking as a first-year engineering student into a free, searchable exoskeleton design course for our team. Members change a design variable, see the result and follow the math behind it.',
+      result: '14 modules, 117 indexed interactive labs and a 71-entry research library, published on GitHub Pages with local search and no login.',
+      metrics: [
+        { n: '14', l: 'modules, from biomechanics to systems integration' },
+        { n: '117', l: 'indexed interactive labs' },
+        { n: '71', l: 'reading and reference entries' }
+      ],
+      cta: [
+        { label: 'Open the working lab', href: 'https://shreeniketb.github.io/weargt/#m2-profile/find-lab-lab-2-6-duty-cycle-16bw0jo' },
+        { label: 'Try it on this page', href: '#try' },
+        { label: 'Published build', href: 'https://github.com/shreeniketb/weargt' }
+      ],
+      docs: [
+        { src: 'https://shreeniketb.github.io/weargt/', label: 'Open the WEAR@GT course' },
+        { src: 'https://shreeniketb.github.io/weargt/#m2-profile/find-lab-lab-2-6-duty-cycle-16bw0jo', label: 'Duty-cycle lab (Lab 2.6)' },
+        { src: 'https://shreeniketb.github.io/weargt/#references', label: 'Research library' },
+        { src: 'https://github.com/shreeniketb/weargt', label: 'Published build on GitHub' }
       ]
     },
     {

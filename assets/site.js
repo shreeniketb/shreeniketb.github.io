@@ -181,7 +181,7 @@
     return '<img loading="lazy" src="' + u(m.src) + '" alt="' + esc(m.cap || '') + '"' + (cls ? ' class="' + cls + '"' : '') + '>';
   }
   var THEME = {
-    growup: 'blueprint', desert: 'circuit', ieee: 'circuit', room: 'blueprint', lamp: 'blueprint', print3d: 'blueprint', ampf: 'robot', siemens: 'robot', vip: 'robot', wear: 'robot', frc: 'robot', gripper: 'robot',
+    growup: 'blueprint', desert: 'circuit', ieee: 'circuit', room: 'blueprint', lamp: 'blueprint', print3d: 'blueprint', ampf: 'robot', siemens: 'robot', vip: 'robot', wear: 'robot', 'weargt-course': 'code', frc: 'robot', gripper: 'robot',
     aakruti: 'blueprint', studyunit: 'blueprint', adirondack: 'blueprint', truss: 'blueprint', vision: 'blueprint', greenhouse: 'blueprint',
     solar: 'circuit', energyhack: 'circuit', hackgt: 'code', harvard: 'data', tradelink: 'data',
     iise: 'data', tesla: 'data', sclo: 'network', forage: 'data', bcg: 'data', mekong: 'data'
@@ -194,6 +194,7 @@
     var media = it.media || [];
     var coverSrc = it.cover === false ? null : (it.cover || firstImage(it));
     var theme = THEME[it.id] || 'data';
+    var CS = (window.CASE && window.CASE[it.id]) || null;
     var gallery = media.filter(function (m) { return m.src !== it.cover; });
     var prev = ALL[(idx - 1 + ALL.length) % ALL.length], next = ALL[(idx + 1) % ALL.length];
     var pcard = function (x, label, right) {
@@ -215,6 +216,7 @@
       '<div class="pmeta">' + (it.logo ? '<img src="' + u(it.logo) + '" alt="">' : '') +
       '<div><b>' + esc(it.role || '') + '</b><span>' + esc([it.org, it.date].filter(Boolean).join(', ')) + '</span></div></div>' +
       (it.badge ? '<div class="pbadge">' + esc(it.badge) + '</div>' : '') +
+      ((it.cta && it.cta.length) ? '<div class="pcta">' + it.cta.map(function (c, k) { return '<a class="btn' + (k ? ' ghost' : '') + '" href="' + c.href + '"' + (/^https?:/.test(c.href) ? ' target="_blank" rel="noopener"' : '') + '>' + esc(c.label) + (/^https?:/.test(c.href) ? ' <span aria-hidden="true">↗</span>' : '') + '</a>'; }).join('') + '</div>' : '') +
       '</div></header>' +
       '<main>' +
       ((it.metrics && it.metrics.length) ? '<div class="wrap"><div class="pmetrics n' + Math.min(it.metrics.length, 4) + '">' + it.metrics.map(function (m) { return '<div><b>' + esc(m.n) + '</b><span>' + esc(m.l) + '</span></div>'; }).join('') + '</div></div>' : '<div class="pmetrics-gap"></div>') +
@@ -222,6 +224,7 @@
       ((it.press && it.press.length) ? '<div class="wrap"><div class="ppress">' + it.press.map(function (pr) {
         return '<a class="ppress-card" href="' + u(pr.src) + '" target="_blank" rel="noopener"><small>Featured in ' + esc(pr.outlet) + (pr.date ? ' · ' + esc(pr.date) : '') + '</small><b>' + esc(pr.title) + ' ↗</b>' + (pr.note ? '<span>' + esc(pr.note) + '</span>' : '') + '</a>';
       }).join('') + '</div></div>' : '') +
+      (CS ? CS.html(it, u) : (
       '<section class="pstory"><div class="wrap sgrid">' +
       storyCard('01', 'Context', it.context) + storyCard('02', 'My role', it.roleText) + storyCard('03', 'Result', it.result, 'result') +
       '</div></section>' +
@@ -238,7 +241,7 @@
         '</div></section>' : '') +
       (gallery.length ? '<section class="band"><div class="wrap"><div class="sec-head"><h2>Gallery</h2><p class="muted" style="margin:0">Click a photo to enlarge it.</p></div><div class="pgallery">' + gallery.map(function (m, k) {
         return '<figure class="' + (k === 0 && gallery.length > 2 ? 'wide' : '') + '">' + mediaEl(m, 'zoom') + (m.cap ? '<figcaption>' + esc(m.cap) + '</figcaption>' : '') + '</figure>';
-      }).join('') + '</div></div></section>' : '') +
+      }).join('') + '</div></div></section>' : ''))) +
       (((it.docs && it.docs.length) || it.pdf) ? '<section class="band"><div class="wrap"><div class="sec-head"><h2>Documents</h2></div><div class="pdocs">' +
         (it.docs || []).map(function (d) { return '<a href="' + u(d.src) + '" target="_blank" rel="noopener">' + esc(d.label) + ' ↗</a>'; }).join('') +
         (it.pdf ? '<a href="' + u(it.pdf) + '" target="_blank" rel="noopener">Project PDF ↗</a>' : '') + '</div></div></section>' : '') +
@@ -251,6 +254,7 @@
       im.addEventListener('click', function () { lb.querySelector('img').src = im.src; lb.classList.add('open'); });
     });
     lb.addEventListener('click', function () { lb.classList.remove('open'); });
+    if (CS && CS.init) CS.init();
   }
 
   function loadDiagrams() {
