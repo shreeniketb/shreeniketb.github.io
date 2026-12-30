@@ -165,19 +165,6 @@
         '<p>71 books, papers, datasets and the competition rulebook, filterable by module, topic and access, so a design claim can be traced to its source.</p>' +
         '<p class="cs-more">' + ext(L.library, 'Browse the library') + '</p></div>' +
       '<figure class="cs-shot plain"><div class="cs-shot-img" style="aspect-ratio:1110/960"><img src="' + img('library.webp') + '" alt="Research Library page filtered to all 14 modules, listing the ACE 2027 rulebook, an anatomy textbook and open biomechanics datasets" width="1110" height="960" loading="lazy" decoding="async"></div></figure>' +
-    '</div></section>' +
-
-    '<section class="band alt"><div class="wrap">' +
-      '<div class="sec-head"><h2>What I checked, and what I’d measure next</h2></div>' +
-      '<div class="cs-checks">' +
-        '<div><b>301</b><span>routes swept at 375, 720, 768 and 1,440 px in a release review of an earlier build</span></div>' +
-        '<div><b>2</b><span>ways to land on a blank page found and fixed: blocked browser storage, and asset paths under a project folder</span></div>' +
-        '<div><b>14 / 14</b><span>curated search queries returned the expected destination first</span></div>' +
-      '</div>' +
-      '<div class="cs-two cs-next">' +
-        '<p>Equations were checked numerically and interfaces with route and slider sweeps. Neither is physical validation, and I keep those claims separate.</p>' +
-        '<p><b>Next:</b> ask a new member to find the right torque metric, justify it in their own words and apply it to a different load cycle. I’d measure time to find the lesson and whether the reasoning transfers. Finding an answer and explaining it are different results.</p>' +
-      '</div>' +
     '</div></section>';
   }
 
