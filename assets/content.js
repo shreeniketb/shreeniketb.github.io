@@ -401,12 +401,12 @@ window.PORTFOLIO = {
         { label: 'Source on GitHub', href: 'https://github.com/shreeniketb/gt-solar-dashboard' }
       ],
       metrics: [
-        { n: '1,920 Wh', l: 'LiFePO4 storage behind a 400 W, four-panel array' },
-        { n: '5 views', l: 'Live web dashboard deployed (simulated data until the array goes live)' },
-        { n: 'Data Lead', l: 'Sole data lead, and co-lead of the 6-person EE team' }
+        { n: '1,920 Wh', l: 'Battery storage behind a 400 W solar array' },
+        { n: 'Sole', l: 'Data Lead: built the dashboard and data pipeline' },
+        { n: '6', l: 'Engineers on the electrical team I co-lead' }
       ],
       context: 'Energy@GT is building a collapsible solar array, with a demo planned for early February 2027. The dashboard is being built to show live data at the demo, give visitors their own view through a QR code, and replay a stored day if the sky is cloudy.',
-      why: 'A demo proves an array works; a product people will actually use needs a clear dashboard, an easy setup and parts that scale. The data side turns raw panel readings into output and efficiency numbers that show whether the design is worth deploying.',
+      why: 'Turning a club demo into a product: live data people can read, safe wiring, and a design that scales.',
       roleText: 'I have been the sole Data Lead since September 2026 and co-lead the 6-person electrical team since October 2026. I proposed the commercialization plan the project adopted, built the data pipeline and dashboard, and drive microcontroller interface, sourcing and budget decisions.',
       result: 'Project scope now runs beyond the demo to a user-facing dashboard, ergonomic design and a modular architecture. The web dashboard is live on simulated data, the ESP32 has read data from the charge controller on the bench, and an earlier short circuit has been traced and fixed.',
       bullets: [
@@ -419,11 +419,11 @@ window.PORTFOLIO = {
       tools: ['ESP32', 'Modbus RTU / RS232', 'Next.js', 'Supabase Postgres', 'Vercel', 'Power BI', 'Claude', 'Cursor'],
       media: [
         { src: 'assets/img/solar/wiring-test.jpg', cap: 'Electrical wiring and outdoor testing of the array' },
-        { src: 'assets/img/solar/central-frame.jpg', cap: 'I led the hands-on frame build: the central structural frame' },
-        { type: 'video', src: 'assets/video/solar-drilling.mp4', poster: 'assets/img/solar/drilling-poster.jpg', cap: 'Drilling pilot holes and screwing the frame beams together' },
-        { src: 'assets/img/solar/bracket-bend.jpg', cap: 'Bending sheet metal into a 90° bracket for the frame' },
-        { src: 'assets/img/solar/mech-build.jpg', cap: 'Sanding the beam edges so the frame is safe to handle' },
-        { type: 'video', src: 'assets/video/solar-panel.mp4', poster: 'assets/img/solar-panel-poster.jpg', cap: 'Panel test on site' }
+        { src: 'assets/img/solar/central-frame.jpg', cap: 'Leading the hands-on frame build' },
+        { type: 'video', src: 'assets/video/solar-drilling.mp4', poster: 'assets/img/solar/drilling-poster.jpg', cap: 'Assembling the frame' },
+        { src: 'assets/img/solar/bracket-bend.jpg', cap: 'Bending a steel bracket' },
+        { src: 'assets/img/solar/mech-build.jpg', cap: 'Sanding the frame beams' },
+        { type: 'video', src: 'assets/video/solar-panel.mp4', poster: 'assets/img/solar-panel-poster.jpg', cap: 'Outdoor panel test' }
       ]
     },
     {
