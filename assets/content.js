@@ -394,24 +394,35 @@ window.PORTFOLIO = {
       org: 'Energy@GT, Georgia Tech',
       date: 'September 2026 – Present',
       cat: 'Energy, Electrical, Data',
-      context: 'Energy@GT is building a collapsible solar array, with a demo planned for early February 2027.',
+      caseScript: 'assets/case-solar.js', caseGallery: true, galleryTitle: 'Building the array',
+      cta: [
+        { label: 'Open the live dashboard', href: 'https://gt-solar-dashboard.vercel.app/' },
+        { label: 'Try the energy model', href: '#try' },
+        { label: 'Source on GitHub', href: 'https://github.com/shreeniketb/gt-solar-dashboard' }
+      ],
+      metrics: [
+        { n: '1,920 Wh', l: 'LiFePO4 storage behind a 400 W, four-panel array' },
+        { n: '5 views', l: 'Live web dashboard deployed (simulated data until the array goes live)' },
+        { n: 'Data Lead', l: 'Sole data lead, and co-lead of the 6-person EE team' }
+      ],
+      context: 'Energy@GT is building a collapsible solar array, with a demo planned for early February 2027. The dashboard is being built to show live data at the demo, give visitors their own view through a QR code, and replay a stored day if the sky is cloudy.',
       why: 'A demo proves an array works; a product people will actually use needs a clear dashboard, an easy setup and parts that scale. The data side turns raw panel readings into output and efficiency numbers that show whether the design is worth deploying.',
-      roleText: 'I co-lead the 6-person electrical team and am the sole data lead. I led the commercialization plan, and I drive microcontroller interface, sourcing and budget decisions.',
-      result: 'Project scope redefined beyond the demo to include a user-facing dashboard, ergonomic design and a modular architecture. A standardized BOM and a Power BI KPI dashboard are being set up ahead of the February demo.',
+      roleText: 'I have been the sole Data Lead since September 2026 and co-lead the 6-person electrical team since October 2026. I proposed the commercialization plan the project adopted, built the data pipeline and dashboard, and drive microcontroller interface, sourcing and budget decisions.',
+      result: 'Project scope now runs beyond the demo to a user-facing dashboard, ergonomic design and a modular architecture. The web dashboard is live on simulated data, the ESP32 has read data from the charge controller on the bench, and an earlier short circuit has been traced and fixed.',
       bullets: [
         'Led the commercialization plan for the collapsible solar array, redefining project scope beyond the demo to include a user-facing dashboard, ergonomic design, & scalable modular architecture.',
         'Co-lead a 6-person electrical team on the collapsible solar array: assigning deliverables, managing deadlines in 2 weekly meetings, & mentoring members on microcontroller fundamentals (IEEE SSCS).',
         'Drive microcontroller interface, sourcing, & budget decisions under cost & schedule constraints ahead of the demo.',
-        'Developing a custom BOM spreadsheet standardizing procurement format & assigning component ownership, so the team orders consistently ahead of the demo.',
-        'Sole data lead: setting up processing of array sensor signals into output & efficiency KPIs on a Power BI dashboard for the team & users.'
+        'Built a standardized BOM for the team: 5 sections with one owner each, consistent columns, & safety-critical parts flagged, so the team orders consistently ahead of the demo.',
+        'Sole data lead: designed the ESP32-to-cloud pipeline & data contract & deployed a 5-view Next.js dashboard (simulated data until the array goes live), with Power BI reporting in progress.'
       ],
-      tools: ['Power BI', 'Microcontrollers', 'BOM & procurement', 'Team leadership'],
+      tools: ['ESP32', 'Modbus RTU / RS232', 'Next.js', 'Supabase Postgres', 'Vercel', 'Power BI', 'Claude', 'Cursor'],
       media: [
         { src: 'assets/img/solar/wiring-test.jpg', cap: 'Electrical wiring and outdoor testing of the array' },
-        { src: 'assets/img/solar/central-frame.jpg', cap: 'Building the central structural frame' },
+        { src: 'assets/img/solar/central-frame.jpg', cap: 'I led the hands-on frame build: the central structural frame' },
         { type: 'video', src: 'assets/video/solar-drilling.mp4', poster: 'assets/img/solar/drilling-poster.jpg', cap: 'Drilling pilot holes and screwing the frame beams together' },
-        { src: 'assets/img/solar/bracket-bend.jpg', cap: 'Bending sheet metal into a 90° bracket' },
-        { src: 'assets/img/solar/mech-build.jpg', cap: 'Sanding the beam edges so the structure is safe to handle' },
+        { src: 'assets/img/solar/bracket-bend.jpg', cap: 'Bending sheet metal into a 90° bracket for the frame' },
+        { src: 'assets/img/solar/mech-build.jpg', cap: 'Sanding the beam edges so the frame is safe to handle' },
         { type: 'video', src: 'assets/video/solar-panel.mp4', poster: 'assets/img/solar-panel-poster.jpg', cap: 'Panel test on site' }
       ]
     },

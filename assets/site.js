@@ -196,6 +196,9 @@
     var theme = THEME[it.id] || 'data';
     var CS = (window.CASE && window.CASE[it.id]) || null;
     var gallery = media.filter(function (m) { return m.src !== it.cover; });
+    var galleryHtml = (gallery.length ? '<section class="band"><div class="wrap"><div class="sec-head"><h2>' + esc(it.galleryTitle || 'Gallery') + '</h2><p class="muted" style="margin:0">Click a photo to enlarge it.</p></div><div class="pgallery">' + gallery.map(function (m, k) {
+        return '<figure class="' + (k === 0 && gallery.length > 2 ? 'wide' : '') + '">' + mediaEl(m, 'zoom') + (m.cap ? '<figcaption>' + esc(m.cap) + '</figcaption>' : '') + '</figure>';
+      }).join('') + '</div></div></section>' : '');
     var prev = ALL[(idx - 1 + ALL.length) % ALL.length], next = ALL[(idx + 1) % ALL.length];
     var pcard = function (x, label, right) {
       var im = x.thumb || (typeof x.cover === 'string' ? x.cover : '') || firstImage(x);
@@ -224,7 +227,7 @@
       ((it.press && it.press.length) ? '<div class="wrap"><div class="ppress">' + it.press.map(function (pr) {
         return '<a class="ppress-card" href="' + u(pr.src) + '" target="_blank" rel="noopener"><small>Featured in ' + esc(pr.outlet) + (pr.date ? ' · ' + esc(pr.date) : '') + '</small><b>' + esc(pr.title) + ' ↗</b>' + (pr.note ? '<span>' + esc(pr.note) + '</span>' : '') + '</a>';
       }).join('') + '</div></div>' : '') +
-      (CS ? CS.html(it, u) : (
+      (CS ? CS.html(it, u) + (it.caseGallery ? galleryHtml : '') : (
       '<section class="pstory"><div class="wrap sgrid">' +
       storyCard('01', 'Context', it.context) + storyCard('02', 'My role', it.roleText) + storyCard('03', 'Result', it.result, 'result') +
       '</div></section>' +
@@ -239,9 +242,7 @@
         '<figure class="pdiagram"><div class="pdiagram-scroll" data-svg="' + u(it.diagram.svg) + '"></div>' + (it.diagram.cap ? '<figcaption>' + esc(it.diagram.cap) + '</figcaption>' : '') + '</figure>' +
         (it.diagram.steps ? '<ol class="psteps">' + it.diagram.steps.map(function (st) { return '<li' + (st.hot ? ' class="hot"' : '') + '>' + esc(st.t) + '</li>'; }).join('') + '</ol>' : '') +
         '</div></section>' : '') +
-      (gallery.length ? '<section class="band"><div class="wrap"><div class="sec-head"><h2>Gallery</h2><p class="muted" style="margin:0">Click a photo to enlarge it.</p></div><div class="pgallery">' + gallery.map(function (m, k) {
-        return '<figure class="' + (k === 0 && gallery.length > 2 ? 'wide' : '') + '">' + mediaEl(m, 'zoom') + (m.cap ? '<figcaption>' + esc(m.cap) + '</figcaption>' : '') + '</figure>';
-      }).join('') + '</div></div></section>' : ''))) +
+      galleryHtml)) +
       (((it.docs && it.docs.length) || it.pdf) ? '<section class="band"><div class="wrap"><div class="sec-head"><h2>Documents</h2></div><div class="pdocs">' +
         (it.docs || []).map(function (d) { return '<a href="' + u(d.src) + '" target="_blank" rel="noopener">' + esc(d.label) + ' ↗</a>'; }).join('') +
         (it.pdf ? '<a href="' + u(it.pdf) + '" target="_blank" rel="noopener">Project PDF ↗</a>' : '') + '</div></div></section>' : '') +

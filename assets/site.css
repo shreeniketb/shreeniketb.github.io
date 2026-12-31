@@ -658,3 +658,32 @@ h1,h2,h3,h4{font-weight:700;letter-spacing:-.005em}
 }
 @media (prefers-reduced-motion:reduce){.cs-lab *{transition:none !important}}
 @media (max-width:700px){.phero.has-cover .phero-shade{background:linear-gradient(180deg,rgba(11,26,51,.88),rgba(11,26,51,.94))}}
+/* Solar case study */
+.cs-sunline{fill:none;stroke:#d08a16;stroke-width:2.6}
+.cs-sunarea,#sunArea{fill:#f2b440;opacity:.22}
+.cs-batt{height:14px;background:var(--sunk);border:1px solid var(--rule);margin-top:4px;overflow:hidden}
+.cs-batt div{height:100%;background:var(--accent);transition:width .25s}
+.cs-battlabel{margin:6px 0 10px;font-size:.9rem;color:var(--ink-2)}
+.cs-battlabel b{color:var(--ink)}
+.cs-labside .cs-shot{margin-bottom:18px}
+.cs-labside .cs-shot figcaption p{font-size:.88rem;margin:0}
+.cs-roles{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.cs-roles>div{background:var(--surface);border:1px solid var(--rule);border-top:4px solid var(--accent);padding:20px 24px}
+.cs-roles>div+div{border-top-color:var(--navy)}
+[data-theme=dark] .cs-roles>div+div{border-top-color:#9fb8e6}
+.cs-roles h3{margin:0 0 10px;font-size:1.15rem}
+.cs-roles ul,.cs-list{margin:0;padding-left:1.1em}
+.cs-roles li,.cs-list li{margin:0 0 8px;line-height:1.5}
+.cs-dash{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+.cs-dash h3{margin:0 0 12px;font-size:1.1rem}
+.cs-ai{margin:18px 0 0;padding:14px 16px;background:var(--sunk);border-left:3px solid var(--accent);font-size:.94rem;line-height:1.5}
+.cs-decs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.cs-dec2{position:relative;background:var(--surface);border:1px solid var(--rule);padding:16px 18px 44px}
+.cs-dec2 small{display:block;font-weight:700;text-transform:uppercase;letter-spacing:.07em;font-size:.72rem;color:var(--accent-ink);margin-bottom:4px}
+.cs-dec2 h3{margin:0 0 8px;font-size:1.05rem}
+.cs-dec2 p{margin:0;font-size:.92rem;line-height:1.5;color:var(--ink-2)}
+.cs-status{position:absolute;left:18px;bottom:14px;font-size:.75rem;font-weight:700;padding:3px 8px;background:var(--sunk);border:1px solid var(--rule);color:var(--ink)}
+@media (max-width:900px){.cs-roles,.cs-dash{grid-template-columns:1fr}.cs-decs{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.cs-decs{grid-template-columns:1fr}.cs-roles>div{padding:16px}}
+.cs-batline{stroke:var(--navy)}
+[data-theme=dark] .cs-batline{stroke:#9fb8e6}
