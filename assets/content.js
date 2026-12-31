@@ -87,6 +87,8 @@ window.PORTFOLIO = {
         { src: 'assets/img/ampf/inserts.jpg', cap: 'Metal additive-manufactured sample inserts' },
         { type: 'video', src: 'assets/video/ampf-vacuum-2.mp4', poster: 'assets/img/ampf-vacuum-2-poster.jpg', cap: 'Vacuum gripper prototype: Arduino, DC pump and solenoid valve' },
         { type: 'video', src: 'assets/video/ampf-vacuum-1.mp4', poster: 'assets/img/ampf-vacuum-1-poster.jpg', cap: 'Vacuum gripper prototype lifting a part' },
+        { src: 'assets/img/ampf/effector-cad.jpg', cap: 'Vacuum end-effector CAD with the spring-loaded suction cup' },
+        { src: 'assets/img/ampf/effector-print.jpg', cap: '3D-printed end-effector frame before assembly' },
         { src: 'assets/img/ampf/work-1.jpg', cap: 'Fitting the vacuum gripper to the robot' },
         { src: 'assets/img/ampf/work-2.jpg', cap: 'Vacuum line routed to the robot end effector' },
         { src: 'assets/img/ampf/work-3.jpg', cap: 'Insert fixture tray' },
@@ -892,16 +894,17 @@ window.PORTFOLIO = {
     { t: 'IEEE SSCS Micro-Controller Proficiency Certificate', s: 'IEEE Solid-State Circuits Society', st: 'Earned' },
     { t: 'ModelSim 1: Introduction to Engineering Design', s: 'MathWorks (edX), MATLAB & Simulink drone simulation', st: 'Earned', doc: 'https://courses.edx.org/certificates/bc5e0731233443808bd3f448f92fc9e1' },
     { t: 'Semiconductors for Beginners', s: 'National University of Singapore (edX): crystal lattices, bandgaps, semiconductors and solar cells', st: 'Earned', doc: 'https://courses.edx.org/certificates/9c01e49f2d8d4e29915d61f5ca962000' },
+    { t: 'Intro to SQL', s: 'Kaggle Learn (December 2026)', st: 'Earned', doc: 'assets/docs/Kaggle_Intro_to_SQL.jpg' },
     { t: 'SolidWorks CSWA & CSWP', s: 'Dassault Systèmes', st: 'In progress' }
   ],
 
   /* ---------------- SKILLS ---------------- */
   skills: [
-    { h: 'Supply Chain & Analytics', items: ['Demand planning', 'Forecasting & backtesting', 'Inventory optimization (newsvendor)', 'Sourcing strategy', 'Monte Carlo simulation', 'ERP / WMS, RFID, GS1', 'Excel (PivotTables), Power BI', 'Python (Pandas), SQL (in progress)', 'KPI dashboards, Figma, D3/Recharts'] },
+    { h: 'Supply Chain & Analytics', items: ['Demand planning', 'Forecasting & backtesting', 'Inventory optimization (newsvendor)', 'Sourcing strategy', 'Monte Carlo simulation', 'ERP / WMS, RFID, GS1', 'Excel (PivotTables), Power BI', 'Python (Pandas), SQL', 'KPI dashboards, Figma, D3/Recharts'] },
     { h: 'Process Excellence', items: ['Lean Six Sigma (DMAIC)', 'Continuous improvement', 'Bottleneck analysis', 'SOPs & standard work', 'Process simulation', 'Metrology (Zeiss COMET)'] },
     { h: 'CAD / CAM / CAE & Fabrication', items: ['Siemens NX, Simcenter 3D (FEA)', 'Tecnomatix', 'SolidWorks (Flow Simulation)', 'Fusion 360, Onshape', 'RobotStudio', 'CNC, EDM machining', 'ABB arc welding', 'Laser cutting, 3D printing'] },
     { h: 'Robotics & Electronics', items: ['ABB RAPID', 'KUKA / Fanuc cobots', 'Otto AMRs', 'NVIDIA Isaac Sim', 'Rhino / Grasshopper (learning)', 'Arduino (C++)', 'Soldering & wiring', 'Pneumatics', 'Soft robotics (silicone casting)', 'Force & tactile sensing (FSR, capacitive)', 'Servo & tendon actuation'] },
-    { h: 'Programming & AI', items: ['Python, Java, C++', 'MATLAB / Simulink', 'M & G-code', 'Next.js / React / TypeScript', 'Node.js, REST APIs, MongoDB', 'Vercel', 'Cursor, Claude Code', 'Wispr Flow'] },
+    { h: 'Programming & AI', items: ['Python, Java, C++', 'MATLAB / Simulink', 'M & G-code', 'Next.js / React / TypeScript', 'Node.js, REST APIs, MongoDB', 'Vercel', 'Cursor, Claude Code, Codex', 'Wispr Flow'] },
     { h: 'Languages', items: ['English (native)', 'Konkani (native)', 'Spanish (intermediate, B2+)', 'Hindi (intermediate)', 'Mandarin (basic)', 'German (basic)'] }
   ],
 
