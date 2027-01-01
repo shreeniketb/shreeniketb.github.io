@@ -697,3 +697,15 @@ h1,h2,h3,h4{font-weight:700;letter-spacing:-.005em}
 .pgallery.shots img{border:1px solid var(--rule)}
 @media (max-width:700px){.pgallery.shots{grid-template-columns:1fr}}
 .banner video{width:100%;height:100%;object-fit:cover;object-position:center 45%;display:block}
+/* Visual proof strip: first photos right after the story */
+.pstory + .pstrip-band{padding-top:8px}
+.pstrip{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.pstrip.n1{grid-template-columns:minmax(0,760px)}
+.pstrip.n2{grid-template-columns:repeat(2,1fr)}
+.pstrip.n3{grid-template-columns:repeat(3,1fr)}
+.pstrip figure{margin:0;display:flex;flex-direction:column}
+.pstrip img,.pstrip video{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:var(--sunk);cursor:zoom-in}
+.pstrip video{object-fit:contain;background:#000;cursor:auto}
+.pstrip figcaption{padding:8px 2px 0;font-size:.88rem;line-height:1.4;color:var(--ink-2)}
+@media (max-width:900px){.pstrip,.pstrip.n3{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.pstrip.n1,.pstrip.n2{grid-template-columns:1fr}}
