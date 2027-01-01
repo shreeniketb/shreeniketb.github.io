@@ -118,10 +118,9 @@ window.PORTFOLIO = {
       ],
       tools: ['Siemens NX', 'Simcenter 3D (FEA)', 'Tecnomatix Process Simulate', 'SinuTrain / G-code', 'ABB RAPID', 'KUKA cobot', 'Zeiss COMET', 'GOM Inspect'],
       media: [
-        { type: 'video', src: 'assets/video/siemens-cell.mp4', poster: 'assets/img/siemens-cell-poster.jpg', cap: 'ABB arc-welding robot cell at the Siemens Centre of Excellence' },
+        { type: 'video', src: 'assets/video/siemens-cell.mp4', poster: 'assets/img/siemens-cell-poster.jpg', cap: 'ABB robot arc welding live at the Siemens Centre of Excellence' },
         { type: 'video', src: 'assets/video/siemens-kuka.mp4', poster: 'assets/img/siemens-kuka-poster.jpg', cap: 'Walking through the 7-axis KUKA cobot, joint by joint' },
         { type: 'video', src: 'assets/video/siemens-sinutrain.mp4', poster: 'assets/img/siemens-sinutrain-poster.jpg', cap: 'Programming a multi-pass canned-cycle CNC program in SinuTrain' },
-        { type: 'video', src: 'assets/video/siemens-welding.mp4', poster: 'assets/img/siemens-welding-poster.jpg', cap: 'ABB robot arc welding live' },
         { type: 'video', src: 'assets/video/siemens-jogging.mp4', poster: 'assets/img/siemens-jogging-poster.jpg', cap: 'First attempt at jogging the robot along different coordinate axes' },
         { type: 'video', src: 'assets/video/siemens-rapid-code.mp4', poster: 'assets/img/siemens-rapid-code-poster.jpg', cap: 'Editing RAPID code on the ABB teach pendant' },
         { type: 'video', src: 'assets/video/siemens-abb-run.mp4', poster: 'assets/img/siemens-abb-run-poster.jpg', cap: 'ABB robot running the programmed path' },
@@ -267,10 +266,9 @@ window.PORTFOLIO = {
         { src: 'assets/img/airshield/back.jpg', cap: 'Rear view render' },
         { src: 'assets/img/airshield/iso-3.jpg', cap: 'Filtration module close-up' },
         { src: 'assets/img/airshield/flow-velocity.jpg', cap: 'SolidWorks Flow Simulation: velocity through the filter module' },
-        { src: 'assets/img/airshield/flow-trajectories.jpg', cap: 'Flow trajectories through the module openings' },
         { src: 'assets/img/airshield/displacement.jpg', cap: 'Static structural study: wall displacement under wind load' },
         { type: 'video', src: 'assets/video/airshield-flowsim-video.mp4', poster: 'assets/img/airshield/flowsim-video-poster.jpg', cap: 'Flow simulation (video)' },
-        { type: 'video', src: 'assets/video/airshield-flow-trajectories-video.mp4', poster: 'assets/img/airshield/flow-trajectories-video-poster.jpg', cap: 'Flow trajectories (video)' },
+        { type: 'video', src: 'assets/video/airshield-flow-trajectories-video.mp4', poster: 'assets/img/airshield/flow-trajectories-video-poster.jpg', cap: 'Flow trajectories through the module openings' },
         { type: 'video', src: 'assets/video/airshield-von-mises.mp4', poster: 'assets/img/airshield-von-mises-poster.jpg', cap: 'Static structural study: von Mises stress (video)' },
         { src: 'assets/img/airshield/team-call.jpg', cap: 'Team Sparkline on a design call' },
         { src: 'assets/img/airshield/shortlist.jpg', cap: 'AAKRUTI 2026 regional results: Team Sparkline shortlisted' }
