@@ -1,10 +1,15 @@
 // Run with: node tools/build-pages.js
 // Creates /projects/<id>/index.html for every item in assets/content.js.
-// Re-run only when you ADD or RENAME an item; text edits need no rebuild.
+// Re-run after ANY change to site.css, site.js, content.js or a case script (updates cache-busting versions).
 const fs = require('fs'), path = require('path');
 global.window = {}; require('../assets/content.js');
 const P = window.PORTFOLIO, root = path.join(__dirname, '..');
 const all = [...P.experience, ...P.projects, ...P.earlier];
+// Cache-busting: a short hash of the shared assets, so browsers load new versions right away.
+const crypto = require('crypto');
+const ver = f => crypto.createHash('md5').update(fs.readFileSync(path.join(root, f))).digest('hex').slice(0, 8);
+const V = {}; ['assets/site.css', 'assets/site.js', 'assets/content.js'].forEach(f => V[f] = ver(f));
+const vq = f => `${f}?v=${V[f] || (fs.existsSync(path.join(root, f)) ? ver(f) : '1')}`;
 const esc = s => String(s || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 const page = (title, desc, base, id, img, extra) => `<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -13,10 +18,10 @@ const page = (title, desc, base, id, img, extra) => `<!DOCTYPE html>
 ${img ? `<meta property="og:image" content="https://${P.person.site}/${esc(img)}">` : ''}
 <link rel="icon" href="${base}assets/img/profile.jpg">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
-<link rel="stylesheet" href="${base}assets/site.css"></head>
+<link rel="stylesheet" href="${base}${vq('assets/site.css')}"></head>
 <body><noscript><p style="padding:24px">${esc(desc)}</p></noscript>
 <script>window.BASE='${base}';${id ? `window.PROJECT_ID='${id}';` : ''}</script>
-<script src="${base}assets/content.js"></script>${extra ? `<script src="${base}${extra}"></script>` : ''}<script src="${base}assets/site.js"></script>
+<script src="${base}${vq('assets/content.js')}"></script>${extra ? `<script src="${base}${vq(extra)}"></script>` : ''}<script src="${base}${vq('assets/site.js')}"></script>
 </body></html>
 `;
 const first = it => ((it.media || []).find(m => m.type !== 'video') || (it.media || []).find(m => m.poster) || {});
