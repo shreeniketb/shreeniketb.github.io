@@ -26,7 +26,7 @@ window.PORTFOLIO = {
     aboutPhoto: { src: 'assets/img/valedictorian.jpg', cap: 'Giving the valedictorian address, Stamford American School, Class of 2026' },
     statsBg: 'assets/img/techtower.jpg',
     contactBg: 'assets/img/techtower-aerial.jpg',
-    banner: 'assets/img/banner-valedictorian.jpg',
+    banner: 'assets/img/banner-valedictorian.jpg', bannerVideo: 'assets/video/banner.mp4', bannerPoster: 'assets/img/banner-poster.jpg',
     resume: 'assets/docs/Shreeniket_Bhat_Resume.pdf',
     resumes: [                           // shown in the Resume menu
       { label: 'Full resume (all experience)', src: 'assets/docs/Shreeniket_Bhat_Resume.pdf' },
@@ -329,7 +329,7 @@ window.PORTFOLIO = {
       title: 'WEAR@GT Interactive Exoskeleton Design Course',
       role: 'Mechanical Lead \u00b7 Curriculum and product design',
       org: 'WEAR@GT, Georgia Tech Wearable Robotics',
-      date: '2026',
+      date: 'November 2026 – Present',
       cat: 'Engineering Education, Web Platform',
       context: 'I turned the questions I was asking as a first-year engineering student into a free, searchable exoskeleton design course for our team. Members change a design variable, see the result and follow the math behind it.',
       result: '14 modules, 117 indexed interactive labs and a 71-entry research library, published on GitHub Pages with local search and no login.',
@@ -519,7 +519,7 @@ window.PORTFOLIO = {
       docs: [{ src: 'https://scamshield-ai-iota.vercel.app/family/circle', label: 'Try the live app' }, { src: 'https://claude.ai/artifact/HVsKK4XXgfpjAeX6oC82Pb', label: 'Full technical write-up: architecture, stack and design decisions' }, { src: 'https://github.com/shreeniketb/scamshield-ai', label: 'Source code on GitHub' }, { src: 'https://devpost.com/software/scamshield-ai-1wag3o', label: 'Devpost project page' }]
     },
     {
-      id: 'wood-treating', cover: false, galleryTitle: 'The dashboard', galleryShots: true, thumb: 'assets/img/wood/thumb.jpg', ogImage: 'assets/img/wood/thumb.jpg',
+      id: 'wood-treating', cover: 'assets/img/wood/cover.jpg', galleryTitle: 'The dashboard', galleryShots: true, thumb: 'assets/img/wood/cover.jpg', ogImage: 'assets/img/wood/cover.jpg',
       group: 'Personal Projects',
       title: 'Wood Treating Quality Dashboard',
       role: 'Personal project',
@@ -530,19 +530,23 @@ window.PORTFOLIO = {
       why: 'Found two hidden causes of failed batches, and cleared the night shift of blame. The obvious fix, retraining the night crew, would have changed nothing.',
       context: 'Pressure-treated lumber must absorb enough preservative, or it is treated again. I analysed 1,874 simulated batches from three plants to find which fail, why, and what to change.',
       roleText: 'I used Claude to generate a messy, realistic production dataset, then cleaned and analysed it in Python, SQL and Power BI, and built a three-page dashboard.',
-      result: 'In the simulated data, a 22% moisture limit flags 48 of 68 failures while holding only 11% of batches, and the meter problem could have been caught about 3.5 weeks sooner.',
+      result: 'In the simulated data, a 22% moisture limit flags 48 of 68 failures while holding only 11% of batches, and the faulty meter could have been caught about 3.5 weeks sooner.',
       metrics: [
         { n: '48 of 68', l: 'failures flagged by one moisture limit, holding 11% of batches' },
         { n: '23% vs 1%', l: 'failure rate with lumber at 22%+ moisture vs below' },
-        { n: '3.5 weeks', l: 'sooner a faulty meter could have been caught' }
+        { n: '$51,645', l: 'rework cost flagged (simulated data, assumed unit costs)' }
       ],
       bullets: [
-        'It wasn’t the night shift: nights at Plant 2 failed almost 3× as often, but received far more of one supplier’s wet lumber. On that supplier’s wood, nights did no worse.',
-        'Wet lumber was the main cause: at 22% moisture or more, 23% of batches failed, against 1% below.',
-        'A second problem was hiding: dry lumber was failing at Plant 3. A control chart showed its readings stopped matching lab results on August 10, most likely a faulty meter.',
-        'Recommended checking moisture on arrival and holding lumber at 22%+, and comparing actual with expected results on every batch so a bad meter shows up right away.'
+        'Cleaned 4 messy tables in Python (pandas): removed duplicates, standardized plant and supplier names with regex, unified mixed date formats, and converted units. Logged all 10 issue types with a reason.',
+        'Merged batches, lab results and lumber lots into one 1,874-batch table in pandas, with checks that no batch was lost or duplicated.',
+        'Loaded it into SQLite and wrote 7 queries (GROUP BY, CASE) comparing first-pass yield by plant, shift, supplier and moisture band.',
+        'Ran a root-cause analysis: Plant 2 nights failed ~3× as often, but got far more of one supplier’s wet lumber. On that wood, nights did no worse, so it was the supplier, not the shift.',
+        'Built an individuals control chart in pandas and Matplotlib on actual vs expected retention at Plant 3. Readings fell below the lower limit on August 10, most likely a faulty meter.',
+        'Made a Pareto chart with Excel Power Query and PivotTables: 2 of 6 defect types make up 56% of all defects.',
+        'Built a 3-page Power BI dashboard: linked tables, DAX measures for yield and failure rate, supplier and shift filters, and a what-if slider to test moisture limits.',
+        'Recommended holding lumber at 22%+ moisture on arrival, which flags 48 of 68 failures while holding 11% of batches, and checking actual vs expected on every batch.'
       ],
-      tools: ['Python (pandas)', 'SQL (SQLite)', 'Power BI (DAX)', 'Excel (Power Query, Pareto)', 'Control charts', 'Root-cause analysis'],
+      tools: ['Python (pandas, Matplotlib)', 'SQL (SQLite)', 'Power BI (DAX)', 'Excel (Power Query, PivotTables)', 'Control charts', 'Root-cause analysis'],
       media: [
         { src: 'assets/img/wood/page2.jpg', alt: 'Dashboard with a bar chart of failure rate rising with lumber moisture, and a control chart showing Plant 3 dropping below its lower limit from August 10.', cap: 'Two causes, two fixes. The slider shows the trade-off in choosing a moisture limit. Simulated data.' },
         { src: 'assets/img/wood/page1.jpg', cap: 'First-pass yield, where failures happen and when. Simulated data; costs are assumed.' },
