@@ -101,7 +101,6 @@
     '<g fill="none" stroke-width="2.4"><path stroke="#d08a16" d="M230 68H296" marker-end="url(#ba)"/><path class="cs-batline" d="M510 68H576" marker-end="url(#ba)"/><path stroke="#c0392b" d="M790 68H856" marker-end="url(#ba)"/><path class="cs-batline" d="M685 106V156" marker-end="url(#ba)"/><path class="cs-batline" d="M580 195H514" marker-end="url(#ba)"/></g>' +
     '<g fill="none" stroke="var(--acc)" stroke-width="2" stroke-dasharray="6 4"><path d="M405 106V156" marker-end="url(#ba)"/></g>' +
     '<g font-size="12.5" font-weight="700"><text x="823" y="44" text-anchor="middle" fill="#c0392b">2 AWG</text><text x="823" y="59" text-anchor="middle" fill="#c0392b">+ fuse</text><text x="415" y="136" fill="var(--acc)">RS232</text></g>' +
-    '<g font-size="12.5" fill="var(--ink2)"><rect x="880" y="168" width="24" height="14" rx="3" fill="var(--accsoft)" stroke="var(--acc)"/><text x="912" y="180">added this semester</text></g>' +
     '</svg>';
 
   function init() {
