@@ -1,0 +1,11 @@
+table,issue,rows,fix,why
+charges,Duplicate rows,18,Kept the first copy,"Every value matched, including charge_id"
+charges,Plant names written many ways,220,"Pulled out the digit and rebuilt the name as 'Plant 1', 'Plant 2' or 'Plant 3'","Every version contained the plant number, so the meaning was clear"
+charges,Some pressure values are out of normal range given they were entered with trailing 0,9,"Found every value greater than 200, corrected it by dividing by 10, and reassigned the value to the table","Every outlier value contained the trailing 0, so cause of error is likely to be that"
+charges,"Some dates are written in different formats, some of which make month and date almost impossible to distinguish",563,"Converted all dates to one format, reading slash dates as month first.",Found the max value of the 2 numbers to find 1st number to be month because 2nd number exceeds 12.
+charges,Some rows are blank for press_minutes,25,leaving them as blank,"Has no effect on KPIs, while deleting or filling in the rows would alter the data deceivingly"
+assays,Results in kg/m3 (222) or with no unit (20),242,Divided by 16.0185 to get pcf and marked the rows in unit_fixed,"Blank-unit values all fell in the kg/m3 range, far above any pcf value"
+lots,Moisture entered as a decimal,60,Multiplied by 100 and marked the rows in moisture_fixed,All fell in the normal range afterwards
+lots,Supplier names written many ways,90,Rebuilt the name from its last letter,Every version ended in the supplier's letter
+lots,Blank moisture,30,Left blank,"Because it is only 2% of all lots, barely affecting the average; whereas deleting would forego important data and filling would alter data and create wrong conclusions"
+assays,6 lab tests whose charge_ids are not in charges,6,removed from FPY calculation,"No matching charge, so the spec is unknown."

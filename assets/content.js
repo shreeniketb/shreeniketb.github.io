@@ -519,6 +519,45 @@ window.PORTFOLIO = {
       docs: [{ src: 'https://scamshield-ai-iota.vercel.app/family/circle', label: 'Try the live app' }, { src: 'https://claude.ai/artifact/HVsKK4XXgfpjAeX6oC82Pb', label: 'Full technical write-up: architecture, stack and design decisions' }, { src: 'https://github.com/shreeniketb/scamshield-ai', label: 'Source code on GitHub' }, { src: 'https://devpost.com/software/scamshield-ai-1wag3o', label: 'Devpost project page' }]
     },
     {
+      id: 'wood-treating', cover: false, galleryTitle: 'The dashboard', galleryShots: true, thumb: 'assets/img/wood/thumb.jpg', ogImage: 'assets/img/wood/thumb.jpg',
+      group: 'Personal Projects',
+      title: 'Wood Treating Quality Dashboard',
+      role: 'Personal project',
+      org: 'Self-directed data analysis',
+      date: 'December 2026 – January 2027',
+      cat: 'Data, Manufacturing',
+      badge: 'Simulated data',
+      why: 'Found two hidden causes of failed batches, and cleared the night shift of blame. The obvious fix, retraining the night crew, would have changed nothing.',
+      context: 'Pressure-treated lumber must absorb enough preservative, or it is treated again. I analysed 1,874 simulated batches from three plants to find which fail, why, and what to change.',
+      roleText: 'I used Claude to generate a messy, realistic production dataset, then cleaned and analysed it in Python, SQL and Power BI, and built a three-page dashboard.',
+      result: 'In the simulated data, a 22% moisture limit flags 48 of 68 failures while holding only 11% of batches, and the meter problem could have been caught about 3.5 weeks sooner.',
+      metrics: [
+        { n: '48 of 68', l: 'failures flagged by one moisture limit, holding 11% of batches' },
+        { n: '23% vs 1%', l: 'failure rate with lumber at 22%+ moisture vs below' },
+        { n: '3.5 weeks', l: 'sooner a faulty meter could have been caught' }
+      ],
+      bullets: [
+        'It wasn’t the night shift: nights at Plant 2 failed almost 3× as often, but received far more of one supplier’s wet lumber. On that supplier’s wood, nights did no worse.',
+        'Wet lumber was the main cause: at 22% moisture or more, 23% of batches failed, against 1% below.',
+        'A second problem was hiding: dry lumber was failing at Plant 3. A control chart showed its readings stopped matching lab results on August 10, most likely a faulty meter.',
+        'Recommended checking moisture on arrival and holding lumber at 22%+, and comparing actual with expected results on every batch so a bad meter shows up right away.'
+      ],
+      tools: ['Python (pandas)', 'SQL (SQLite)', 'Power BI (DAX)', 'Excel (Power Query, Pareto)', 'Control charts', 'Root-cause analysis'],
+      media: [
+        { src: 'assets/img/wood/page2.jpg', alt: 'Dashboard with a bar chart of failure rate rising with lumber moisture, and a control chart showing Plant 3 dropping below its lower limit from August 10.', cap: 'Two causes, two fixes. The slider shows the trade-off in choosing a moisture limit. Simulated data.' },
+        { src: 'assets/img/wood/page1.jpg', cap: 'First-pass yield, where failures happen and when. Simulated data; costs are assumed.' },
+        { src: 'assets/img/wood/page3.jpg', cap: 'Warping was the most common defect and tripled in the wettest lumber. Simulated data.' }
+      ],
+      docs: [
+        { src: 'assets/docs/wood-treating/dashboard.pdf', label: 'Dashboard (PDF, 3 pages)' },
+        { src: 'https://github.com/shreeniketb/shreeniketb.github.io/blob/main/assets/docs/wood-treating/cleaning.ipynb', label: 'Cleaning and analysis notebook (Python)' },
+        { src: 'assets/docs/wood-treating/queries.sql', label: 'SQL queries' },
+        { src: 'assets/docs/wood-treating/cleaning_log.csv', label: 'Data cleaning log: 10 issues, each with a reason' },
+        { src: 'assets/docs/wood-treating/pareto.xlsx', label: 'Defect Pareto (Excel)' },
+        { src: 'assets/docs/wood-treating/simulated_raw_data.zip', label: 'Simulated raw data (CSV)' }
+      ]
+    },
+    {
       id: 'forage', cover: 'assets/img/banners/siemens-mobility.jpg', logo: 'assets/img/logos/siemens.png',
       group: 'Job Simulations',
       title: 'Wheel-Assembly Bottleneck & Layout Fix',

@@ -691,3 +691,8 @@ h1,h2,h3,h4{font-weight:700;letter-spacing:-.005em}
 .cs-wiring{margin:22px 0 0;max-width:760px;background:#fff;border:1px solid var(--rule);padding:12px}
 .cs-wiring img{display:block;width:100%;height:auto}
 .cs-wiring figcaption{margin-top:8px;font-size:.88rem;color:#444}
+.pgallery.shots{display:grid;columns:auto;grid-template-columns:1fr 1fr;gap:20px}
+.pgallery.shots figure{margin:0}
+.pgallery.shots figure:first-child{grid-column:1/-1}
+.pgallery.shots img{border:1px solid var(--rule)}
+@media (max-width:700px){.pgallery.shots{grid-template-columns:1fr}}

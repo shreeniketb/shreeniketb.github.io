@@ -178,12 +178,12 @@
   /* ---------- project page ---------- */
   function mediaEl(m, cls) {
     if (m.type === 'video') return '<video controls muted playsinline preload="metadata"' + (m.poster ? ' poster="' + u(m.poster) + '"' : '') + ' src="' + u(m.src) + '"></video>';
-    return '<img loading="lazy" src="' + u(m.src) + '" alt="' + esc(m.cap || '') + '"' + (cls ? ' class="' + cls + '"' : '') + '>';
+    return '<img loading="lazy" src="' + u(m.src) + '" alt="' + esc(m.alt || m.cap || '') + '"' + (cls ? ' class="' + cls + '"' : '') + '>';
   }
   var THEME = {
     growup: 'blueprint', desert: 'circuit', ieee: 'circuit', room: 'blueprint', lamp: 'blueprint', print3d: 'blueprint', ampf: 'robot', siemens: 'robot', vip: 'robot', wear: 'robot', 'weargt-course': 'code', frc: 'robot', gripper: 'robot',
     aakruti: 'blueprint', studyunit: 'blueprint', adirondack: 'blueprint', truss: 'blueprint', vision: 'blueprint', greenhouse: 'blueprint',
-    solar: 'circuit', energyhack: 'circuit', hackgt: 'code', harvard: 'data', tradelink: 'data',
+    solar: 'circuit', energyhack: 'circuit', hackgt: 'code', 'wood-treating': 'data', harvard: 'data', tradelink: 'data',
     iise: 'data', tesla: 'data', sclo: 'network', forage: 'data', bcg: 'data', mekong: 'data'
   };
   function project(id) {
@@ -196,7 +196,7 @@
     var theme = THEME[it.id] || 'data';
     var CS = (window.CASE && window.CASE[it.id]) || null;
     var gallery = media.filter(function (m) { return m.src !== it.cover; });
-    var galleryHtml = (gallery.length ? '<section class="band"><div class="wrap"><div class="sec-head"><h2>' + esc(it.galleryTitle || 'Gallery') + '</h2><p class="muted" style="margin:0">Click a photo to enlarge it.</p></div>' + (it.galleryLead ? '<p class="cs-gallead">' + esc(it.galleryLead) + '</p>' : '') + '<div class="pgallery">' + gallery.map(function (m, k) {
+    var galleryHtml = (gallery.length ? '<section class="band"><div class="wrap"><div class="sec-head"><h2>' + esc(it.galleryTitle || 'Gallery') + '</h2><p class="muted" style="margin:0">Click a photo to enlarge it.</p></div>' + (it.galleryLead ? '<p class="cs-gallead">' + esc(it.galleryLead) + '</p>' : '') + '<div class="pgallery' + (it.galleryShots ? ' shots' : '') + '">' + gallery.map(function (m, k) {
         return '<figure class="' + (k === 0 && gallery.length > 2 ? 'wide' : '') + '">' + mediaEl(m, 'zoom') + (m.cap ? '<figcaption>' + esc(m.cap) + '</figcaption>' : '') + '</figure>';
       }).join('') + '</div></div></section>' : '');
     var prev = ALL[(idx - 1 + ALL.length) % ALL.length], next = ALL[(idx + 1) % ALL.length];
