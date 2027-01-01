@@ -710,5 +710,18 @@ h1,h2,h3,h4{font-weight:700;letter-spacing:-.005em}
 @media (max-width:900px){.pstrip,.pstrip.n3{grid-template-columns:1fr 1fr}}
 @media (max-width:480px){.pstrip.n1,.pstrip.n2{grid-template-columns:1fr}}
 .hero .brandline{margin:6px 0 0;font-size:1.08rem;font-weight:600;color:var(--ink);max-width:720px;line-height:1.45}
-.more-wrap{display:flex;justify-content:center;margin-top:36px}
-.more-wrap .btn{min-width:220px}
+/* "Show more projects" control */
+.more-wrap{display:flex;align-items:center;gap:20px;margin-top:44px}
+.more-rule{flex:1;height:1px;background:var(--rule)}
+.more-btn{display:inline-flex;align-items:center;gap:12px;padding:13px 22px;font:600 .98rem var(--sans);color:var(--ink);background:var(--surface);border:1px solid var(--ink);cursor:pointer;transition:background .15s,color .15s}
+.more-btn:hover,.more-btn:focus-visible{background:var(--navy);border-color:var(--navy);color:#fff}
+[data-theme=dark] .more-btn:hover,[data-theme=dark] .more-btn:focus-visible{background:var(--accent);border-color:var(--accent);color:#06121f}
+.more-count{font-weight:500;font-size:.85rem;color:var(--ink-2);padding-left:12px;border-left:1px solid var(--rule)}
+.more-count:empty{display:none}
+.more-btn:hover .more-count,.more-btn:focus-visible .more-count{color:inherit;opacity:.8;border-color:currentColor}
+.more-chev{transition:transform .2s}
+.more-btn:hover .more-chev{transform:translateY(2px)}
+.more-btn.up .more-chev{transform:rotate(180deg)}
+.more-btn.up:hover .more-chev{transform:rotate(180deg) translateY(2px)}
+.grid .card:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+@media (max-width:560px){.more-rule{display:none}.more-wrap{justify-content:center}}

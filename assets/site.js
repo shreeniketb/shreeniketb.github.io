@@ -18,7 +18,7 @@
     var ia = ORDER.indexOf(a[0].id), ib = ORDER.indexOf(b[0].id);
     return ((ia < 0 ? 999 : ia) - (ib < 0 ? 999 : ib)) || (a[1] - b[1]);
   }).map(function (x) { return x[0]; });
-  var FIRST = P.person.workFirst || 8, STEP = P.person.workStep || 4;
+  var FIRST = P.person.workFirst || 8, STEP_ROWS = P.person.workStepRows || 2;
   var link = function (it) { return u('projects/' + it.id + '/'); };
   var firstImage = function (it) {
     var m = (it.media || []).filter(function (x) { return x.type !== 'video'; })[0];
@@ -153,7 +153,10 @@
         '<div class="filters" role="group" aria-label="Filter projects"><button aria-pressed="true" data-f="all">All</button>' +
         GROUPS.map(function (g) { return '<button aria-pressed="false" data-f="' + esc(g) + '">' + esc(g) + '</button>'; }).join('') + '</div></div>' +
         '<div class="grid">' + ALL.map(card).join('') + '</div>' +
-        '<div class="more-wrap"><button class="btn ghost" id="moreWork" type="button">More projects</button></div>') +
+        '<div class="more-wrap"><span class="more-rule" aria-hidden="true"></span>' +
+        '<button class="more-btn" id="moreWork" type="button" aria-controls="work"><span class="more-label">Show more projects</span><span class="more-count"></span>' +
+        '<svg class="more-chev" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3.5 6 8 10.5 12.5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' +
+        '<span class="more-rule" aria-hidden="true"></span></div>') +
 
       band('experience', false, '<div class="sec-head"><h2>Experience</h2></div>' +
         '<h3 class="tl-group">Research and internships</h3><ol class="timeline">' + P.experience.map(tlItem).join('') + '</ol>' +
@@ -175,20 +178,34 @@
     var btns = document.querySelectorAll('.filters button');
     var cards = [].slice.call(document.querySelectorAll('.grid .card'));
     var moreBtn = document.getElementById('moreWork');
-    var shown = FIRST, filter = 'all';
+    var grid = document.querySelector('.grid');
+    var filter = 'all', extraRows = 0;
+    var cols = function () { return Math.max(1, getComputedStyle(grid).gridTemplateColumns.split(' ').filter(Boolean).length); };
+    var firstCount = function () { var c = cols(); return Math.ceil(FIRST / c) * c; };   // always full rows
+    var shownCount = function () { var c = cols(); return Math.min(cards.length, firstCount() + extraRows * Math.max(c, c === 1 ? 4 : c)); };
     var paint = function () {
+      var shown = shownCount();
       cards.forEach(function (c, i) {
         var match = filter === 'all' || c.getAttribute('data-group') === filter;
         c.style.display = match && (filter !== 'all' || i < shown) ? '' : 'none';
       });
-      var left = filter === 'all' ? cards.length - shown : 0;
-      moreBtn.parentNode.style.display = left > 0 ? '' : 'none';
-      moreBtn.textContent = 'More projects (' + left + ')';
+      var left = cards.length - shown, expanded = left <= 0 && extraRows > 0;
+      moreBtn.parentNode.style.display = filter === 'all' && (left > 0 || expanded) ? '' : 'none';
+      moreBtn.classList.toggle('up', expanded);
+      moreBtn.querySelector('.more-label').textContent = expanded ? 'Show fewer projects' : 'Show more projects';
+      moreBtn.querySelector('.more-count').textContent = expanded ? '' : left + ' more';
+      moreBtn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
     };
     moreBtn.addEventListener('click', function () {
-      var from = shown; shown = Math.min(cards.length, shown + STEP); paint();
+      if (moreBtn.classList.contains('up')) {
+        extraRows = 0; paint();
+        var w = document.getElementById('work'); if (w) w.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        return;
+      }
+      var from = shownCount(); extraRows += STEP_ROWS; paint();
       var nxt = cards[from]; if (nxt) nxt.focus({ preventScroll: true });
     });
+    var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(paint, 120); });
     btns.forEach(function (b) {
       b.addEventListener('click', function () {
         btns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
