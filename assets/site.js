@@ -196,7 +196,7 @@
     var theme = THEME[it.id] || 'data';
     var CS = (window.CASE && window.CASE[it.id]) || null;
     var gallery = media.filter(function (m) { return m.src !== it.cover; });
-    var galleryHtml = (gallery.length ? '<section class="band"><div class="wrap"><div class="sec-head"><h2>' + esc(it.galleryTitle || 'Gallery') + '</h2><p class="muted" style="margin:0">Click a photo to enlarge it.</p></div><div class="pgallery">' + gallery.map(function (m, k) {
+    var galleryHtml = (gallery.length ? '<section class="band"><div class="wrap"><div class="sec-head"><h2>' + esc(it.galleryTitle || 'Gallery') + '</h2><p class="muted" style="margin:0">Click a photo to enlarge it.</p></div>' + (it.galleryLead ? '<p class="cs-gallead">' + esc(it.galleryLead) + '</p>' : '') + '<div class="pgallery">' + gallery.map(function (m, k) {
         return '<figure class="' + (k === 0 && gallery.length > 2 ? 'wide' : '') + '">' + mediaEl(m, 'zoom') + (m.cap ? '<figcaption>' + esc(m.cap) + '</figcaption>' : '') + '</figure>';
       }).join('') + '</div></div></section>' : '');
     var prev = ALL[(idx - 1 + ALL.length) % ALL.length], next = ALL[(idx + 1) % ALL.length];

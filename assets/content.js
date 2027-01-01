@@ -394,7 +394,8 @@ window.PORTFOLIO = {
       org: 'Energy@GT, Georgia Tech',
       date: 'September 2026 – Present',
       cat: 'Energy, Electrical, Data',
-      caseScript: 'assets/case-solar.js', caseGallery: true, galleryTitle: 'Building the array',
+      caseScript: 'assets/case-solar.js', caseGallery: true, galleryTitle: 'Leading the frame build',
+      galleryLead: 'I led the 5-member build of our 2 frames: bending brackets to 90° with a vice and hammer, mapping and drilling pilot holes, and power screwing. I taught the method to non-mechanical members and split the work into parallel tasks.',
       cta: [
         { label: 'Open the live dashboard', href: 'https://gt-solar-dashboard.vercel.app/' },
         { label: 'Try the energy model', href: '#try' },
@@ -402,7 +403,7 @@ window.PORTFOLIO = {
       ],
       metrics: [
         { n: '1,920 Wh', l: 'Battery storage behind a 400 W solar array' },
-        { n: 'Sole', l: 'Data Lead: built the dashboard and data pipeline' },
+        { n: '2S2P', l: 'Proposed panel wiring: ~45 V, safely under the controller’s 100 V limit' },
         { n: '6', l: 'Engineers on the electrical team I co-lead' }
       ],
       context: 'Energy@GT is building a collapsible solar array, with a demo planned for early February 2027. The dashboard is being built to show live data at the demo, give visitors their own view through a QR code, and replay a stored day if the sky is cloudy.',
@@ -419,7 +420,8 @@ window.PORTFOLIO = {
       tools: ['ESP32', 'Modbus RTU / RS232', 'Next.js', 'Supabase Postgres', 'Vercel', 'Power BI', 'Claude', 'Cursor'],
       media: [
         { src: 'assets/img/solar/wiring-test.jpg', cap: 'Electrical wiring and outdoor testing of the array' },
-        { src: 'assets/img/solar/central-frame.jpg', cap: 'Leading the hands-on frame build' },
+        { src: 'assets/img/solar/frame-lead.jpg', cap: 'Running parallel tasks across the team' },
+        { src: 'assets/img/solar/central-frame.jpg', cap: 'The central frame taking shape' },
         { type: 'video', src: 'assets/video/solar-drilling.mp4', poster: 'assets/img/solar/drilling-poster.jpg', cap: 'Assembling the frame' },
         { src: 'assets/img/solar/bracket-bend.jpg', cap: 'Bending a steel bracket' },
         { src: 'assets/img/solar/mech-build.jpg', cap: 'Sanding the frame beams' },

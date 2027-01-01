@@ -75,6 +75,7 @@
         dec('Fixed an undersized cable', 'The inverter draws ~90–100 A on 10 AWG cable rated ~30 A. Redesigned it with 2 AWG (~115 A) and a fuse.', 'Redesigned') +
         dec('Kept monitoring on', 'The controller’s load output cuts out at low battery. We power the ESP32 from a fused battery feed instead.', 'Designed') +
       '</div>' +
+      '<figure class="cs-wiring"><img src="' + img('wiring-2s2p.jpg') + '" alt="2S2P wiring: two strings of two panels in series, connected in parallel, with the circuit schematic" width="1181" height="792" loading="lazy"><figcaption>Panel wiring under consideration: two strings of two (2S2P) keep voltage under the controller’s 100 V limit.</figcaption></figure>' +
     '</div></section>';
   }
 

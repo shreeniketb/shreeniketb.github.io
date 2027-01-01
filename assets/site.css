@@ -687,3 +687,7 @@ h1,h2,h3,h4{font-weight:700;letter-spacing:-.005em}
 @media (max-width:600px){.cs-decs{grid-template-columns:1fr}.cs-roles>div{padding:16px}}
 .cs-batline{stroke:var(--navy)}
 [data-theme=dark] .cs-batline{stroke:#9fb8e6}
+.cs-gallead{max-width:760px;margin:-6px 0 22px;font-size:1.02rem;line-height:1.55}
+.cs-wiring{margin:22px 0 0;max-width:760px;background:#fff;border:1px solid var(--rule);padding:12px}
+.cs-wiring img{display:block;width:100%;height:auto}
+.cs-wiring figcaption{margin-top:8px;font-size:.88rem;color:#444}
