@@ -17,6 +17,10 @@ window.PORTFOLIO = {
     headline: 'Industrial engineer at Georgia Tech',
     brand: 'I build automation for manufacturing, and the data tools that show whether it works.',
     nowIds: ['ampf', 'solar', 'wear', 'sclo'],
+    workOrder: ['ampf', 'iise', 'vip', 'gripper', 'wear', 'siemens', 'solar', 'wood-treating',
+      'tradelink', 'harvard', 'aakruti', 'weargt-course', 'hackgt', 'vision', 'frc', 'energyhack',
+      'sclo', 'desert', 'growup', 'studyunit', 'lamp', 'print3d', 'adirondack', 'truss',
+      'mekong', 'ieee', 'room', 'forage', 'bcg', 'tesla'],
     tagline: 'Smart manufacturing, Robotics & automation, Supply chain analytics',
     location: 'Atlanta, GA',
     email: 'shreeniketb@gmail.com',
@@ -54,7 +58,7 @@ window.PORTFOLIO = {
     ],
     stats: [
       { n: '1st', l: 'of 35 teams<br>IISE x UCC case competition' },
-      { n: '3', l: 'robotic workstreams I own for<br>GTMI AMPF’s AMR project' },
+      { n: '100%', l: 'pick success over 15 trials<br>soft robotic gripper' },
       { n: '45', l: 'member mechanical team<br>I lead at WEAR@GT' },
       { n: '45/45', l: 'IB Diploma<br>Valedictorian' }
     ]

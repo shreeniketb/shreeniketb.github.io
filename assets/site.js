@@ -12,6 +12,13 @@
     var ga = GROUPS.indexOf(a[0].group), gb = GROUPS.indexOf(b[0].group);
     return ((ga < 0 ? 99 : ga) - (gb < 0 ? 99 : gb)) || (a[1] - b[1]);
   }).map(function (x) { return x[0]; });
+  // Priority order for the Work grid (and the project pager): flagship projects first.
+  var ORDER = P.person.workOrder || [];
+  if (ORDER.length) ALL = ALL.map(function (x, i) { return [x, i]; }).sort(function (a, b) {
+    var ia = ORDER.indexOf(a[0].id), ib = ORDER.indexOf(b[0].id);
+    return ((ia < 0 ? 999 : ia) - (ib < 0 ? 999 : ib)) || (a[1] - b[1]);
+  }).map(function (x) { return x[0]; });
+  var FIRST = P.person.workFirst || 8, STEP = P.person.workStep || 4;
   var link = function (it) { return u('projects/' + it.id + '/'); };
   var firstImage = function (it) {
     var m = (it.media || []).filter(function (x) { return x.type !== 'video'; })[0];
@@ -145,7 +152,8 @@
       band('work', false, '<div class="sec-head"><div><h2>Work</h2><p class="muted" style="margin:0">Click any project for the full story, numbers and photos.</p></div>' +
         '<div class="filters" role="group" aria-label="Filter projects"><button aria-pressed="true" data-f="all">All</button>' +
         GROUPS.map(function (g) { return '<button aria-pressed="false" data-f="' + esc(g) + '">' + esc(g) + '</button>'; }).join('') + '</div></div>' +
-        '<div class="grid">' + ALL.map(card).join('') + '</div>') +
+        '<div class="grid">' + ALL.map(card).join('') + '</div>' +
+        '<div class="more-wrap"><button class="btn ghost" id="moreWork" type="button">More projects</button></div>') +
 
       band('experience', false, '<div class="sec-head"><h2>Experience</h2></div>' +
         '<h3 class="tl-group">Research and internships</h3><ol class="timeline">' + P.experience.map(tlItem).join('') + '</ol>' +
@@ -165,15 +173,29 @@
     document.body.innerHTML = html;
 
     var btns = document.querySelectorAll('.filters button');
+    var cards = [].slice.call(document.querySelectorAll('.grid .card'));
+    var moreBtn = document.getElementById('moreWork');
+    var shown = FIRST, filter = 'all';
+    var paint = function () {
+      cards.forEach(function (c, i) {
+        var match = filter === 'all' || c.getAttribute('data-group') === filter;
+        c.style.display = match && (filter !== 'all' || i < shown) ? '' : 'none';
+      });
+      var left = filter === 'all' ? cards.length - shown : 0;
+      moreBtn.parentNode.style.display = left > 0 ? '' : 'none';
+      moreBtn.textContent = 'More projects (' + left + ')';
+    };
+    moreBtn.addEventListener('click', function () {
+      var from = shown; shown = Math.min(cards.length, shown + STEP); paint();
+      var nxt = cards[from]; if (nxt) nxt.focus({ preventScroll: true });
+    });
     btns.forEach(function (b) {
       b.addEventListener('click', function () {
         btns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
-        var f = b.getAttribute('data-f');
-        document.querySelectorAll('.grid .card').forEach(function (c) {
-          c.style.display = (f === 'all' || c.getAttribute('data-group') === f) ? '' : 'none';
-        });
+        filter = b.getAttribute('data-f'); paint();
       });
     });
+    paint();
   }
 
   /* ---------- project page ---------- */
