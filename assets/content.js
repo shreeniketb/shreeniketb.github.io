@@ -14,7 +14,9 @@ window.PORTFOLIO = {
   person: {
     name: 'Shreeniket Bhat',
     first: 'SHREENIKET', last: 'BHAT',
-    headline: 'Industrial & Systems Engineering student at Georgia Tech',
+    headline: 'Industrial engineer at Georgia Tech',
+    brand: 'I build automation for manufacturing, and the data tools that show whether it works.',
+    nowIds: ['ampf', 'solar', 'wear', 'sclo'],
     tagline: 'Smart manufacturing, Robotics & automation, Supply chain analytics',
     location: 'Atlanta, GA',
     email: 'shreeniketb@gmail.com',
@@ -27,18 +29,18 @@ window.PORTFOLIO = {
     statsBg: 'assets/img/techtower.jpg',
     contactBg: 'assets/img/techtower-aerial.jpg',
     banner: 'assets/img/banner-valedictorian.jpg', bannerVideo: 'assets/video/banner.mp4', bannerPoster: 'assets/img/banner-poster.jpg',
-    resume: 'assets/docs/Shreeniket_Bhat_Resume.pdf',
+    resume: 'assets/docs/Shreeniket_Bhat_Resume_Manufacturing.pdf',
     resumes: [                           // shown in the Resume menu
-      { label: 'Full resume (all experience)', src: 'assets/docs/Shreeniket_Bhat_Resume.pdf' },
-      { label: 'Supply chain & operations', src: 'assets/docs/Shreeniket_Bhat_Resume_SupplyChain.pdf' },
       { label: 'Manufacturing & process', src: 'assets/docs/Shreeniket_Bhat_Resume_Manufacturing.pdf' },
       { label: 'Mechanical design & robotics', src: 'assets/docs/Shreeniket_Bhat_Resume_Design_Robotics.pdf' },
-      { label: 'Data, AI & analytics', src: 'assets/docs/Shreeniket_Bhat_Resume_Data_Analytics.pdf' }
+      { label: 'Supply chain & operations', src: 'assets/docs/Shreeniket_Bhat_Resume_SupplyChain.pdf' },
+      { label: 'Data, AI & analytics', src: 'assets/docs/Shreeniket_Bhat_Resume_Data_Analytics.pdf' },
+      { label: 'Full resume (all experience)', src: 'assets/docs/Shreeniket_Bhat_Resume.pdf' }
     ],
     logos: [],                           // top logo strip disabled; logos show in the Experience timeline
     strengths: [],                       // section hidden while empty
     weaknesses: [],
-    intro: 'I’m an Industrial & Systems Engineering student at Georgia Tech who likes making machines, processes and people work better together. I do paid research at Georgia Tech’s Advanced Manufacturing Pilot Facility, lead club teams, and use data and simulation to make supply-chain decisions.',
+    intro: 'I like making machines, processes and people work better together. I do paid research at Georgia Tech’s Advanced Manufacturing Pilot Facility, lead club teams, and use data and simulation to make supply-chain decisions.',
     about: [
       'I was born in India, grew up in Hong Kong, and now study <strong>Industrial & Systems Engineering at Georgia Tech</strong> (#1 IE program, U.S. News). Most of my work sits where hardware meets operations: robotic cells, inspection, fixtures and safety on one side; forecasting, sourcing and process improvement on the other.',
       'Right now I’m a paid research assistant in Dr. Stebner’s BeamTeam at the <strong>Advanced Manufacturing Pilot Facility</strong>, owning workstreams that automate how metal additive-manufactured samples are produced, inspected and handled. Before Georgia Tech I spent two months at the <strong>Siemens Centre of Excellence</strong> working across the full digital-manufacturing chain, from CAD and FEA to CNC, robot simulation and live ABB and KUKA hardware.',
@@ -47,7 +49,7 @@ window.PORTFOLIO = {
     facts: [
       ['Based in', 'Atlanta, GA'],
       ['Studying', 'B.S. Industrial & Systems Engineering, concentration in Supply Chain Engineering, minor in Robotics. Expected May 2029'],
-      ['Interests', 'Smart manufacturing, Supply chain automation and analytics, Industrial automation, Robotics, Physical AI, Wearable robotics, Product design, Lean production, Energy analytics, Circular business models'],
+      ['Interests', 'Manufacturing automation, Robotics, Supply chain & operations analytics'],
       ['Languages', 'English (native), Konkani (native), Spanish (intermediate, B2+), Hindi (intermediate), Mandarin (basic), German (basic)']
     ],
     stats: [
@@ -78,7 +80,7 @@ window.PORTFOLIO = {
         'Sized the sensor to the insert geometry (41 x 23 mm base): showed a 35 mm field of view is too narrow, while a 72 mm head covers the insert in one scan; scoped a two-part NX fixture against ±0.5 mm robot repeatability.',
         'Shortlisted Keyence LJ-S8000 sensor heads by field of view, standoff, height range, & weight vs. the 6 kg robot payload; requested an on-site vendor demo to evaluate scan quality, CAD comparison, & data export.',
         'Drafted a safety light curtain purchasing report for a two-robot Tormach cell: compared 4 Type 4 (IEC 61496) options & 3 layouts with ISO 13855 safety-distance calculations & costs from ~$3.8K to ~$24K.',
-        'Co-developing a vacuum gripper for robotic insert pickup: sized suction cups with holding-force analysis (4x safety factor) & built an Arduino, DC-pump, & solenoid-valve prototype that lifted parts in a demo.',
+        'Designed a vacuum end-effector for robotic insert pickup: CAD, 3D-printed frame, & suction-cup sizing with holding-force analysis (4x safety factor); built an Arduino, DC-pump, & solenoid-valve prototype that lifted parts in a demo.',
         'Completed AMPF safety training; contribute up to 20 hrs/week in Dr. Stebner’s BeamTeam alongside a full course load.'
       ],
       tools: ['Tormach ZA6', 'Keyence LJ-S8000', 'Siemens NX', 'IEC 61496 / ISO 13855', 'Arduino', 'Pneumatics', 'Otto AMRs'],
@@ -177,13 +179,13 @@ window.PORTFOLIO = {
       context: 'TradeLink is a Hong Kong supply-chain automation and Industry 4.0 firm working with ERP/WMS, RFID-based purchase-order tracking and GS1 standards.',
       why: 'Purchase-order processing is repetitive and error-prone; putting hard numbers on how much effort AI saves is what convinces funders and customers to adopt automation, and software only saves time if people find it easy to use.',
       roleText: 'Ran an investor-facing KPI experiment benchmarking AI vs. human effort on purchase-order data, ran usability tests and UI/UX mockups for the PO automation software, and designed mockups for AI-guided warehouse packing workflows.',
-      result: 'The KPI experiment secured HK$50,000 in government funding; usability work raised Net Promoter Score 11%.',
+      result: 'The KPI experiment helped secure HK$50,000 in government funding; usability work raised Net Promoter Score 11%.',
       metrics: [
-        { n: 'HK$50K', l: 'government funding secured' },
+        { n: 'HK$50K', l: 'government funding I helped secure' },
         { n: '+11%', l: 'Net Promoter Score' }
       ],
       bullets: [
-        'Secured HK$50,000 in government funding via an investor-facing KPI experiment benchmarking AI vs. human effort on purchase-order data; Excel PivotTables surfaced inaccuracies.',
+        'Helped secure HK$50,000 in government funding via an investor-facing KPI experiment benchmarking AI vs. human effort on purchase-order data; Excel PivotTables surfaced inaccuracies.',
         'Raised Net Promoter Score 11% via usability testing & UI/UX mockups for PO automation software.',
         'Designed UI/UX mockups for AI-guided warehouse packing workflows.'
       ],
@@ -253,7 +255,7 @@ window.PORTFOLIO = {
       bullets: [
         'Lead a 4-member global team through the full product cycle for the AirShield solar-powered air-filtration wall: concept scoring, SolidWorks CAD, material selection, simulation, & B2G business case.',
         'Validated the design with airflow simulation & static structural testing against India’s IS:875 Zone V wind-load standard: est. 99.89% PM2.5 removal at 0.20 m/s design face velocity & ~3.1x factor of safety.',
-        'Produced NASA/Boston Dynamics-standard datasheets, BOM tables, & technical documentation; drafted a provisional patent application (3 independent claims), now in preparation for filing & pitch videos.',
+        'Produced datasheets, BOM tables, & technical documentation; drafted a provisional patent application (3 independent claims), now in preparation for filing & pitch videos.',
         'Scored concepts against competition criteria (SolidWorks value, differentiation, feasibility), retiring weaker concepts early to focus effort on AirShield.',
         'Resolved critical design conflicts (sealed plenum integrity, fan-housing stress concentration under IS:875 Zone V loading) through quantitative verification of airflow & structural performance.'
       ],
@@ -298,12 +300,10 @@ window.PORTFOLIO = {
       bullets: [
         'Lead a 45-member mechanical subteam through a 1-month onboarding build: 7 mentor-led groups building 6 open-source prosthetic hand & arm designs, with staged deliverables from design brief to final presentation.',
         'Consolidated 7 groups\u2019 BOMs into one 38-item, ~$403 club order: merged duplicates into shared bulk buys, added overlooked parts (e.g., servo batteries), & capped group budgets at $90 (1 documented exception).',
-        'Set electrical safety rules for the EMG build (battery-only power while electrodes are on skin; separate servo supply with common ground) & required every team to modify at least one design part in CAD, not just copy it.',
         'Run weekly team meetings (agendas, slides, published minutes), organized an Onshape CAD workshop, & analyzed the UMich ACE 2027 lower-body exoskeleton rulebook (scoring, weight handicaps, deadlines) to brief the team for the spring 2027 effort.',
         'Recruited the four mechanical sub-leads and deputies through applications and interviews, selecting for leadership, clarity and technical confidence.',
         'Manage the four mechanical subteams for the ACE exoskeleton (Structures & Joints, Actuation & Transmission, Attachment & Fit, Materials & Manufacturing), owning overall mechanical design choices and cross-team integration with Electrical, Software and Human Factors.',
         'Lead mechanical R&D for ACE: allocated 32 research tasks across the subteams (assisted joints, actuation, attachment, materials and the weight budget against competition handicaps), with weekly check-ins feeding the January design decisions.',
-        'Scoping intent recognition for exoskeleton control with the Electrical, Software, & Human Factors teams, so the device reads the wearer\u2019s motion intent from body signals rather than manual switching.'
       ],
       tools: ['Onshape', 'Servo & tendon actuation', 'BOM consolidation', 'Interviewing & recruiting', 'R&D planning', 'Cross-team integration'],
       docs: [{ src: 'projects/weargt-course/', label: 'Case study: the interactive exoskeleton course I built for the team' }, { src: 'https://shreeniketb.github.io/weargt/', label: 'Open the WEAR@GT course' }],
@@ -367,7 +367,7 @@ window.PORTFOLIO = {
         'Implemented SOPs for documentation, change logs, & inventory tracking, giving the 6-person team traceable progress.',
         'Led a pilot of Wispr Flow AI note-taking for build logs & action items, reducing manual note-taking.'
       ],
-      tools: ['AR4 robot', 'NVIDIA Isaac Sim', 'Rhino / Grasshopper (learning)', 'URDF / inverse kinematics', 'SOPs', 'Wispr Flow'],
+      tools: ['AR4 robot', 'NVIDIA Isaac Sim (learning)', 'Rhino / Grasshopper (learning)', 'URDF / inverse kinematics', 'SOPs', 'Wispr Flow'],
       docs: [{ src: 'assets/docs/AR4_MK4_Construction_Documentation.pdf', label: 'AR4 MK4 construction documentation (team build log)' }],
       media: [
         { src: 'assets/img/vip/measuring-screw-w-caliper-for-sorting.jpg', cap: 'Measuring fasteners with calipers to sort the kit' },
@@ -532,10 +532,10 @@ window.PORTFOLIO = {
       metrics: [
         { n: '48 of 68', l: 'failures flagged by one moisture limit, holding 11% of batches' },
         { n: '23% vs 1%', l: 'failure rate with lumber at 22%+ moisture vs below' },
-        { n: '$51,645', l: 'rework cost flagged (simulated data, assumed unit costs)' }
+        { n: '$35,280', l: 'of $51,645 rework cost flagged (simulated data, assumed unit costs)' }
       ],
       bullets: [
-        'Cleaned 4 messy tables in Python (pandas): removed duplicates, standardized plant and supplier names with regex, unified mixed date formats, and converted units. Logged all 10 issue types with a reason.',
+        'Cleaned 3 messy tables in Python (pandas): removed duplicates, standardized plant and supplier names with regex, unified mixed date formats, and converted units. Logged all 10 issue types with a reason.',
         'Merged batches, lab results and lumber lots into one 1,874-batch table in pandas, with checks that no batch was lost or duplicated.',
         'Loaded it into SQLite and wrote 7 queries (GROUP BY, CASE) comparing first-pass yield by plant, shift, supplier and moisture band.',
         'Ran a root-cause analysis: Plant 2 nights failed ~3× as often, but got far more of one supplier’s wet lumber. On that wood, nights did no worse, so it was the supplier, not the shift.',
@@ -792,15 +792,15 @@ window.PORTFOLIO = {
     },
     {
       id: 'gripper', cover: 'assets/img/gripper/assembled.jpg', group: 'Personal Projects', title: 'Pneumatic Soft Robotic Gripper for Fruit Harvesting', role: 'Independent project (solo)', org: 'Self-directed project', date: '2024',
-      cat: 'Soft Robotics, Force Sensing, Biomimicry', badge: '100% pick success, zero damage',
+      cat: 'Soft Robotics, Force Sensing, Biomimicry', badge: '100% pick success over 15 trials, zero damage',
       context: 'Rigid grippers bruise soft produce; small farms need compliant, low-cost alternatives, a problem I saw in rural Indian agriculture.',
       why: 'Picking delicate fruit is still mostly done by hand because rigid grippers crush it. A soft gripper that senses contact and force can handle a banana and a pineapple with the same hardware.',
       roleText: 'Self-led, end-to-end: Fusion 360 CAD, custom 3D-printed molds (Bambu Studio), 2-part Ecoflex silicone casting of every finger, Arduino-controlled pneumatics, force and touch sensing, and testing.',
-      result: '100% pick success with zero damage across apples, bananas, oranges and pineapples. Demoed live to about 100\u2013200 people at a town hall exhibition.',
+      result: '100% pick success over 15 trials with zero damage across apples, bananas, oranges and pineapples. Demoed live to about 100\u2013200 people at a town hall exhibition.',
       bullets: [
         'Designed & built a 5-finger pneumatic soft robotic gripper for gentle fruit harvesting, from Fusion 360 CAD to custom 3D-printed molds (Bambu Studio) & 2-part Ecoflex silicone casting of every actuator, all self-made.',
         'Closed a force-feedback loop on an Arduino Uno: Tekscan FlexiForce (FSR) readings stop solenoid-valve inflation at a set force limit, while a capacitive touch sensor confirms contact before grip.',
-        'Integrated an air pump, solenoid valves, & suction-cup assist; achieved 100% pick success with zero damage across apples, bananas, oranges, & pineapples spanning sizes, shapes, & skin firmness.',
+        'Integrated an air pump, solenoid valves, & suction-cup assist; achieved 100% pick success over 15 trials with zero damage across apples, bananas, oranges, & pineapples spanning sizes, shapes, & skin firmness.',
         'Presented the working prototype with live picking demos to 100\u2013200 attendees at a town hall exhibition, explaining soft-actuation design & sensing trade-offs.'
       ],
       tools: ['Fusion 360', 'Bambu Studio', 'Ecoflex silicone casting', 'Arduino Uno', 'Tekscan FlexiForce (FSR)', 'Capacitive touch sensor', 'Air pump & solenoid valves', 'Suction cup'],
@@ -957,7 +957,7 @@ window.PORTFOLIO = {
     { h: 'Supply Chain & Analytics', items: ['Demand planning', 'Forecasting & backtesting', 'Inventory optimization (newsvendor)', 'Sourcing strategy', 'Monte Carlo simulation', 'ERP / WMS, RFID, GS1', 'Excel (PivotTables), Power BI', 'Python (Pandas), SQL', 'KPI dashboards, Figma, D3/Recharts'] },
     { h: 'Process Excellence', items: ['Lean Six Sigma (DMAIC)', 'Continuous improvement', 'Bottleneck analysis', 'SOPs & standard work', 'Process simulation', 'Metrology (Zeiss COMET)'] },
     { h: 'CAD / CAM / CAE & Fabrication', items: ['Siemens NX, Simcenter 3D (FEA)', 'Tecnomatix', 'SolidWorks (Flow Simulation)', 'Fusion 360, Onshape', 'RobotStudio', 'CNC, EDM machining', 'ABB arc welding', 'Laser cutting, 3D printing'] },
-    { h: 'Robotics & Electronics', items: ['ABB RAPID', 'KUKA / Fanuc cobots', 'Otto AMRs', 'NVIDIA Isaac Sim', 'Rhino / Grasshopper (learning)', 'Arduino (C++)', 'Soldering & wiring', 'Pneumatics', 'Soft robotics (silicone casting)', 'Force & tactile sensing (FSR, capacitive)', 'Servo & tendon actuation'] },
+    { h: 'Robotics & Electronics', items: ['ABB RAPID', 'KUKA / Fanuc cobots', 'Otto AMRs', 'NVIDIA Isaac Sim (learning)', 'Rhino / Grasshopper (learning)', 'Arduino (C++)', 'Soldering & wiring', 'Pneumatics', 'Soft robotics (silicone casting)', 'Force & tactile sensing (FSR, capacitive)', 'Servo & tendon actuation'] },
     { h: 'Programming & AI', items: ['Python, Java, C++', 'MATLAB / Simulink', 'M & G-code', 'Next.js / React / TypeScript', 'Node.js, REST APIs, MongoDB', 'Vercel', 'Cursor, Claude Code, Codex', 'Wispr Flow'] },
     { h: 'Languages', items: ['English (native)', 'Konkani (native)', 'Spanish (intermediate, B2+)', 'Hindi (intermediate)', 'Mandarin (basic)', 'German (basic)'] }
   ],

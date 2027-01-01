@@ -709,3 +709,4 @@ h1,h2,h3,h4{font-weight:700;letter-spacing:-.005em}
 .pstrip figcaption{padding:8px 2px 0;font-size:.88rem;line-height:1.4;color:var(--ink-2)}
 @media (max-width:900px){.pstrip,.pstrip.n3{grid-template-columns:1fr 1fr}}
 @media (max-width:480px){.pstrip.n1,.pstrip.n2{grid-template-columns:1fr}}
+.hero .brandline{margin:6px 0 0;font-size:1.08rem;font-weight:600;color:var(--ink);max-width:720px;line-height:1.45}

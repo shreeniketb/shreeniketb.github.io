@@ -112,10 +112,11 @@
     var lead = P.projects.filter(function (x) { return leadIds.indexOf(x.id) >= 0; });
     var comps = [].concat(P.projects, P.earlier).filter(function (x) { return x.group === 'Competitions'; });
     var now = [].concat(P.experience, P.projects).filter(function (x) { return /Present/.test(x.date || ''); });
+    if (p.nowIds) now = p.nowIds.map(function (id) { return now.filter(function (x) { return x.id === id; })[0]; }).filter(Boolean);
     var html = header() + '<main>' +
       '<section class="hero"><div class="banner">' + (p.bannerVideo ? '<video autoplay muted loop playsinline preload="auto" poster="' + u(p.bannerPoster || p.banner) + '" src="' + u(p.bannerVideo) + '" aria-label="' + esc(p.name) + ' programming an industrial robot"></video>' : '<img src="' + u(p.banner) + '" alt="' + esc(p.name) + '">') + '</div><div class="wrap">' +
       '<div class="hero-row"><img class="avatar" src="' + u(p.photo) + '" alt="' + esc(p.name) + '">' +
-      '<div class="hero-id"><h1>' + esc(p.name) + '</h1><p class="headline">' + esc(p.headline) + '</p></div></div>' +
+      '<div class="hero-id"><h1>' + esc(p.name) + '</h1><p class="headline">' + esc(p.headline) + '</p>' + (p.brand ? '<p class="brandline">' + esc(p.brand) + '</p>' : '') + '</div></div>' +
       '<div class="hero-body"><div><p class="lede">' + esc(p.intro) + '</p>' +
       '<div class="btns"><a class="btn" href="#work">See my work</a>' +
       '<a class="btn ghost" href="mailto:' + p.email + '">Email</a>' +
