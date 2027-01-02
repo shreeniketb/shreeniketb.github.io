@@ -725,3 +725,10 @@ h1,h2,h3,h4{font-weight:700;letter-spacing:-.005em}
 .more-btn.up:hover .more-chev{transform:rotate(180deg) translateY(2px)}
 .grid .card:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
 @media (max-width:560px){.more-rule{display:none}.more-wrap{justify-content:center}}
+/* Work filters: Type + Field rows */
+.filterbox{display:flex;flex-direction:column;gap:10px}
+.frow{display:flex;align-items:flex-start;gap:14px}
+.flabel{flex:0 0 46px;padding-top:9px;font:700 .72rem var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+.fempty{margin:28px 0 0;color:var(--ink-2)}
+.fempty button{background:none;border:0;padding:0;font:inherit;color:var(--accent-ink);text-decoration:underline;cursor:pointer}
+@media (max-width:600px){.filterbox{gap:16px}.frow{flex-direction:column;gap:8px}.flabel{flex:none;padding-top:0}}

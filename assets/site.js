@@ -18,6 +18,8 @@
     var ia = ORDER.indexOf(a[0].id), ib = ORDER.indexOf(b[0].id);
     return ((ia < 0 ? 999 : ia) - (ib < 0 ? 999 : ib)) || (a[1] - b[1]);
   }).map(function (x) { return x[0]; });
+  var FMAP = P.person.fields || {}, FIELDS = Object.keys(FMAP);
+  var fieldsOf = function (id) { return FIELDS.filter(function (f) { return FMAP[f].indexOf(id) >= 0; }); };
   var FIRST = P.person.workFirst || 8, STEP_ROWS = P.person.workStepRows || 2;
   var link = function (it) { return u('projects/' + it.id + '/'); };
   var firstImage = function (it) {
@@ -88,7 +90,7 @@
                 : '<div class="' + tc + '"><b class="small">' + esc(it.cat || it.group) + '</b><span>' + esc(it.date || '') + '</span></div>';
     }
     var org = it.role ? esc(it.role) + ', ' + esc(it.org) : esc(it.org);
-    return '<a class="card" data-group="' + esc(it.group) + '" href="' + link(it) + '">' + thumb +
+    return '<a class="card" data-group="' + esc(it.group) + '" data-fields="' + esc(fieldsOf(it.id).join('|')) + '" href="' + link(it) + '">' + thumb +
       '<div class="body"><h3>' + esc(it.title) + '</h3><div class="org">' + org + '</div>' +
       (it.badge ? '<div class="badge">' + esc(it.badge) + '</div>' : '') +
       (it.date ? '<div class="tag">' + esc(it.date) + '</div>' : '') + '</div></a>';
@@ -150,8 +152,12 @@
         }).join('') + '</div></div>') +
 
       band('work', false, '<div class="sec-head"><div><h2>Work</h2><p class="muted" style="margin:0">Click any project for the full story, numbers and photos.</p></div>' +
-        '<div class="filters" role="group" aria-label="Filter projects"><button aria-pressed="true" data-f="all">All</button>' +
+        '<div class="filterbox"><div class="frow"><span class="flabel">Type</span><div class="filters" role="group" aria-label="Filter by type"><button aria-pressed="true" data-f="all">All</button>' +
         GROUPS.map(function (g) { return '<button aria-pressed="false" data-f="' + esc(g) + '">' + esc(g) + '</button>'; }).join('') + '</div></div>' +
+        (FIELDS.length ? '<div class="frow"><span class="flabel">Field</span><div class="filters" role="group" aria-label="Filter by field"><button aria-pressed="true" data-field="all">Any</button>' +
+          FIELDS.map(function (f) { return '<button aria-pressed="false" data-field="' + esc(f) + '">' + esc(f) + '</button>'; }).join('') + '</div></div>' : '') +
+        '</div></div>' +
+        '<p class="fempty" hidden>No projects match both filters. <button type="button" id="fclear">Clear filters</button></p>' +
         '<div class="grid">' + ALL.map(card).join('') + '</div>' +
         '<div class="more-wrap"><span class="more-rule" aria-hidden="true"></span>' +
         '<button class="more-btn" id="moreWork" type="button" aria-controls="work"><span class="more-label">Show more projects</span><span class="more-count"></span>' +
@@ -175,22 +181,27 @@
       '</main>' + footer();
     document.body.innerHTML = html;
 
-    var btns = document.querySelectorAll('.filters button');
+    var btns = document.querySelectorAll('.filters button[data-f]'), fbtns = document.querySelectorAll('.filters button[data-field]');
+    var field = 'all', empty = document.querySelector('.fempty');
     var cards = [].slice.call(document.querySelectorAll('.grid .card'));
     var moreBtn = document.getElementById('moreWork');
     var grid = document.querySelector('.grid');
     var filter = 'all', extraRows = 0;
+    var anyFilter = function () { return filter !== 'all' || field !== 'all'; };
     var cols = function () { return Math.max(1, getComputedStyle(grid).gridTemplateColumns.split(' ').filter(Boolean).length); };
     var firstCount = function () { var c = cols(); return Math.ceil(FIRST / c) * c; };   // always full rows
     var shownCount = function () { var c = cols(); return Math.min(cards.length, firstCount() + extraRows * Math.max(c, c === 1 ? 4 : c)); };
     var paint = function () {
-      var shown = shownCount();
+      var shown = shownCount(), nMatch = 0;
       cards.forEach(function (c, i) {
-        var match = filter === 'all' || c.getAttribute('data-group') === filter;
-        c.style.display = match && (filter !== 'all' || i < shown) ? '' : 'none';
+        var match = (filter === 'all' || c.getAttribute('data-group') === filter) &&
+          (field === 'all' || (c.getAttribute('data-fields') || '').split('|').indexOf(field) >= 0);
+        c.style.display = match && (anyFilter() || i < shown) ? '' : 'none';
+        if (match) nMatch++;
       });
+      empty.hidden = nMatch > 0;
       var left = cards.length - shown, expanded = left <= 0 && extraRows > 0;
-      moreBtn.parentNode.style.display = filter === 'all' && (left > 0 || expanded) ? '' : 'none';
+      moreBtn.parentNode.style.display = !anyFilter() && (left > 0 || expanded) ? '' : 'none';
       moreBtn.classList.toggle('up', expanded);
       moreBtn.querySelector('.more-label').textContent = expanded ? 'Show fewer projects' : 'Show more projects';
       moreBtn.querySelector('.more-count').textContent = expanded ? '' : left + ' more';
@@ -206,12 +217,10 @@
       var nxt = cards[from]; if (nxt) nxt.focus({ preventScroll: true });
     });
     var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(paint, 120); });
-    btns.forEach(function (b) {
-      b.addEventListener('click', function () {
-        btns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
-        filter = b.getAttribute('data-f'); paint();
-      });
-    });
+    var press = function (set, b) { set.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); }); };
+    btns.forEach(function (b) { b.addEventListener('click', function () { press(btns, b); filter = b.getAttribute('data-f'); paint(); }); });
+    fbtns.forEach(function (b) { b.addEventListener('click', function () { press(fbtns, b); field = b.getAttribute('data-field'); paint(); }); });
+    document.getElementById('fclear').addEventListener('click', function () { press(btns, btns[0]); if (fbtns[0]) press(fbtns, fbtns[0]); filter = field = 'all'; paint(); });
     paint();
   }
 

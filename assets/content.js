@@ -18,6 +18,14 @@ window.PORTFOLIO = {
     brand: 'I build automation for manufacturing, and the data tools that show whether it works.',
     nowIds: ['ampf', 'solar', 'wear', 'sclo'],
     workStepRows: 1,
+    // Field filter on the Work grid (a project can sit in several fields)
+    fields: {
+      'Manufacturing': ['ampf', 'siemens', 'vip', 'wood-treating', 'forage'],
+      'Robotics & automation': ['ampf', 'vip', 'gripper', 'wear', 'siemens', 'weargt-course', 'frc'],
+      'Supply chain & operations': ['iise', 'tradelink', 'tesla', 'sclo', 'forage'],
+      'Data & energy': ['iise', 'solar', 'harvard', 'wood-treating', 'energyhack', 'desert'],
+      'Product design': ['gripper', 'aakruti', 'wear', 'vision', 'growup', 'studyunit', 'lamp', 'print3d']
+    },
     workOrder: ['ampf', 'iise', 'vip', 'gripper', 'wear', 'siemens', 'solar', 'wood-treating',
       'tradelink', 'harvard', 'aakruti', 'weargt-course', 'hackgt', 'vision', 'frc', 'energyhack',
       'sclo', 'desert', 'growup', 'studyunit', 'lamp', 'print3d', 'adirondack', 'truss',
